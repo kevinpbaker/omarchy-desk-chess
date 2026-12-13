@@ -117,5 +117,16 @@
   "clock.tooltip": "Tempo igre: %1 (kliknite ili pomaknite kotačić za promjenu)",
   "status.flagged": "Isteklo vam je vrijeme.",
   "status.botFlagged": "Botu je isteklo vrijeme. Pobijedili ste!",
-  "status.flagDraw": "Vrijeme je isteklo, ali mat nije moguć: remi."
+  "status.flagDraw": "Vrijeme je isteklo, ali mat nije moguć: remi.",
+  "status.premoves": {
+    "one": "Bot razmišlja… (%1 potez unaprijed je zadan, desni klik za poništavanje)",
+    "few": "Bot razmišlja… (%1 poteza unaprijed su zadana, desni klik za poništavanje)",
+    "other": "Bot razmišlja… (%1 poteza unaprijed je zadano, desni klik za poništavanje)"
+  },
+  "status.exploring": "Isprobavanje poteza: igrajte za bilo koju stranu",
+  "status.exploringYourMove": "Isprobavanje poteza. U partiji ste vi na potezu",
+  "explore.start": "Isprobajte poteze: odigrajte varijantu za obje strane",
+  "explore.leave": "Natrag na partiju",
+  "explore.line": "Isprobavanje: %1",
+  "explore.empty": "Igrajte za bilo koju stranu da isprobate varijantu. Vaša partija se ne mijenja."
 }

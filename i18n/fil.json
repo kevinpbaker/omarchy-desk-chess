@@ -113,5 +113,15 @@
   "clock.tooltip": "Time control: %1 (i-click o i-scroll para palitan)",
   "status.flagged": "Naubusan ka ng oras.",
   "status.botFlagged": "Naubusan ng oras ang bot. Panalo ka!",
-  "status.flagDraw": "Naubos ang oras, pero wala nang paraan para mag-mate: tabla."
+  "status.flagDraw": "Naubos ang oras, pero wala nang paraan para mag-mate: tabla.",
+  "status.premoves": {
+    "one": "Nag-iisip ang bot… (%1 premove ang nakatakda, i-right click para burahin)",
+    "other": "Nag-iisip ang bot… (%1 premove ang nakatakda, i-right click para burahin)"
+  },
+  "status.exploring": "Sinusubukan ang mga tira: tumira para sa alinmang panig",
+  "status.exploringYourMove": "Sinusubukan ang mga tira. Ikaw na ang titira sa laro",
+  "explore.start": "Subukan ang mga tira: laruin ang isang linya para sa dalawang panig",
+  "explore.leave": "Bumalik sa laro",
+  "explore.line": "Sinusubukan: %1",
+  "explore.empty": "Tumira para sa alinmang panig para sumubok ng linya. Hindi nagbabago ang laro mo."
 }

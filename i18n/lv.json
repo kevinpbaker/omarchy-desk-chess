@@ -117,5 +117,16 @@
   "clock.tooltip": "Laika kontrole: %1 (klikšķiniet vai ritiniet, lai mainītu)",
   "status.flagged": "Jums beidzās laiks.",
   "status.botFlagged": "Botam beidzās laiks. Jūs uzvarat!",
-  "status.flagDraw": "Laiks beidzās, bet matu vairs nav iespējams dot: neizšķirts."
+  "status.flagDraw": "Laiks beidzās, bet matu vairs nav iespējams dot: neizšķirts.",
+  "status.premoves": {
+    "zero": "Bots domā… (%1 iepriekšgājieni iestatīti, labais klikšķis tos notīra)",
+    "one": "Bots domā… (%1 iepriekšgājiens iestatīts, labais klikšķis tos notīra)",
+    "other": "Bots domā… (%1 iepriekšgājieni iestatīti, labais klikšķis tos notīra)"
+  },
+  "status.exploring": "Gājienu izmēģināšana: pārvietojiet jebkuru pusi",
+  "status.exploringYourMove": "Gājienu izmēģināšana. Spēlē ir jūsu gājiens",
+  "explore.start": "Izmēģināt gājienus: izspēlējiet variantu abām pusēm",
+  "explore.leave": "Atpakaļ uz spēli",
+  "explore.line": "Izmēģina: %1",
+  "explore.empty": "Pārvietojiet jebkuru pusi, lai izmēģinātu variantu. Jūsu spēle nemainās."
 }

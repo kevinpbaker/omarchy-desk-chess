@@ -117,5 +117,16 @@
   "clock.tooltip": "Cadenza: %1 (fai clic o scorri per cambiarla)",
   "status.flagged": "Hai finito il tempo.",
   "status.botFlagged": "Il bot ha finito il tempo. Hai vinto!",
-  "status.flagDraw": "Tempo scaduto, ma non è possibile dare matto: patta."
+  "status.flagDraw": "Tempo scaduto, ma non è possibile dare matto: patta.",
+  "status.premoves": {
+    "one": "Il bot sta pensando… (%1 premossa impostata, clic destro per annullarla)",
+    "many": "Il bot sta pensando… (%1 di premosse impostate, clic destro per annullarle)",
+    "other": "Il bot sta pensando… (%1 premosse impostate, clic destro per annullarle)"
+  },
+  "status.exploring": "Prova mosse: muovi per entrambi i lati",
+  "status.exploringYourMove": "Prova mosse. Nella partita tocca a te",
+  "explore.start": "Prova mosse: gioca una linea per entrambi i lati",
+  "explore.leave": "Torna alla partita",
+  "explore.line": "Prova: %1",
+  "explore.empty": "Muovi per uno dei due lati per provare una linea. La tua partita non cambia."
 }

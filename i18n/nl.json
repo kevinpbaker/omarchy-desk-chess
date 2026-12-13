@@ -113,5 +113,15 @@
   "clock.tooltip": "Bedenktijd: %1 (klik of scrol om te wijzigen)",
   "status.flagged": "Je tijd is op.",
   "status.botFlagged": "De tijd van de bot is op. Je wint!",
-  "status.flagDraw": "De tijd is op, maar mat is niet meer mogelijk: remise."
+  "status.flagDraw": "De tijd is op, maar mat is niet meer mogelijk: remise.",
+  "status.premoves": {
+    "one": "Bot denkt na… (%1 voorzet ingesteld, rechtsklik om te wissen)",
+    "other": "Bot denkt na… (%1 voorzetten ingesteld, rechtsklik om te wissen)"
+  },
+  "status.exploring": "Zetten uitproberen: zet voor beide kanten",
+  "status.exploringYourMove": "Zetten uitproberen. In de partij ben jij aan zet",
+  "explore.start": "Zetten uitproberen: speel een variant voor beide kanten",
+  "explore.leave": "Terug naar de partij",
+  "explore.line": "Uitproberen: %1",
+  "explore.empty": "Zet met een van beide kanten om een variant te proberen. Je partij verandert niet."
 }

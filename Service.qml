@@ -31,8 +31,21 @@ Item {
   property int selected: -1
   // A pawn move waiting for the user to pick its promotion piece.
   property var pendingPromotion: null
-  // A move queued while the bot thinks: { from, to }.
-  property var premove: null
+  // Moves queued while the bot thinks, in order: [{ from, to }]. The first
+  // goes in when the bot replies, if it is still legal; otherwise they all go.
+  property var premoves: []
+  readonly property var premove: premoves.length ? premoves[0] : null
+  readonly property int maxPremoves: 10
+  // The pieces as they stand once every queued premove is made.
+  readonly property var premoveBoard: premoves.length ? Interaction.premoveBoard(game.board, premoves) : game.board
+
+  // Trying moves: a line played out from a position, moving either side.
+  // The game itself is untouched and goes on (the bot still replies, the
+  // clock still runs). No engine looks at the line. See Interaction.explore*.
+  property var explore: null
+  readonly property bool exploring: explore !== null
+  readonly property var exploreHistory: explore ? Chess.replay(Interaction.exploreMoves(explore), 1000) : null
+  readonly property var exploreLegal: exploreHistory ? Chess.legalMoves(exploreHistory.state) : []
   // Hints, take-backs or a mid-game rating change make a game casual: it
   // does not count towards your rating.
   property bool casual: false
@@ -52,18 +65,28 @@ Item {
   // -1 is the live position; otherwise the number of moves shown.
   property int viewPly: -1
   readonly property int shownPly: viewPly < 0 ? moves.length : viewPly
-  readonly property var shownState: history.states[shownPly] || game
-  readonly property string shownLastMove: shownPly > 0 ? (moves[shownPly - 1] || "") : ""
+  readonly property var shownState: exploreHistory ? exploreHistory.state : history.states[shownPly] || game
+  readonly property string shownLastMove: exploreHistory
+    ? (exploreHistory.moves.length ? exploreHistory.moves[exploreHistory.moves.length - 1] : "")
+    : shownPly > 0 ? (moves[shownPly - 1] || "") : ""
   readonly property bool shownCheck: Chess.inCheck(shownState)
   readonly property var shownMaterial: Chess.material(shownState)
 
   function viewMove(ply) {
+    // While trying moves, 0 is the line's start and -1 its end.
+    if (explore) {
+      explore = Interaction.exploreStep(explore, (ply < 0 ? explore.line.length : 0) - explore.at)
+      selected = -1
+      pendingPromotion = null
+      return
+    }
     if (ply < 0 || ply >= moves.length) viewPly = -1
     else viewPly = ply
     selected = -1
     clearAnnotations()
   }
   function viewStep(delta) {
+    if (explore) { explore = Interaction.exploreStep(explore, delta); selected = -1; pendingPromotion = null; return }
     var next = (viewPly < 0 ? moves.length : viewPly) + delta
     viewMove(Math.max(0, Math.min(moves.length, next)))
   }
@@ -188,6 +211,10 @@ Item {
   // Short status for the board and the bar tooltip.
   readonly property string statusText: {
     if (notice) return notice
+    if (explore) {
+      return mode === "game" && result === "playing" && game.turn === playerColor && !thinking
+        ? strings.t("status.exploringYourMove") : strings.t("status.exploring")
+    }
     if (mode === "past") {
       return pastEntry ? strings.t("past.status").arg(pastLabel(pastEntry)) : ""
     }
@@ -208,7 +235,8 @@ Item {
     if (result === "fifty") return strings.t("status.fifty")
     if (result === "material") return strings.t("status.material")
     if (result === "repetition") return strings.t("status.repetition")
-    if (thinking || game.turn !== playerColor) return premove ? strings.t("status.premove") : strings.t("status.thinking")
+    if (thinking || game.turn !== playerColor) return premoves.length > 1 ? strings.tn("status.premoves", premoves.length).arg(Commons.I18n.formatNumber(premoves.length))
+      : premove ? strings.t("status.premove") : strings.t("status.thinking")
     return check ? strings.t("status.check") : strings.t("status.yourMove")
   }
 
@@ -251,8 +279,11 @@ Item {
     history = r
     legal = Chess.legalMoves(r.state)
     result = mode === "game" ? Chess.outcome(r.state, r.keys) : "playing"
-    selected = -1
-    pendingPromotion = null
+    // Trying moves carries on while the game moves underneath.
+    if (!explore) {
+      selected = -1
+      pendingPromotion = null
+    }
     hintMove = ""
     viewPly = -1
     annotations = []
@@ -267,7 +298,8 @@ Item {
     if (color === "w" || color === "b") playerColor = color
     cancelBot()
     cancelAnalysis()
-    premove = null
+    premoves = []
+    explore = null
     casual = false
     counted = false
     currentEntryId = ""
@@ -280,7 +312,8 @@ Item {
   function undo() {
     if (mode !== "game" || !moves.length) return
     cancelBot()
-    premove = null
+    premoves = []
+    explore = null
     casual = true
     // A taken-back finished game is a new game as far as history goes.
     currentEntryId = ""
@@ -311,8 +344,17 @@ Item {
   }
 
   function interactionContext() {
+    if (explore) return {
+      board: exploreHistory.state.board,
+      playerColor: exploreHistory.state.turn,
+      legal: exploreLegal,
+      selected: selected,
+      playersTurn: !pendingPromotion,
+      botThinking: false
+    }
+    var waiting = mode === "game" && result === "playing" && game.turn !== playerColor
     return {
-      board: game.board,
+      board: waiting ? premoveBoard : game.board,
       playerColor: playerColor,
       legal: legal,
       selected: selected,
@@ -323,7 +365,12 @@ Item {
 
   function applyInteraction(r, animate) {
     if (r.promotion) { selected = r.selected; pendingPromotion = r.promotion; return }
-    if (r.premove) { premove = r.premove; selected = -1; return }
+    if (r.clear) premoves = []
+    if (r.premove) {
+      if (premoves.length < maxPremoves) premoves = premoves.concat([r.premove])
+      selected = -1
+      return
+    }
     if (r.move) { playerMove(r.move, animate); return }
     selected = r.selected
   }
@@ -331,14 +378,13 @@ Item {
   // A click on the board: back to the live game when looking at an earlier
   // move, otherwise select, move or queue a premove.
   function clickSquare(sq) {
-    if (viewPly >= 0) { viewPly = -1; return }
+    if (!explore && viewPly >= 0) { viewPly = -1; return }
     if (pendingPromotion) return
-    if (premove && sq >= 0) { premove = null }
     applyInteraction(Interaction.click(interactionContext(), sq), true)
   }
 
   function canDrag(sq) {
-    return viewPly < 0 && !pendingPromotion && Interaction.canDrag(interactionContext(), sq)
+    return (explore || viewPly < 0) && !pendingPromotion && Interaction.canDrag(interactionContext(), sq)
   }
 
   function dropPiece(from, to) {
@@ -349,14 +395,54 @@ Item {
     if (!pendingPromotion) return
     var uci = Chess.squareName(pendingPromotion.from) + Chess.squareName(pendingPromotion.to) + letter
     pendingPromotion = null
-    playerMove(uci, false)
+    if (explore) exploreMove(uci)
+    else playerMove(uci, false)
   }
 
   function cancelPromotion() { pendingPromotion = null; selected = -1 }
 
-  function cancelPremove() { premove = null }
+  function cancelPremove() { premoves = [] }
+
+  // --- Trying moves ---------------------------------------------------------
+  // Starts from the position on the board: an earlier move when looking
+  // back, otherwise the latest.
+  function startExplore() {
+    if (mode === "puzzle" || explore) return
+    explore = Interaction.exploreStart(moves.slice(0, shownPly))
+    selected = -1
+    pendingPromotion = null
+    clearAnnotations()
+  }
+  function leaveExplore() {
+    if (!explore) return
+    explore = null
+    selected = -1
+    pendingPromotion = null
+    clearAnnotations()
+  }
+  function exploreMove(uci) {
+    if (!explore || !Chess.findMove(exploreHistory.state, uci)) return
+    var move = Chess.findMove(exploreHistory.state, uci)
+    var capture = !!exploreHistory.state.board[move.to] || move.flag === "ep"
+    explore = Interaction.exploreAdd(explore, uci)
+    selected = -1
+    clearAnnotations()
+    playSound(capture)
+  }
+  // The tried moves in notation, numbered from where the line starts.
+  readonly property string exploreText: {
+    if (!exploreHistory || !explore.at) return ""
+    var from = explore.base.length, parts = []
+    for (var i = from; i < exploreHistory.sans.length; i++) {
+      var n = Math.floor(i / 2) + 1
+      if (i % 2 === 0) parts.push(n + ". " + exploreHistory.sans[i])
+      else parts.push((i === from ? n + "… " : "") + exploreHistory.sans[i])
+    }
+    return parts.join(" ")
+  }
 
   function playerMove(uci, animate) {
+    if (explore) { exploreMove(uci); return }
     if (mode === "puzzle") { puzzleMove(uci, animate); return }
     play(uci, animate)
   }
@@ -380,7 +466,8 @@ Item {
   function resign() {
     if (mode !== "game" || result !== "playing" || moves.length < 1) return
     cancelBot()
-    premove = null
+    premoves = []
+    explore = null
     result = "resigned"
     gameEnded()
     save()
@@ -432,7 +519,8 @@ Item {
   property int lastRatingChange: 0
 
   function gameEnded() {
-    premove = null
+    premoves = []
+    explore = null
     thinking = false
     if (clock && !clock.paused) clock = Clock.pause(clock, Date.now())
     if (restoring) return
@@ -560,10 +648,12 @@ Item {
   }
 
   function stashGame() {
+    explore = null
     if (mode === "game") stash = { moves: moves.slice(), playerColor: playerColor, result: result, casual: casual, counted: counted, review: review, entryId: currentEntryId, clock: Clock.pause(clock, Date.now()) }
   }
 
   function restoreStash() {
+    explore = null
     var back = stash || { moves: [], playerColor: "w", result: "playing", casual: false, counted: false, review: null, entryId: "", clock: Clock.create(timeControl) }
     stash = null
     mode = "game"
@@ -589,7 +679,8 @@ Item {
     stashGame()
     cancelBot()
     cancelAnalysis()
-    premove = null
+    premoves = []
+    explore = null
     mode = "past"
     clock = null
     pastEntry = e
@@ -698,7 +789,8 @@ Item {
     stashGame()
     cancelBot()
     cancelAnalysis()
-    premove = null
+    premoves = []
+    explore = null
     review = null
     mode = "puzzle"
     clock = null
@@ -836,11 +928,17 @@ Item {
     if (!shown && result === "playing") {
       notify(strings.t("notify.botMoved").arg(history.sans[before] || uci), strings.t("status.yourMove"))
     }
-    // A queued premove goes straight in if it still works.
-    if (premove) {
-      var next = Interaction.premoveFor(legal, premove)
-      premove = null
-      if (next && playersTurn) Qt.callLater(function() { root.play(next, true) })
+    // The first queued premove goes straight in if it still works; the rest
+    // wait for the next reply. One that no longer works drops them all.
+    if (premoves.length) {
+      var next = Interaction.premoveFor(legal, premoves[0])
+      var rest = premoves.slice(1)
+      premoves = []
+      if (next && playersTurn) {
+        Qt.callLater(function() {
+          if (root.play(next, true) && root.result === "playing") root.premoves = rest
+        })
+      }
     }
   }
 
@@ -1079,6 +1177,10 @@ Item {
       mode: mode, moves: moves, sans: history.sans, result: result, playerColor: playerColor,
       turn: game.turn, playersTurn: playersTurn, thinking: thinking, elo: elo,
       premove: premove ? Chess.squareName(premove.from) + Chess.squareName(premove.to) : "",
+      premoves: premoves.map(function(p) { return Chess.squareName(p.from) + Chess.squareName(p.to) }),
+      exploring: !!explore,
+      exploreMoves: explore ? Interaction.exploreMoves(explore) : [],
+      exploreText: exploreText,
       hint: hintMove, hintPending: hintPending, drawPending: drawPending, casual: casual, counted: counted,
       notice: notice, status: statusText, open: open, shown: shown, pinned: pinned, panelOpen: panelOpen,
       historyOpen: historyOpen, soundOn: soundOn, viewPly: viewPly, opening: opening,
@@ -1117,6 +1219,10 @@ Item {
     clickSquare(Chess.squareIndex(uci.substr(0, 2)))
     clickSquare(Chess.squareIndex(uci.substr(2, 2)))
     if (pendingPromotion) choosePromotion(uci.length > 4 ? uci.charAt(4) : "q")
+    if (explore) {
+      var tried = Interaction.exploreMoves(explore)
+      return tried.length && tried[tried.length - 1] === uci ? "tried" : "ignored"
+    }
     return premove ? "premove" : moves.length && moves[moves.length - 1] === uci ? "played" : "ignored"
   }
 
@@ -1278,6 +1384,10 @@ Item {
     // Leaves a past game or puzzle for the game it interrupted.
     function back(): void { if (root.mode === "past") root.leavePast(); else root.leavePuzzle() }
     function setClock(side: string, ms: int): void { root.testSetClock(side, ms) }
+    // Trying moves: start from the position shown, or go back to the game.
+    function tryMoves(): void { root.startExplore() }
+    function leaveTry(): void { root.leaveExplore() }
+    function step(delta: int): void { root.viewStep(delta) }
   }
 
   // Loaded by URL rather than as an implicit type, so a plugin reload picks

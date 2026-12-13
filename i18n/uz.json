@@ -113,5 +113,15 @@
   "clock.tooltip": "Vaqt nazorati: %1 (oʻzgartirish uchun bosing yoki aylantiring)",
   "status.flagged": "Vaqtingiz tugadi.",
   "status.botFlagged": "Botning vaqti tugadi. Siz yutdingiz!",
-  "status.flagDraw": "Vaqt tugadi, lekin mat qilishning imkoni yoʻq: durang."
+  "status.flagDraw": "Vaqt tugadi, lekin mat qilishning imkoni yoʻq: durang.",
+  "status.premoves": {
+    "one": "Bot oʻylayapti… (%1 ta oldindan yurish belgilandi, tozalash uchun oʻng tugmani bosing)",
+    "other": "Bot oʻylayapti… (%1 ta oldindan yurish belgilandi, tozalash uchun oʻng tugmani bosing)"
+  },
+  "status.exploring": "Yurishlarni sinash: istalgan tomonni yuring",
+  "status.exploringYourMove": "Yurishlarni sinash. Oʻyinda sizning yurishingiz",
+  "explore.start": "Yurishlarni sinash: ikkala tomon uchun variant oʻynang",
+  "explore.leave": "Oʻyinga qaytish",
+  "explore.line": "Sinalmoqda: %1",
+  "explore.empty": "Variantni sinash uchun istalgan tomonni yuring. Oʻyiningiz oʻzgarmaydi."
 }

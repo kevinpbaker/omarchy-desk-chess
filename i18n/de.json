@@ -113,5 +113,15 @@
   "clock.tooltip": "Bedenkzeit: %1 (klicken oder scrollen zum Ändern)",
   "status.flagged": "Deine Zeit ist abgelaufen.",
   "status.botFlagged": "Die Zeit des Bots ist abgelaufen. Du gewinnst!",
-  "status.flagDraw": "Die Zeit ist abgelaufen, aber Matt ist nicht mehr möglich: Remis."
+  "status.flagDraw": "Die Zeit ist abgelaufen, aber Matt ist nicht mehr möglich: Remis.",
+  "status.premoves": {
+    "one": "Der Bot denkt nach… (%1 Vorauszug gesetzt, Rechtsklick zum Löschen)",
+    "other": "Der Bot denkt nach… (%1 Vorauszüge gesetzt, Rechtsklick zum Löschen)"
+  },
+  "status.exploring": "Züge ausprobieren: beide Seiten ziehen",
+  "status.exploringYourMove": "Züge ausprobieren. In der Partie bist du am Zug",
+  "explore.start": "Züge ausprobieren: eine Variante für beide Seiten spielen",
+  "explore.leave": "Zurück zur Partie",
+  "explore.line": "Ausprobieren: %1",
+  "explore.empty": "Ziehe mit einer beliebigen Seite, um eine Variante auszuprobieren. Deine Partie bleibt unverändert."
 }

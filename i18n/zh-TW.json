@@ -109,5 +109,14 @@
   "clock.tooltip": "時間控制：%1（點按或捲動以變更）",
   "status.flagged": "你超時了。",
   "status.botFlagged": "機器人超時。你贏了！",
-  "status.flagDraw": "時間已到，但無法將死：和棋。"
+  "status.flagDraw": "時間已到，但無法將死：和棋。",
+  "status.premoves": {
+    "other": "機器人正在思考…（已設定 %1 步預先走棋，按右鍵清除）"
+  },
+  "status.exploring": "試走：雙方都可以走",
+  "status.exploringYourMove": "試走中。對局中輪到你走",
+  "explore.start": "試走：為雙方走一條變化",
+  "explore.leave": "回到對局",
+  "explore.line": "試走：%1",
+  "explore.empty": "走任一方來試一條變化。你的對局不會改變。"
 }

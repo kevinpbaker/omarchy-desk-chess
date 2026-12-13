@@ -113,5 +113,15 @@
   "clock.tooltip": "Aikarajoitus: %1 (vaihda napsauttamalla tai vierittämällä)",
   "status.flagged": "Aikasi loppui.",
   "status.botFlagged": "Botin aika loppui. Voitit!",
-  "status.flagDraw": "Aika loppui, mutta mattia ei voi enää tehdä: tasapeli."
+  "status.flagDraw": "Aika loppui, mutta mattia ei voi enää tehdä: tasapeli.",
+  "status.premoves": {
+    "one": "Botti miettii… (%1 ennakkosiirto asetettu, poista oikealla napsautuksella)",
+    "other": "Botti miettii… (%1 ennakkosiirtoa asetettu, poista oikealla napsautuksella)"
+  },
+  "status.exploring": "Siirtojen kokeilu: siirrä kumpaa tahansa puolta",
+  "status.exploringYourMove": "Siirtojen kokeilu. Pelissä on sinun siirtosi",
+  "explore.start": "Kokeile siirtoja: pelaa muunnelma molemmille puolille",
+  "explore.leave": "Takaisin peliin",
+  "explore.line": "Kokeillaan: %1",
+  "explore.empty": "Siirrä kumpaa tahansa puolta kokeillaksesi muunnelmaa. Pelisi ei muutu."
 }

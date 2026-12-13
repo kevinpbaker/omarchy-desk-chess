@@ -109,5 +109,14 @@
   "clock.tooltip": "Kawalan masa: %1 (klik atau tatal untuk menukar)",
   "status.flagged": "Masa anda telah habis.",
   "status.botFlagged": "Masa bot telah habis. Anda menang!",
-  "status.flagDraw": "Masa habis, tetapi tiada cara untuk mematikan: seri."
+  "status.flagDraw": "Masa habis, tetapi tiada cara untuk mematikan: seri.",
+  "status.premoves": {
+    "other": "Bot sedang berfikir… (%1 pra-langkah ditetapkan, klik kanan untuk kosongkan)"
+  },
+  "status.exploring": "Mencuba langkah: gerakkan mana-mana pihak",
+  "status.exploringYourMove": "Mencuba langkah. Giliran anda dalam permainan",
+  "explore.start": "Cuba langkah: mainkan variasi untuk kedua-dua pihak",
+  "explore.leave": "Kembali ke permainan",
+  "explore.line": "Mencuba: %1",
+  "explore.empty": "Gerakkan mana-mana pihak untuk mencuba variasi. Permainan anda tidak berubah."
 }

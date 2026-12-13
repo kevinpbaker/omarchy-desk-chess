@@ -121,5 +121,17 @@
   "clock.tooltip": "Tempo gry: %1 (kliknij lub przewiń, aby zmienić)",
   "status.flagged": "Skończył ci się czas.",
   "status.botFlagged": "Botowi skończył się czas. Wygrywasz!",
-  "status.flagDraw": "Czas minął, ale mat jest niemożliwy: remis."
+  "status.flagDraw": "Czas minął, ale mat jest niemożliwy: remis.",
+  "status.premoves": {
+    "one": "Bot myśli… (%1 premove ustawiony, prawy klik, aby anulować)",
+    "few": "Bot myśli… (%1 premove’y ustawione, prawy klik, aby anulować)",
+    "many": "Bot myśli… (%1 premove’ów ustawionych, prawy klik, aby anulować)",
+    "other": "Bot myśli… (%1 premove’u ustawionego, prawy klik, aby anulować)"
+  },
+  "status.exploring": "Próbowanie ruchów: ruszaj dowolną stroną",
+  "status.exploringYourMove": "Próbowanie ruchów. W partii twój ruch",
+  "explore.start": "Wypróbuj ruchy: zagraj wariant za obie strony",
+  "explore.leave": "Wróć do partii",
+  "explore.line": "Próba: %1",
+  "explore.empty": "Rusz dowolną stroną, aby wypróbować wariant. Twoja partia się nie zmienia."
 }

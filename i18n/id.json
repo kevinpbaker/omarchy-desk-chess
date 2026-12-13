@@ -109,5 +109,14 @@
   "clock.tooltip": "Kontrol waktu: %1 (klik atau gulir untuk mengubah)",
   "status.flagged": "Waktu Anda habis.",
   "status.botFlagged": "Waktu bot habis. Anda menang!",
-  "status.flagDraw": "Waktu habis, tetapi tidak mungkin terjadi skakmat: remis."
+  "status.flagDraw": "Waktu habis, tetapi tidak mungkin terjadi skakmat: remis.",
+  "status.premoves": {
+    "other": "Bot sedang berpikir… (%1 premove dipasang, klik kanan untuk menghapus)"
+  },
+  "status.exploring": "Mencoba langkah: gerakkan pihak mana pun",
+  "status.exploringYourMove": "Mencoba langkah. Giliran Anda di permainan",
+  "explore.start": "Coba langkah: mainkan variasi untuk kedua pihak",
+  "explore.leave": "Kembali ke permainan",
+  "explore.line": "Mencoba: %1",
+  "explore.empty": "Gerakkan pihak mana pun untuk mencoba variasi. Permainan Anda tidak berubah."
 }

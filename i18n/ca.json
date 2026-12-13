@@ -117,5 +117,16 @@
   "clock.tooltip": "Control de temps: %1 (fes clic o desplaça’t per canviar-lo)",
   "status.flagged": "Se t’ha acabat el temps.",
   "status.botFlagged": "Al bot se li ha acabat el temps. Has guanyat!",
-  "status.flagDraw": "S’ha acabat el temps, però no hi ha manera de fer mat: taules."
+  "status.flagDraw": "S’ha acabat el temps, però no hi ha manera de fer mat: taules.",
+  "status.premoves": {
+    "one": "El bot està pensant… (%1 premoviment fixat, clic dret per esborrar-lo)",
+    "many": "El bot està pensant… (%1 de premoviments fixats, clic dret per esborrar-los)",
+    "other": "El bot està pensant… (%1 premoviments fixats, clic dret per esborrar-los)"
+  },
+  "status.exploring": "Provant jugades: mou qualsevol bàndol",
+  "status.exploringYourMove": "Provant jugades. A la partida et toca a tu",
+  "explore.start": "Prova jugades: juga una línia per als dos bàndols",
+  "explore.leave": "Torna a la partida",
+  "explore.line": "Provant: %1",
+  "explore.empty": "Mou qualsevol bàndol per provar una línia. La teva partida no canvia."
 }

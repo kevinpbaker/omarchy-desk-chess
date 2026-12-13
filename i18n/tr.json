@@ -113,5 +113,15 @@
   "clock.tooltip": "Zaman kontrolü: %1 (değiştirmek için tıklayın veya kaydırın)",
   "status.flagged": "Süreniz doldu.",
   "status.botFlagged": "Botun süresi doldu. Kazandınız!",
-  "status.flagDraw": "Süre doldu, ancak mat etmenin yolu yok: berabere."
+  "status.flagDraw": "Süre doldu, ancak mat etmenin yolu yok: berabere.",
+  "status.premoves": {
+    "one": "Bot düşünüyor… (%1 ön hamle ayarlandı, temizlemek için sağ tıklayın)",
+    "other": "Bot düşünüyor… (%1 ön hamle ayarlandı, temizlemek için sağ tıklayın)"
+  },
+  "status.exploring": "Hamle deneme: iki taraftan da oynayın",
+  "status.exploringYourMove": "Hamle deneme. Oyunda sıra sizde",
+  "explore.start": "Hamle dene: iki taraf için bir varyant oynayın",
+  "explore.leave": "Oyuna dön",
+  "explore.line": "Deneniyor: %1",
+  "explore.empty": "Bir varyant denemek için herhangi bir tarafı oynayın. Oyununuz değişmez."
 }

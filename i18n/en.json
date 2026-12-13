@@ -29,6 +29,12 @@
   "status.agreed": "Draw agreed",
   "status.repetition": "Threefold repetition. Draw",
   "status.premove": "Bot is thinking… (premove set, right click to clear)",
+  "status.premoves": {
+    "one": "Bot is thinking… (%1 premove set, right click to clear)",
+    "other": "Bot is thinking… (%1 premoves set, right click to clear)"
+  },
+  "status.exploring": "Trying moves: move either side",
+  "status.exploringYourMove": "Trying moves. It's your move in the game",
   "notify.botMoved": "Chess: the bot played %1",
   "notify.show": "Show board",
   "draw.offer": "Offer a draw",
@@ -113,5 +119,9 @@
   "clock.tooltip": "Time control: %1 (click or scroll to change)",
   "status.flagged": "You ran out of time.",
   "status.botFlagged": "The bot ran out of time. You win!",
-  "status.flagDraw": "Time ran out, but there is no way to mate: draw."
+  "status.flagDraw": "Time ran out, but there is no way to mate: draw.",
+  "explore.start": "Try moves: play out a line for both sides",
+  "explore.leave": "Back to the game",
+  "explore.line": "Trying: %1",
+  "explore.empty": "Move either side to try a line. Your game is not changed."
 }

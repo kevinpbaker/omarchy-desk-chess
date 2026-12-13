@@ -119,6 +119,30 @@ assert.deepEqual(I.click(pctx, sq("a8")).promotion, { from: sq("b7"), to: sq("a8
 assert.equal(I.premoveFor(C.legalMoves(promoState), { from: sq("b7"), to: sq("a8") }), "b7a8q")
 assert.equal(I.premoveFor(C.legalMoves(start), { from: sq("e2"), to: sq("e5") }), "")
 
+// A queue of premoves: each one starts from where the last left the pieces.
+const queued = I.premoveBoard(start.board, [{ from: sq("e2"), to: sq("e4") }, { from: sq("e4"), to: sq("e5") }])
+assert.equal(queued[sq("e5")], "P", "second premove moves the same pawn on")
+assert.equal(queued[sq("e2")], "", "the pawn left e2")
+assert.equal(start.board[sq("e2")], "P", "the real board is untouched")
+const chained = Object.assign({}, thinking, { board: queued, selected: sq("e5") })
+assert.deepEqual(I.click(chained, sq("e6")).premove, { from: sq("e5"), to: sq("e6") })
+assert.equal(I.click(Object.assign({}, thinking, { board: queued }), sq("e5")).selected, sq("e5"), "pick up a premoved piece")
+assert.ok(I.click(thinking, sq("e5")).clear, "a click on an empty square drops the queue")
+assert.ok(!I.click(Object.assign({}, thinking, { selected: sq("e2") }), sq("e2")).clear, "deselecting keeps the queue")
+const castledQueue = I.premoveBoard(C.replay(["e2e4", "e7e5", "g1f3", "b8c6", "f1c4", "g8f6"]).state.board, [{ from: sq("e1"), to: sq("g1") }])
+assert.equal(castledQueue[sq("g1")], "K"); assert.equal(castledQueue[sq("f1")], "R"); assert.equal(castledQueue[sq("h1")], "")
+
+// Trying moves.
+let ex = I.exploreStart(["e2e4"])
+ex = I.exploreAdd(ex, "e7e5"); ex = I.exploreAdd(ex, "g1f3")
+assert.deepEqual(I.exploreMoves(ex), ["e2e4", "e7e5", "g1f3"])
+ex = I.exploreStep(ex, -1)
+assert.deepEqual(I.exploreMoves(ex), ["e2e4", "e7e5"], "step back")
+assert.equal(I.exploreStep(I.exploreStep(ex, -5), 9).at, 2, "steps stay in the line")
+assert.equal(I.exploreAdd(ex, "g1f3").line.length, 2, "the same move steps forward")
+ex = I.exploreAdd(ex, "f1c4")
+assert.deepEqual(ex.line, ["e7e5", "f1c4"], "a different move replaces the rest")
+
 // Review and rating.
 const marks = L.review(["e2e4", "e7e5", "d1h5", "b8c6"], [20, 30, 25, -400, -380], ["e2e4", "e7e5", "g1f3", "", ""], "w")
 assert.equal(marks.length, 1)

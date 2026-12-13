@@ -117,5 +117,16 @@
   "clock.tooltip": "Control de tiempo: %1 (haz clic o desplázate para cambiarlo)",
   "status.flagged": "Se te acabó el tiempo.",
   "status.botFlagged": "Al bot se le acabó el tiempo. ¡Ganaste!",
-  "status.flagDraw": "Se acabó el tiempo, pero no hay forma de dar mate: tablas."
+  "status.flagDraw": "Se acabó el tiempo, pero no hay forma de dar mate: tablas.",
+  "status.premoves": {
+    "one": "El bot está pensando… (%1 premovimiento listo, clic derecho para borrarlo)",
+    "many": "El bot está pensando… (%1 de premovimientos listos, clic derecho para borrarlos)",
+    "other": "El bot está pensando… (%1 premovimientos listos, clic derecho para borrarlos)"
+  },
+  "status.exploring": "Probando jugadas: mueve cualquier bando",
+  "status.exploringYourMove": "Probando jugadas. En la partida es tu turno",
+  "explore.start": "Probar jugadas: juega una línea con ambos bandos",
+  "explore.leave": "Volver a la partida",
+  "explore.line": "Probando: %1",
+  "explore.empty": "Mueve cualquier bando para probar una línea. Tu partida no cambia."
 }

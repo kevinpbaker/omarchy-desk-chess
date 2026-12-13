@@ -113,5 +113,15 @@
   "clock.tooltip": "Tidskontroll: %1 (klicka eller scrolla för att ändra)",
   "status.flagged": "Din tid tog slut.",
   "status.botFlagged": "Botens tid tog slut. Du vinner!",
-  "status.flagDraw": "Tiden tog slut, men matt är inte möjlig: remi."
+  "status.flagDraw": "Tiden tog slut, men matt är inte möjlig: remi.",
+  "status.premoves": {
+    "one": "Boten tänker… (%1 förhandsdrag satt, högerklicka för att rensa)",
+    "other": "Boten tänker… (%1 förhandsdrag satta, högerklicka för att rensa)"
+  },
+  "status.exploring": "Prova drag: flytta för valfri sida",
+  "status.exploringYourMove": "Prova drag. Det är ditt drag i partiet",
+  "explore.start": "Prova drag: spela en variant för båda sidor",
+  "explore.leave": "Tillbaka till partiet",
+  "explore.line": "Provar: %1",
+  "explore.empty": "Flytta för valfri sida för att prova en variant. Ditt parti ändras inte."
 }

@@ -117,5 +117,16 @@
   "clock.tooltip": "Laiko kontrolė: %1 (spustelėkite arba slinkite, kad pakeistumėte)",
   "status.flagged": "Jums baigėsi laikas.",
   "status.botFlagged": "Botui baigėsi laikas. Jūs laimite!",
-  "status.flagDraw": "Laikas baigėsi, bet mato paskelbti neįmanoma: lygiosios."
+  "status.flagDraw": "Laikas baigėsi, bet mato paskelbti neįmanoma: lygiosios.",
+  "status.premoves": {
+    "one": "Botas galvoja… (%1 išankstinis ėjimas nustatytas, dešinysis spustelėjimas juos išvalo)",
+    "few": "Botas galvoja… (%1 išankstiniai ėjimai nustatyti, dešinysis spustelėjimas juos išvalo)",
+    "other": "Botas galvoja… (%1 išankstinių ėjimų nustatyta, dešinysis spustelėjimas juos išvalo)"
+  },
+  "status.exploring": "Ėjimų bandymas: eikite už bet kurią pusę",
+  "status.exploringYourMove": "Ėjimų bandymas. Partijoje jūsų ėjimas",
+  "explore.start": "Bandyti ėjimus: sužaiskite variantą už abi puses",
+  "explore.leave": "Grįžti į partiją",
+  "explore.line": "Bandoma: %1",
+  "explore.empty": "Eikite už bet kurią pusę, kad išbandytumėte variantą. Jūsų partija nesikeičia."
 }

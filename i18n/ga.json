@@ -125,5 +125,18 @@
   "clock.tooltip": "Rialú ama: %1 (cliceáil nó scrollaigh chun é a athrú)",
   "status.flagged": "Rith tú as am.",
   "status.botFlagged": "Rith an bota as am. Bhuaigh tú!",
-  "status.flagDraw": "Rith an t-am amach, ach níl aon bhealach chun marbhsháinn a chur: cluiche cothrom."
+  "status.flagDraw": "Rith an t-am amach, ach níl aon bhealach chun marbhsháinn a chur: cluiche cothrom.",
+  "status.premoves": {
+    "one": "Tá an bota ag smaoineamh… (réamhbhearta socraithe: %1, clic deas chun iad a ghlanadh)",
+    "two": "Tá an bota ag smaoineamh… (réamhbhearta socraithe: %1, clic deas chun iad a ghlanadh)",
+    "few": "Tá an bota ag smaoineamh… (réamhbhearta socraithe: %1, clic deas chun iad a ghlanadh)",
+    "many": "Tá an bota ag smaoineamh… (réamhbhearta socraithe: %1, clic deas chun iad a ghlanadh)",
+    "other": "Tá an bota ag smaoineamh… (réamhbhearta socraithe: %1, clic deas chun iad a ghlanadh)"
+  },
+  "status.exploring": "Bearta á dtriail: bog ceachtar taobh",
+  "status.exploringYourMove": "Bearta á dtriail. Is é do bheartsa é sa chluiche",
+  "explore.start": "Triail bearta: imir líne don dá thaobh",
+  "explore.leave": "Ar ais chuig an gcluiche",
+  "explore.line": "Á thriail: %1",
+  "explore.empty": "Bog ceachtar taobh chun líne a thriail. Ní athraítear do chluiche."
 }

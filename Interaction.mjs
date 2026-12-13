@@ -4,8 +4,10 @@
 //
 // ctx: { board, playerColor, legal (legal moves), selected (square or -1),
 //        playersTurn (bool), botThinking (bool) }
+// While the bot thinks, board is the position with the queued premoves
+// already made, so a premove can follow on from the one before.
 // Returns { selected, move (UCI or ""), promotion ({from,to} or null),
-//           premove ({from,to} or null) }
+//           premove ({from,to} or null), clear (drop the queued premoves) }
 
 import { colorOf, moveToUci } from "./Chess.mjs"
 
@@ -15,7 +17,7 @@ function own(ctx, sq) {
 }
 
 function result(selected) {
-  return { selected, move: "", promotion: null, premove: null }
+  return { selected, move: "", promotion: null, premove: null, clear: false }
 }
 
 // Moving from one square to another now, if the rules allow it.
@@ -49,7 +51,11 @@ export function click(ctx, sq) {
       r.premove = { from: ctx.selected, to: sq }
       return r
     }
-    return result(own(ctx, sq) && sq !== ctx.selected ? sq : -1)
+    if (own(ctx, sq)) return result(sq !== ctx.selected ? sq : -1)
+    // A click on nothing of yours, with nothing picked up, drops the queue.
+    const r = result(-1)
+    r.clear = ctx.selected < 0
+    return r
   }
   return result(-1)
 }
@@ -70,6 +76,26 @@ export function drop(ctx, from, to) {
     return r
   }
   return result(-1)
+}
+
+// The position with the queued premoves made, as they will look if they all
+// go through. Only the pieces move: this is for showing and for choosing the
+// next premove, not for the rules.
+export function premoveBoard(board, premoves) {
+  const out = board.slice()
+  for (const p of premoves || []) {
+    const piece = out[p.from]
+    if (!piece) continue
+    out[p.to] = piece
+    out[p.from] = ""
+    // Castling moves the rook too.
+    if (piece.toLowerCase() === "k" && Math.abs(p.to - p.from) === 2) {
+      const rank = p.from - (p.from % 8), kingSide = p.to > p.from
+      const rookFrom = rank + (kingSide ? 7 : 0), rookTo = kingSide ? p.to - 1 : p.to + 1
+      if (out[rookFrom]) { out[rookTo] = out[rookFrom]; out[rookFrom] = "" }
+    }
+  }
+  return out
 }
 
 // The move a queued premove makes in the new position, or "" when it no
@@ -103,4 +129,27 @@ export function arrowPath(from, to) {
     return [a, corner, b]
   }
   return [a, b]
+}
+
+// Trying moves: a line played from a position in the game, with either side
+// moving. { base: the game's moves up to that position, line: the moves
+// tried, at: how many of them are on the board }. Stepping back keeps the
+// line, so stepping forward replays it; a different move replaces the rest.
+export function exploreStart(base) {
+  return { base: base.slice(), line: [], at: 0 }
+}
+
+export function exploreMoves(ex) {
+  return ex.base.concat(ex.line.slice(0, ex.at))
+}
+
+export function exploreAdd(ex, uci) {
+  if (ex.line[ex.at] === uci) return { base: ex.base, line: ex.line, at: ex.at + 1 }
+  const line = ex.line.slice(0, ex.at).concat([uci]).slice(0, 200)
+  return { base: ex.base, line, at: line.length }
+}
+
+export function exploreStep(ex, delta) {
+  const at = Math.max(0, Math.min(ex.line.length, ex.at + delta))
+  return at === ex.at ? ex : { base: ex.base, line: ex.line, at }
 }

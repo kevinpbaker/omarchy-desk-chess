@@ -5,7 +5,7 @@
   "version": "1.0.0",
   "author": "kevinpbaker",
   "license": "GPL-3.0-or-later",
-  "description": "Pin a themed chess board over your work. Bots 200–2500, clocks, game review, puzzles",
+  "description": "A pinnable, themed chess board. Bots 200–2500, clocks, game review, puzzles",
   "kinds": ["bar-widget", "service"],
   "entryPoints": { "barWidget": "BarWidget.qml", "service": "Service.qml" },
   "barWidget": {

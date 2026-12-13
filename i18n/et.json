@@ -113,5 +113,15 @@
   "clock.tooltip": "Ajakontroll: %1 (muutmiseks klõpsa või keri)",
   "status.flagged": "Sinu aeg sai otsa.",
   "status.botFlagged": "Roboti aeg sai otsa. Sina võitsid!",
-  "status.flagDraw": "Aeg sai otsa, kuid matti pole võimalik anda: viik."
+  "status.flagDraw": "Aeg sai otsa, kuid matti pole võimalik anda: viik.",
+  "status.premoves": {
+    "one": "Robot mõtleb… (%1 eelkäik määratud, paremklõps tühistab)",
+    "other": "Robot mõtleb… (%1 eelkäiku määratud, paremklõps tühistab)"
+  },
+  "status.exploring": "Käikude proovimine: käi kumbagi poolt",
+  "status.exploringYourMove": "Käikude proovimine. Mängus on sinu käik",
+  "explore.start": "Proovi käike: mängi variant läbi mõlema poole eest",
+  "explore.leave": "Tagasi mängu",
+  "explore.line": "Proovimine: %1",
+  "explore.empty": "Käi kumbagi poolt, et varianti proovida. Sinu mäng ei muutu."
 }

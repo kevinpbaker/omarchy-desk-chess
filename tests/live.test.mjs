@@ -12,6 +12,7 @@ import { execFileSync, spawnSync } from "node:child_process"
 import fs from "node:fs"
 import os from "node:os"
 import path from "node:path"
+import * as C from "../Chess.mjs"
 
 const args = process.argv.slice(2)
 const restart = !args.includes("--no-restart")
@@ -108,11 +109,35 @@ const tests = [
     const s = await until(s => s.moves.length === 2 && s.playersTurn, 20000, "the bot's reply")
     check(s.sans[0] === "e4", "SAN of the first move", s)
   }],
-  ["premove plays after the bot's reply", async () => {
+  ["queued premoves play one per bot reply", async () => {
     check(ipc("move", "b1c3") === "played", "b1c3 was not played")
     check(ipc("move", "g1f3") === "premove", "g1f3 was not queued as a premove")
-    const s = await until(s => s.moves.length >= 5, 20000, "the premove")
-    check(s.moves[4] === "g1f3", "the premove went in", s)
+    // The second starts where the first leaves the knight.
+    check(ipc("move", "f3g5") === "premove", "f3g5 was not queued after it")
+    check(snap().premoves.join() === "g1f3,f3g5", "both are queued", snap())
+    shot("premoves")
+    const s = await until(s => s.moves.length >= 7, 30000, "both premoves")
+    check(s.moves[4] === "g1f3" && s.moves[6] === "f3g5", "the premoves went in, in order", s)
+    check(s.premoves.length === 0, "the queue is empty", s)
+  }],
+  ["trying moves plays either side and leaves the game alone", async () => {
+    let s = await until(s => s.playersTurn, 20000, "the player's turn")
+    const real = s.moves.slice()
+    ipc("tryMoves")
+    check(snap().exploring, "trying moves started", snap())
+    const ours = C.legalMoves(C.replay(real).state).map(C.moveToUci)[0]
+    check(ipc("move", ours) === "tried", ours + " was not tried", snap())
+    const theirs = C.legalMoves(C.replay(real.concat([ours])).state).map(C.moveToUci)[0]
+    check(ipc("move", theirs) === "tried", "the bot's side " + theirs + " was not tried", snap())
+    s = snap()
+    check(s.exploreMoves.join() === real.concat([ours, theirs]).join(), "the line", s)
+    check(s.moves.join() === real.join() && !s.thinking, "the game did not move", s)
+    shot("explore")
+    ipc("step", -1)
+    check(snap().exploreMoves.length === real.length + 1, "stepping back in the line", snap())
+    ipc("leaveTry")
+    s = snap()
+    check(!s.exploring && s.moves.join() === real.join() && s.playersTurn, "back to the game as it was", s)
   }],
   ["hint marks the best move and makes the game casual", async () => {
     await until(s => s.playersTurn, 20000, "the player's turn")

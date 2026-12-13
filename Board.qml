@@ -32,7 +32,7 @@ PanelWindow {
   readonly property int panelWidth: s.panelWidth
   // The evaluation bar shows beside the board once a game is reviewed.
   readonly property int evalBarWidth: Style.space(24)
-  readonly property bool showEvalBar: !!s.review
+  readonly property bool showEvalBar: !!s.review && !s.exploring
   readonly property int contentWidth: (showEvalBar ? evalBarWidth + gap : 0) + boardSize + (s.panelOpen ? gap + panelWidth : 0)
 
   screen: {
@@ -52,7 +52,7 @@ PanelWindow {
   // your work. Once a game is over (or a past game is open) a click on the
   // board gives it the keyboard for the arrow keys; clicking any other
   // window takes it back.
-  readonly property bool wantsKeys: s.gameOver || s.mode === "past"
+  readonly property bool wantsKeys: s.gameOver || s.mode === "past" || s.exploring
   WlrLayershell.keyboardFocus: wantsKeys ? WlrKeyboardFocus.OnDemand : WlrKeyboardFocus.None
 
   // Theme colours. Everything follows the current Omarchy theme live: the
@@ -240,7 +240,7 @@ PanelWindow {
       id: keys
       focus: true
       Keys.onPressed: function(event) {
-        if (!window.wantsKeys || s.moves.length === 0) return
+        if (!window.wantsKeys || (s.moves.length === 0 && !s.exploring)) return
         var key = Util.readingKey ? Util.readingKey(event) : event.key
         if (key === Qt.Key_Left) s.viewStep(-1)
         else if (key === Qt.Key_Right) s.viewStep(1)
@@ -526,18 +526,26 @@ PanelWindow {
           LayoutMirroring.enabled: false
           LayoutMirroring.childrenInherit: true
 
-          readonly property bool live: s.viewPly < 0
+          // The game as it stands now (not looking back, not trying moves).
+          readonly property bool current: s.viewPly < 0 && !s.exploring
+          // The pieces can be moved: the game now, or a line being tried.
+          readonly property bool live: current || s.exploring
           readonly property var shown: s.shownState
+          // Queued premoves show their pieces where they will land.
+          readonly property var pieces: current && s.premoves.length ? s.premoveBoard : shown.board
+          readonly property var premoveSquares: {
+            var out = []
+            if (current) for (var i = 0; i < s.premoves.length; i++) out.push(s.premoves[i].from, s.premoves[i].to)
+            return out
+          }
           readonly property var targets: live && s.selected >= 0 ? s.targetsFrom(s.selected) : []
           readonly property int lastFrom: s.shownLastMove ? Chess.squareIndex(s.shownLastMove.substr(0, 2)) : -1
           readonly property int lastTo: s.shownLastMove ? Chess.squareIndex(s.shownLastMove.substr(2, 2)) : -1
           readonly property int checkedKing: s.shownCheck ? shown.board.indexOf(shown.turn === "w" ? "K" : "k") : -1
-          readonly property int premoveFrom: live && s.premove ? s.premove.from : -1
-          readonly property int premoveTo: live && s.premove ? s.premove.to : -1
-          readonly property int hintFrom: live && s.hintMove ? Chess.squareIndex(s.hintMove.substr(0, 2)) : -1
-          readonly property int hintTo: live && s.hintMove ? Chess.squareIndex(s.hintMove.substr(2, 2)) : -1
+          readonly property int hintFrom: current && s.hintMove ? Chess.squareIndex(s.hintMove.substr(0, 2)) : -1
+          readonly property int hintTo: current && s.hintMove ? Chess.squareIndex(s.hintMove.substr(2, 2)) : -1
           // When looking back at a reviewed mistake, where the better move went.
-          readonly property var shownMark: s.viewPly > 0 ? s.markFor(s.viewPly - 1) : null
+          readonly property var shownMark: s.viewPly > 0 && !s.exploring ? s.markFor(s.viewPly - 1) : null
           readonly property int betterFrom: shownMark ? Chess.squareIndex(shownMark.best.substr(0, 2)) : -1
           readonly property int betterTo: shownMark ? Chess.squareIndex(shownMark.best.substr(2, 2)) : -1
 
@@ -562,7 +570,7 @@ PanelWindow {
             target: s
             function onAnimSerialChanged() {
               var uci = s.animMove
-              if (!uci || s.viewPly >= 0) return
+              if (!uci || !boardItem.current) return
               boardItem.flyFrom = Chess.squareIndex(uci.substr(0, 2))
               boardItem.flyTo = Chess.squareIndex(uci.substr(2, 2))
               boardItem.flyPiece = s.game.board[boardItem.flyTo]
@@ -599,7 +607,7 @@ PanelWindow {
                 readonly property int sq: window.flipped ? 63 - index : index
                 readonly property int row: Math.floor(sq / 8)
                 readonly property int file: sq % 8
-                readonly property string piece: boardItem.shown.board[sq]
+                readonly property string piece: boardItem.pieces[sq] || ""
                 readonly property bool isTarget: boardItem.targets.indexOf(sq) >= 0
                 width: window.squareSize
                 height: window.squareSize
@@ -612,7 +620,7 @@ PanelWindow {
                 }
                 Rectangle {
                   anchors.fill: parent
-                  visible: cell.sq === boardItem.premoveFrom || cell.sq === boardItem.premoveTo
+                  visible: boardItem.premoveSquares.indexOf(cell.sq) >= 0
                   color: Util.alpha(window.marker, 0.45)
                 }
                 Rectangle {
@@ -791,7 +799,7 @@ PanelWindow {
               if (mouse.button === Qt.RightButton) {
                 s.selected = -1
                 // A right click first clears a premove; otherwise it draws.
-                if (s.premove) { s.cancelPremove(); boardItem.arrowFrom = -1; return }
+                if (s.premoves.length && boardItem.current) { s.cancelPremove(); boardItem.arrowFrom = -1; return }
                 boardItem.arrowFrom = boardItem.squareAt(mouse.x, mouse.y)
                 boardItem.arrowTo = boardItem.arrowFrom
                 return
@@ -844,7 +852,7 @@ PanelWindow {
           // The piece being dragged, under the pointer.
           PieceImage {
             visible: boardItem.dragging && boardItem.dragFrom >= 0
-            piece: boardItem.dragFrom >= 0 ? s.game.board[boardItem.dragFrom] : ""
+            piece: boardItem.dragFrom >= 0 ? boardItem.pieces[boardItem.dragFrom] || "" : ""
             width: Math.round(window.squareSize * 1.1)
             height: width
             x: boardItem.dragPos.x - width / 2
@@ -1103,14 +1111,32 @@ PanelWindow {
                 : ""
             }
 
+            // The line being tried, or how to start one.
+            PlainText {
+              visible: s.exploring
+              width: parent.width
+              wrapMode: Text.WordWrap
+              maximumLineCount: 4
+              elide: Text.ElideLeft
+              font.pixelSize: Style.font.caption
+              color: window.accent
+              text: s.exploreText ? strings.t("explore.line").arg(s.exploreText) : strings.t("explore.empty")
+            }
+            SmallButton {
+              visible: s.exploring
+              iconText: "󰁍"
+              text: strings.t("explore.leave")
+              onClicked: s.leaveExplore()
+            }
+
             // Step through the game (also the left and right arrow keys).
             Row {
               spacing: Style.spacing.xs
-              visible: s.moves.length > 0
+              visible: s.moves.length > 0 || s.exploring
               IconButton { text: "󰘀"; tooltipText: strings.t("nav.first"); onClicked: s.viewMove(0) }
               IconButton { text: "󰅁"; tooltipText: strings.t("nav.back"); onClicked: s.viewStep(-1) }
               IconButton { text: "󰅂"; tooltipText: strings.t("nav.forward"); onClicked: s.viewStep(1) }
-              IconButton { text: "󰘁"; tooltipText: strings.t("nav.live"); selected: s.viewPly < 0; onClicked: s.viewMove(-1) }
+              IconButton { text: "󰘁"; tooltipText: strings.t("nav.live"); selected: s.exploring ? s.explore.at === s.explore.line.length : s.viewPly < 0; onClicked: s.viewMove(-1) }
             }
 
             // Your estimated rating, and the bot to try next.
@@ -1152,6 +1178,13 @@ PanelWindow {
                   if (s.lichessAllowed) s.startPuzzle()
                   else window.confirmOr("lichess", true, function() { s.allowLichess() })
                 }
+              }
+              IconButton {
+                visible: s.mode !== "puzzle"
+                text: "󰘬"
+                selected: s.exploring
+                tooltipText: s.exploring ? strings.t("explore.leave") : strings.t("explore.start")
+                onClicked: s.exploring ? s.leaveExplore() : s.startExplore()
               }
               IconButton {
                 text: "󰋚"

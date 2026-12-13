@@ -113,5 +113,15 @@
   "clock.tooltip": "Tidskontroll: %1 (klikk eller rull for å endre)",
   "status.flagged": "Tiden din gikk ut.",
   "status.botFlagged": "Botens tid gikk ut. Du vinner!",
-  "status.flagDraw": "Tiden gikk ut, men matt er ikke mulig: remis."
+  "status.flagDraw": "Tiden gikk ut, men matt er ikke mulig: remis.",
+  "status.premoves": {
+    "one": "Boten tenker… (%1 forhåndstrekk satt, høyreklikk for å fjerne)",
+    "other": "Boten tenker… (%1 forhåndstrekk satt, høyreklikk for å fjerne)"
+  },
+  "status.exploring": "Prøver trekk: flytt for begge sider",
+  "status.exploringYourMove": "Prøver trekk. Det er ditt trekk i partiet",
+  "explore.start": "Prøv trekk: spill en variant for begge sider",
+  "explore.leave": "Tilbake til partiet",
+  "explore.line": "Prøver: %1",
+  "explore.empty": "Flytt for en av sidene for å prøve en variant. Partiet ditt endres ikke."
 }

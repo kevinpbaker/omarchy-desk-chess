@@ -113,5 +113,15 @@
   "clock.tooltip": "Időbeosztás: %1 (kattints vagy görgess a módosításhoz)",
   "status.flagged": "Lejárt az időd.",
   "status.botFlagged": "A gép ideje lejárt. Nyertél!",
-  "status.flagDraw": "Lejárt az idő, de mattot adni már nem lehet: döntetlen."
+  "status.flagDraw": "Lejárt az idő, de mattot adni már nem lehet: döntetlen.",
+  "status.premoves": {
+    "one": "A gép gondolkodik… (%1 előlépés beállítva, jobb kattintással törölhető)",
+    "other": "A gép gondolkodik… (%1 előlépés beállítva, jobb kattintással törölhető)"
+  },
+  "status.exploring": "Lépések kipróbálása: lépj bármelyik féllel",
+  "status.exploringYourMove": "Lépések kipróbálása. A játszmában te lépsz",
+  "explore.start": "Lépések kipróbálása: játssz le egy változatot mindkét féllel",
+  "explore.leave": "Vissza a játszmához",
+  "explore.line": "Kipróbálás: %1",
+  "explore.empty": "Lépj bármelyik féllel egy változat kipróbálásához. A játszmád nem változik."
 }

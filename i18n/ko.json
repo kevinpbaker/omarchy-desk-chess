@@ -109,5 +109,14 @@
   "clock.tooltip": "시간 제한: %1 (클릭하거나 스크롤해서 변경)",
   "status.flagged": "시간이 다 됐습니다.",
   "status.botFlagged": "봇의 시간이 다 됐습니다. 승리!",
-  "status.flagDraw": "시간이 다 됐지만 메이트할 방법이 없어 무승부입니다."
+  "status.flagDraw": "시간이 다 됐지만 메이트할 방법이 없어 무승부입니다.",
+  "status.premoves": {
+    "other": "봇이 생각 중… (프리무브 %1개 설정됨, 오른쪽 클릭으로 해제)"
+  },
+  "status.exploring": "수 시험: 양쪽 모두 둘 수 있음",
+  "status.exploringYourMove": "수 시험 중. 게임에서는 내 차례",
+  "explore.start": "수 시험: 양쪽 수순을 직접 둬 보기",
+  "explore.leave": "게임으로 돌아가기",
+  "explore.line": "시험 중: %1",
+  "explore.empty": "어느 쪽이든 움직여 수순을 시험해 보세요. 실제 게임은 바뀌지 않습니다."
 }

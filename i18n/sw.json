@@ -113,5 +113,15 @@
   "clock.tooltip": "Udhibiti wa muda: %1 (bofya au sogeza kubadilisha)",
   "status.flagged": "Muda wako umekwisha.",
   "status.botFlagged": "Muda wa kompyuta umekwisha. Umeshinda!",
-  "status.flagDraw": "Muda umekwisha, lakini hakuna njia ya kutoa shahmati: sare."
+  "status.flagDraw": "Muda umekwisha, lakini hakuna njia ya kutoa shahmati: sare.",
+  "status.premoves": {
+    "one": "Kompyuta inafikiri… (hatua %1 ya mapema imewekwa, bofya kulia kuzifuta)",
+    "other": "Kompyuta inafikiri… (hatua %1 za mapema zimewekwa, bofya kulia kuzifuta)"
+  },
+  "status.exploring": "Kujaribu hatua: sogeza upande wowote",
+  "status.exploringYourMove": "Kujaribu hatua. Ni zamu yako kwenye mchezo",
+  "explore.start": "Jaribu hatua: cheza mfululizo kwa pande zote mbili",
+  "explore.leave": "Rudi kwenye mchezo",
+  "explore.line": "Kujaribu: %1",
+  "explore.empty": "Sogeza upande wowote ili kujaribu mfululizo. Mchezo wako haubadiliki."
 }

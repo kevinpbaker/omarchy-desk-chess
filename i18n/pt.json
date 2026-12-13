@@ -117,5 +117,16 @@
   "clock.tooltip": "Controlo de tempo: %1 (clique ou deslize para alterar)",
   "status.flagged": "O seu tempo esgotou-se.",
   "status.botFlagged": "O tempo do bot esgotou-se. Ganhou!",
-  "status.flagDraw": "O tempo esgotou-se, mas não há forma de dar mate: empate."
+  "status.flagDraw": "O tempo esgotou-se, mas não há forma de dar mate: empate.",
+  "status.premoves": {
+    "one": "O bot está a pensar… (%1 pré-lance definido, clique direito para limpar)",
+    "many": "O bot está a pensar… (%1 de pré-lances definidos, clique direito para limpar)",
+    "other": "O bot está a pensar… (%1 pré-lances definidos, clique direito para limpar)"
+  },
+  "status.exploring": "A testar lances: mova qualquer lado",
+  "status.exploringYourMove": "A testar lances. Na partida, é a sua vez",
+  "explore.start": "Testar lances: jogue uma linha pelos dois lados",
+  "explore.leave": "Voltar à partida",
+  "explore.line": "A testar: %1",
+  "explore.empty": "Mova qualquer lado para testar uma linha. A sua partida não muda."
 }

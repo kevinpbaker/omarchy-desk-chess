@@ -109,5 +109,14 @@
   "clock.tooltip": "Thể thức thời gian: %1 (nhấp hoặc cuộn để đổi)",
   "status.flagged": "Bạn đã hết giờ.",
   "status.botFlagged": "Máy đã hết giờ. Bạn thắng!",
-  "status.flagDraw": "Hết giờ, nhưng không còn cách nào để chiếu hết: hòa."
+  "status.flagDraw": "Hết giờ, nhưng không còn cách nào để chiếu hết: hòa.",
+  "status.premoves": {
+    "other": "Máy đang suy nghĩ… (đã đặt %1 nước đi trước, nhấp chuột phải để xóa)"
+  },
+  "status.exploring": "Thử nước đi: đi cho bên nào cũng được",
+  "status.exploringYourMove": "Đang thử nước đi. Trong ván đấu đến lượt bạn",
+  "explore.start": "Thử nước đi: đi một biến cho cả hai bên",
+  "explore.leave": "Quay lại ván đấu",
+  "explore.line": "Đang thử: %1",
+  "explore.empty": "Đi cho bên nào cũng được để thử một biến. Ván đấu của bạn không thay đổi."
 }

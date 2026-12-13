@@ -117,5 +117,16 @@
   "clock.tooltip": "Cadence : %1 (cliquez ou faites défiler pour changer)",
   "status.flagged": "Vous avez dépassé le temps.",
   "status.botFlagged": "Le bot a dépassé le temps. Vous gagnez !",
-  "status.flagDraw": "Temps écoulé, mais aucun mat n’est possible : partie nulle."
+  "status.flagDraw": "Temps écoulé, mais aucun mat n’est possible : partie nulle.",
+  "status.premoves": {
+    "one": "Le bot réfléchit… (%1 prémouvement enregistré, clic droit pour l’annuler)",
+    "many": "Le bot réfléchit… (%1 de prémouvements enregistrés, clic droit pour les annuler)",
+    "other": "Le bot réfléchit… (%1 prémouvements enregistrés, clic droit pour les annuler)"
+  },
+  "status.exploring": "Essai de coups : jouez pour les deux camps",
+  "status.exploringYourMove": "Essai de coups. À vous de jouer dans la partie",
+  "explore.start": "Essayer des coups : jouez une variante pour les deux camps",
+  "explore.leave": "Retour à la partie",
+  "explore.line": "Essai : %1",
+  "explore.empty": "Jouez pour l’un ou l’autre camp pour essayer une variante. Votre partie n’est pas modifiée."
 }

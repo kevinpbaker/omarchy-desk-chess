@@ -117,5 +117,16 @@
   "clock.tooltip": "Control de timp: %1 (dă clic sau derulează pentru a schimba)",
   "status.flagged": "Ți-a expirat timpul.",
   "status.botFlagged": "Botului i-a expirat timpul. Ai câștigat!",
-  "status.flagDraw": "Timpul a expirat, dar nu se mai poate da mat: remiză."
+  "status.flagDraw": "Timpul a expirat, dar nu se mai poate da mat: remiză.",
+  "status.premoves": {
+    "one": "Botul se gândește… (%1 premutare setată, clic dreapta pentru a le șterge)",
+    "few": "Botul se gândește… (%1 premutări setate, clic dreapta pentru a le șterge)",
+    "other": "Botul se gândește… (%1 de premutări setate, clic dreapta pentru a le șterge)"
+  },
+  "status.exploring": "Încercare mutări: mută oricare parte",
+  "status.exploringYourMove": "Încercare mutări. În partidă este rândul tău",
+  "explore.start": "Încearcă mutări: joacă o variantă pentru ambele părți",
+  "explore.leave": "Înapoi la partidă",
+  "explore.line": "Încercare: %1",
+  "explore.empty": "Mută oricare parte pentru a încerca o variantă. Partida ta nu se schimbă."
 }

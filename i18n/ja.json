@@ -109,5 +109,14 @@
   "clock.tooltip": "持ち時間: %1 (クリックまたはスクロールで変更)",
   "status.flagged": "時間切れです。",
   "status.botFlagged": "ボットの時間切れ。あなたの勝ち!",
-  "status.flagDraw": "時間切れですが、メイトする手段がないため引き分けです。"
+  "status.flagDraw": "時間切れですが、メイトする手段がないため引き分けです。",
+  "status.premoves": {
+    "other": "ボットが考え中… (プレムーブ %1 手設定済み、右クリックで解除)"
+  },
+  "status.exploring": "手を試す: どちらの側も動かせます",
+  "status.exploringYourMove": "手を試しています。対局ではあなたの手番です",
+  "explore.start": "手を試す: 両側の手順を指してみる",
+  "explore.leave": "対局に戻る",
+  "explore.line": "試し中: %1",
+  "explore.empty": "どちらかの側を動かして手順を試せます。対局は変わりません。"
 }

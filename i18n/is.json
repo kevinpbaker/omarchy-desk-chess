@@ -113,5 +113,15 @@
   "clock.tooltip": "Tímamörk: %1 (smelltu eða skrunaðu til að breyta)",
   "status.flagged": "Tíminn þinn rann út.",
   "status.botFlagged": "Tími tölvunnar rann út. Þú vinnur!",
-  "status.flagDraw": "Tíminn rann út, en ekki er hægt að máta: jafntefli."
+  "status.flagDraw": "Tíminn rann út, en ekki er hægt að máta: jafntefli.",
+  "status.premoves": {
+    "one": "Tölvan hugsar… (%1 forleikur skráður, hægrismelltu til að hreinsa)",
+    "other": "Tölvan hugsar… (%1 forleikir skráðir, hægrismelltu til að hreinsa)"
+  },
+  "status.exploring": "Leikir prófaðir: leiktu fyrir hvora hlið sem er",
+  "status.exploringYourMove": "Leikir prófaðir. Þú átt leik í skákinni",
+  "explore.start": "Prófa leiki: leiktu afbrigði fyrir báðar hliðar",
+  "explore.leave": "Aftur í skákina",
+  "explore.line": "Prófað: %1",
+  "explore.empty": "Leiktu fyrir hvora hlið sem er til að prófa afbrigði. Skákinni þinni er ekki breytt."
 }

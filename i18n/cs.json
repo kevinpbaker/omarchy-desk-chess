@@ -117,5 +117,16 @@
   "clock.tooltip": "Tempo: %1 (kliknutím nebo kolečkem změníte)",
   "status.flagged": "Došel vám čas.",
   "status.botFlagged": "Botovi došel čas. Vyhráváte!",
-  "status.flagDraw": "Čas vypršel, ale mat už není možný: remíza."
+  "status.flagDraw": "Čas vypršel, ale mat už není možný: remíza.",
+  "status.premoves": {
+    "one": "Bot přemýšlí… (%1 předtah nastaven, pravým kliknutím zrušíte)",
+    "few": "Bot přemýšlí… (%1 předtahy nastaveny, pravým kliknutím zrušíte)",
+    "other": "Bot přemýšlí… (%1 předtahů nastaveno, pravým kliknutím zrušíte)"
+  },
+  "status.exploring": "Zkoušení tahů: táhněte za kteroukoli stranu",
+  "status.exploringYourMove": "Zkoušení tahů. Ve hře jste na tahu",
+  "explore.start": "Zkusit tahy: zahrajte variantu za obě strany",
+  "explore.leave": "Zpět do hry",
+  "explore.line": "Zkoušíte: %1",
+  "explore.empty": "Táhněte za kteroukoli stranu a vyzkoušejte variantu. Vaše hra se nezmění."
 }

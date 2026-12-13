@@ -1,7 +1,7 @@
-# Desk Chess (io.github.kevinpbaker.chess)
+# Desk Chess
 
 A small chess board that floats in the top right corner of the screen, for a
-game against a bot while you work. Bots from 200 to 2500, clocks, premoves,
+game against a bot. Bots from 200 to 2500, clocks, premoves,
 arrows, game review with an evaluation bar, your estimated rating, past games,
 PGN export and the lichess daily puzzle. It follows your Omarchy theme and
 language.
@@ -47,8 +47,15 @@ Nothing beyond Omarchy for play against the built-in bot. Optional:
 - Install Stockfish button: opens a floating terminal running
   `omarchy-pkg-aur-add stockfish` (AUR, asks for your password there). The
   plugin picks Stockfish up as soon as it is installed.
-- Click or drag pieces. While the bot thinks, the same moves queue a
-  premove (right click clears it).
+- Click or drag pieces. While the bot thinks, the same moves queue premoves,
+  up to 10, each starting where the last left the pieces; they play one per
+  bot reply, and one that is no longer legal drops the rest. A right click,
+  or a click on an empty square, clears them.
+- Try moves (󰘬 in the side panel): play out a line from the position on the
+  board, moving either side, then step back and forth through it or go back
+  to the game. The game itself is not changed and carries on (the bot still
+  replies, the clock still runs). No engine looks at the line, so it does not
+  make a game casual.
 - Side panel: opening name, captured pieces and material lead, the move list
   (click a move, or use the arrows, to look back), review, rating and the
   daily puzzle.
@@ -85,7 +92,7 @@ Nothing beyond Omarchy for play against the built-in bot. Optional:
   clock the bot thinks faster as its time runs down.
 - Arrows and circles: right-drag draws an arrow (bent for knight moves),
   right-click a square for a circle, again to remove; a left click or a
-  move clears them. A right click with a premove set clears the premove.
+  move clears them. A right click with premoves queued clears them first.
 - Move sounds (off by default) and a notification when the bot moves while
   the board is hidden.
 - IPC: `omarchy-shell io.github.kevinpbaker.chess toggle|open|close|pin|panel|history|openLatest|copyPgn|newGame|hint|review|puzzle|timeControl <id>`.

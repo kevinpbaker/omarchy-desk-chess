@@ -121,5 +121,17 @@
   "clock.tooltip": "Časovna kontrola: %1 (kliknite ali podrsajte za spremembo)",
   "status.flagged": "Zmanjkalo vam je časa.",
   "status.botFlagged": "Botu je zmanjkalo časa. Zmagali ste!",
-  "status.flagDraw": "Čas je potekel, a mat ni mogoč: remi."
+  "status.flagDraw": "Čas je potekel, a mat ni mogoč: remi.",
+  "status.premoves": {
+    "one": "Bot razmišlja… (%1 vnaprejšnja poteza je nastavljena, desni klik za preklic)",
+    "two": "Bot razmišlja… (%1 vnaprejšnji potezi sta nastavljeni, desni klik za preklic)",
+    "few": "Bot razmišlja… (%1 vnaprejšnje poteze so nastavljene, desni klik za preklic)",
+    "other": "Bot razmišlja… (%1 vnaprejšnjih potez je nastavljenih, desni klik za preklic)"
+  },
+  "status.exploring": "Preizkušanje potez: vlecite za katero koli stran",
+  "status.exploringYourMove": "Preizkušanje potez. V partiji ste na potezi",
+  "explore.start": "Preizkusite poteze: odigrajte varianto za obe strani",
+  "explore.leave": "Nazaj na partijo",
+  "explore.line": "Preizkušanje: %1",
+  "explore.empty": "Vlecite za katero koli stran, da preizkusite varianto. Vaša partija se ne spremeni."
 }

@@ -34,7 +34,10 @@ Nothing beyond Omarchy for play against the built-in bot. Optional:
 - Bar button: left click shows or hides the board, right click pins it.
 - Unpinned, the board stays on the workspace it was opened on. Pinned, it
   follows you to every workspace and is restored after a shell restart.
-- Drag the header to move it. It never takes keyboard focus.
+- Drag the header to move it. While you play it never takes the keyboard.
+  After a game (or in a past game), click the board and the left and right
+  arrow keys step through the moves, Home and End jump to the start and end;
+  clicking another window gives the keyboard back.
 - Bot rating: 200 to 2500 in steps of 100 (the - and + buttons, or scroll on
   the rating). Without Stockfish, the built-in engine plays every rating and
   tops out near 1500. With Stockfish it plays every rating: from 1400 up held

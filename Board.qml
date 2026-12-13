@@ -48,7 +48,12 @@ PanelWindow {
   mask: Region { item: card }
   WlrLayershell.namespace: "io.github.kevinpbaker.chess"
   WlrLayershell.layer: WlrLayer.Top
-  WlrLayershell.keyboardFocus: WlrKeyboardFocus.None
+  // While playing, the board never takes the keyboard, so typing stays with
+  // your work. Once a game is over (or a past game is open) a click on the
+  // board gives it the keyboard for the arrow keys; clicking any other
+  // window takes it back.
+  readonly property bool wantsKeys: s.gameOver || s.mode === "past"
+  WlrLayershell.keyboardFocus: wantsKeys ? WlrKeyboardFocus.OnDemand : WlrKeyboardFocus.None
 
   // Theme colours. Everything follows the current Omarchy theme live: the
   // card is a popup surface (popups.* in the theme's shell.toml), and the
@@ -169,13 +174,21 @@ PanelWindow {
     id: captures
     property var pieces: []
     property int lead: 0
-    spacing: -Math.round(Style.space(20) * 0.25)
-    height: Style.space(20)
+    // Overlap a quarter of a piece, more when the row would not fit the
+    // panel (up to all 15 pieces plus the lead).
+    readonly property real pieceSize: Style.space(20)
+    readonly property real room: window.panelWidth - (lead > 0 ? leadText.implicitWidth : 0)
+    readonly property int gaps: pieces.length - 1 + (lead > 0 ? 1 : 0)
+    spacing: gaps > 0
+      ? Math.min(-Math.round(pieceSize * 0.25), (room - pieceSize * pieces.length) / gaps)
+      : 0
+    height: pieceSize
     Repeater {
       model: captures.pieces
       delegate: PieceImage { piece: modelData; width: Style.space(20); height: width }
     }
     PlainText {
+      id: leadText
       visible: captures.lead > 0
       leftPadding: Style.space(8)
       anchors.verticalCenter: parent.verticalCenter
@@ -219,6 +232,23 @@ PanelWindow {
     Behavior on opacity { NumberAnimation { duration: Style.duration(180); easing.type: Easing.OutCubic } }
     Behavior on scale {
       NumberAnimation { duration: Style.duration(180); easing.type: Easing.Bezier; easing.bezierCurve: Style.easeOut }
+    }
+
+    // Arrow keys step through the game: left and right a move at a time,
+    // Home to the start, End back to the end.
+    Item {
+      id: keys
+      focus: true
+      Keys.onPressed: function(event) {
+        if (!window.wantsKeys || s.moves.length === 0) return
+        var key = Util.readingKey ? Util.readingKey(event) : event.key
+        if (key === Qt.Key_Left) s.viewStep(-1)
+        else if (key === Qt.Key_Right) s.viewStep(1)
+        else if (event.key === Qt.Key_Home) s.viewMove(0)
+        else if (event.key === Qt.Key_End) s.viewMove(-1)
+        else return
+        event.accepted = true
+      }
     }
 
     // Resize grip. The right and top edges stay put, so it lives in the
@@ -958,16 +988,6 @@ PanelWindow {
             width: parent.width
             spacing: Style.spacing.sm
 
-            // Step through the game.
-            Row {
-              spacing: Style.spacing.xs
-              visible: s.moves.length > 0
-              IconButton { text: "󰘀"; tooltipText: strings.t("nav.first"); onClicked: s.viewMove(0) }
-              IconButton { text: "󰅁"; tooltipText: strings.t("nav.back"); onClicked: s.viewStep(-1) }
-              IconButton { text: "󰅂"; tooltipText: strings.t("nav.forward"); onClicked: s.viewStep(1) }
-              IconButton { text: "󰘁"; tooltipText: strings.t("nav.live"); selected: s.viewPly < 0; onClicked: s.viewMove(-1) }
-            }
-
             // Review: the button, then the summary and the better move.
             SmallButton {
               visible: s.canReview
@@ -1068,16 +1088,29 @@ PanelWindow {
                     .arg(strings.tn("review.inaccuracies", s.review.counts.inaccuracy).arg(s.review.counts.inaccuracy))
                 : strings.t("review.clean")) : ""
             }
+            // Kept in place (one line, empty when the move shown has no
+            // mark) so the buttons below do not move while stepping.
             PlainText {
-              visible: !!boardItem.shownMark
+              visible: !!s.review
               width: parent.width
-              wrapMode: Text.WordWrap
+              elide: Text.ElideRight
+              maximumLineCount: 1
               font.pixelSize: Style.font.caption
               color: window.accent
               text: boardItem.shownMark
                 ? strings.t(boardItem.shownMark.side === "bot" ? "review.botBetter" : "review.better")
                     .arg(s.sanOf(boardItem.shownMark.best, boardItem.shownMark.ply))
                 : ""
+            }
+
+            // Step through the game (also the left and right arrow keys).
+            Row {
+              spacing: Style.spacing.xs
+              visible: s.moves.length > 0
+              IconButton { text: "󰘀"; tooltipText: strings.t("nav.first"); onClicked: s.viewMove(0) }
+              IconButton { text: "󰅁"; tooltipText: strings.t("nav.back"); onClicked: s.viewStep(-1) }
+              IconButton { text: "󰅂"; tooltipText: strings.t("nav.forward"); onClicked: s.viewStep(1) }
+              IconButton { text: "󰘁"; tooltipText: strings.t("nav.live"); selected: s.viewPly < 0; onClicked: s.viewMove(-1) }
             }
 
             // Your estimated rating, and the bot to try next.

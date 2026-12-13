@@ -5,7 +5,7 @@
   "version": "1.0.0",
   "author": "kevinpbaker",
   "license": "GPL-3.0-or-later",
-  "description": "A small themed chess board you can pin over your work and play against bots rated 200 to 2500",
+  "description": "Pin a themed chess board over your work. Bots 200–2500, clocks, game review, puzzles",
   "kinds": ["bar-widget", "service"],
   "entryPoints": { "barWidget": "BarWidget.qml", "service": "Service.qml" },
   "barWidget": {

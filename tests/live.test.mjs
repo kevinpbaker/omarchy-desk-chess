@@ -88,7 +88,9 @@ function putBack() {
     fs.rmSync(historyFile, { force: true })
     if (!backup.historyDir) fs.rmSync(historyDir, { recursive: true, force: true })
   }
-  if (backup.clipboard) spawnSync("wl-copy", [], { input: backup.clipboard })
+  // wl-copy leaves a process behind to serve the clipboard; it must not
+  // hold our pipes, or spawnSync waits for it forever.
+  if (backup.clipboard) spawnSync("wl-copy", [], { input: backup.clipboard, stdio: ["pipe", "ignore", "ignore"] })
 }
 process.on("exit", restore)
 process.on("SIGINT", () => process.exit(130))

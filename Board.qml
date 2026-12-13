@@ -56,7 +56,8 @@ PanelWindow {
   // user's ~/.config/omarchy/shell.toml, can set any of these in a [chess]
   // section (a hex colour or a role name such as accent), each with an
   // optional -alpha companion:
-  //   light-square, dark-square, white-piece, black-piece, highlight, check
+  //   light-square, dark-square, white-piece, black-piece, piece-outline,
+  //   highlight, check, arrow
   readonly property color fg: Commons.Color.popups.text
   readonly property color bg: Commons.Color.popups.background
   readonly property color accent: Commons.Color.accent
@@ -86,8 +87,43 @@ PanelWindow {
     function part(v) { var h = Math.round(Math.max(0, Math.min(1, v)) * 255).toString(16); return h.length < 2 ? "0" + h : h }
     return "#" + part(c.r) + part(c.g) + part(c.b)
   }
-  readonly property color highlight: themed("highlight", accent, 0.38)
+  // The selection ring and last-move tint use the accent, unless it is too
+  // close to the squares to see (grey accents); then the theme's text colour.
+  readonly property color pointer: Math.min(apart(accent, lightSquare), apart(accent, darkSquare)) >= 0.1 ? accent : fg
+  readonly property color highlight: themed("highlight", pointer, 0.38)
   readonly property color checkGlow: themed("check", Commons.Color.urgent, 0.55)
+
+  // Arrows, circles, hints and premoves must stand out from both kinds of
+  // square and from the pieces they cross. Of the theme's own signal
+  // colours (warning, urgent, accent), the one furthest from all four in
+  // OKLab, a perceptual colour space, is used; when none is far enough
+  // (greyscale or single-hue themes), a classic orange. A theme can set it
+  // outright with [chess] arrow.
+  function oklab(c) {
+    function lin(v) { return v <= 0.04045 ? v / 12.92 : Math.pow((v + 0.055) / 1.055, 2.4) }
+    var r = lin(c.r), g = lin(c.g), b = lin(c.b)
+    var l = Math.cbrt(0.4122214708 * r + 0.5363325363 * g + 0.0514459929 * b)
+    var m = Math.cbrt(0.2119034982 * r + 0.6806995451 * g + 0.1073969566 * b)
+    var t = Math.cbrt(0.0883024619 * r + 0.2817188376 * g + 0.6299787005 * b)
+    return [0.2104542553 * l + 0.7936177850 * m - 0.0040720468 * t,
+            1.9779984951 * l - 2.4285922050 * m + 0.4505937099 * t,
+            0.0259040371 * l + 0.7827717662 * m - 0.8086757660 * t]
+  }
+  function apart(a, b) {
+    var x = oklab(a), y = oklab(b)
+    return Math.sqrt(Math.pow(x[0] - y[0], 2) + Math.pow(x[1] - y[1], 2) + Math.pow(x[2] - y[2], 2))
+  }
+  function standsOut(c) {
+    return Math.min(apart(c, lightSquare), apart(c, darkSquare), apart(c, whitePiece), apart(c, blackPiece))
+  }
+  readonly property color pickedMarker: {
+    var options = [Commons.Color.warning, Commons.Color.urgent, accent]
+    var best = options[0]
+    for (var i = 1; i < options.length; i++) if (standsOut(options[i]) > standsOut(best)) best = options[i]
+    var orange = Qt.color("#f08c1c")
+    return standsOut(best) >= 0.2 || standsOut(best) >= standsOut(orange) ? best : orange
+  }
+  readonly property color marker: themed("arrow", pickedMarker, 1.0)
 
   function themed(key, fallback, alpha) {
     // Reading shellValues makes this re-run when the theme changes.
@@ -415,6 +451,9 @@ PanelWindow {
             radius: Style.space(3)
             color: window.blackPiece
             clip: true
+            // An edge, so the white share does not melt into light themes.
+            border.color: Util.alpha(window.fg, 0.55)
+            border.width: Math.max(1, Style.space(1))
 
             Rectangle {
               width: parent.width
@@ -544,7 +583,7 @@ PanelWindow {
                 Rectangle {
                   anchors.fill: parent
                   visible: cell.sq === boardItem.premoveFrom || cell.sq === boardItem.premoveTo
-                  color: Util.alpha(Commons.Color.warning, 0.4)
+                  color: Util.alpha(window.marker, 0.45)
                 }
                 Rectangle {
                   anchors.centerIn: parent
@@ -558,7 +597,7 @@ PanelWindow {
                   anchors.fill: parent
                   visible: cell.sq === s.selected && boardItem.live
                   color: "transparent"
-                  border.color: window.accent
+                  border.color: window.pointer
                   border.width: Math.max(2, Style.space(3))
                 }
                 // Hint, or the better move in a review.
@@ -569,7 +608,7 @@ PanelWindow {
                   visible: cell.sq === boardItem.hintFrom || cell.sq === boardItem.hintTo
                     || cell.sq === boardItem.betterFrom || cell.sq === boardItem.betterTo
                   color: "transparent"
-                  border.color: boardItem.shownMark ? window.accent : Commons.Color.warning
+                  border.color: boardItem.shownMark ? window.accent : window.marker
                   border.width: Math.max(2, Style.space(3))
                 }
 
@@ -641,8 +680,8 @@ PanelWindow {
               var list = s.annotations.concat(preview)
               if (!list.length) return
               ctx.globalAlpha = 0.8
-              ctx.fillStyle = window.hex(Commons.Color.warning)
-              ctx.strokeStyle = window.hex(Commons.Color.warning)
+              ctx.fillStyle = window.hex(window.marker)
+              ctx.strokeStyle = window.hex(window.marker)
               for (var i = 0; i < list.length; i++) {
                 var a = list[i]
                 if (a.from === a.to) {
@@ -682,6 +721,10 @@ PanelWindow {
 
             onPreviewChanged: requestPaint()
             onWidthChanged: requestPaint()
+            Connections {
+              target: window
+              function onMarkerChanged() { arrowLayer.requestPaint() }
+            }
             Connections {
               target: s
               function onAnnotationsChanged() { arrowLayer.requestPaint() }
@@ -971,6 +1014,11 @@ PanelWindow {
                   ctx.arc(xFor(marks[i].ply + 1), yFor(marks[i].ply + 1), Style.space(2.5), 0, Math.PI * 2)
                   ctx.fill()
                 }
+                ctx.strokeStyle = window.hex(window.fg)
+                ctx.globalAlpha = 0.55
+                ctx.lineWidth = 1
+                ctx.strokeRect(0.5, 0.5, width - 1, height - 1)
+                ctx.globalAlpha = 1
                 ctx.strokeStyle = window.hex(window.accent)
                 ctx.lineWidth = Math.max(1, Style.space(2))
                 ctx.beginPath(); ctx.moveTo(xFor(s.shownPly), 0); ctx.lineTo(xFor(s.shownPly), height); ctx.stroke()

@@ -44,7 +44,7 @@ Item {
   readonly property bool playersTurn: mode === "game" ? result === "playing" && game.turn === playerColor && !thinking
     : puzzleState === "solving" && game.turn === playerColor && !puzzleReplying
   readonly property bool check: Chess.inCheck(game)
-  readonly property string opening: Openings.openingName(mode === "game" ? moves : [])
+  readonly property string opening: Openings.openingName(mode !== "puzzle" ? moves : [])
   readonly property bool gameOver: mode === "game" && result !== "playing"
   readonly property bool canReview: (gameOver || mode === "past") && !review && moves.length > 0
 
@@ -1271,6 +1271,8 @@ Item {
     function sound(): void { root.toggleSound() }
     function arrow(from: string, to: string): void { root.annotate(Chess.squareIndex(from), Chess.squareIndex(to)) }
     function view(ply: int): void { root.viewMove(ply) }
+    // One click on a square, as the player would (selects a piece).
+    function click(square: string): void { root.clickSquare(Chess.squareIndex(square)) }
     // A new game with these moves (space separated) already played.
     function loadGame(list: string): void { root.testLoad(list) }
     // Leaves a past game or puzzle for the game it interrupted.

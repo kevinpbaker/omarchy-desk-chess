@@ -131,7 +131,12 @@ piece-outline = "#1f1f1f"
 highlight    = "accent"
 highlight-alpha = 0.4
 check        = "urgent"
+arrow        = "warning"
 ```
+
+Without an `arrow` setting, arrows, circles, hints and premoves take whichever
+of the theme's warning, urgent and accent colours stands out most from the
+squares and pieces, or orange when none stands out enough.
 
 ## Credits
 

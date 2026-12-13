@@ -14,7 +14,7 @@ language.
 omarchy plugin add https://github.com/kevinpbaker/omarchy-desk-chess --enable
 ```
 
-The chess button (󰡘) goes on the right of the bar. Needs Omarchy 4.6 or later.
+A knight button goes on the right of the bar. Needs Omarchy 4.6 or later.
 
 ## Requirements
 
@@ -51,7 +51,7 @@ Nothing beyond Omarchy for play against the built-in bot. Optional:
   up to 10, each starting where the last left the pieces; they play one per
   bot reply, and one that is no longer legal drops the rest. A right click,
   or a click on an empty square, clears them.
-- Try moves (󰘬 in the side panel): play out a line from the position on the
+- Try moves (the branch button in the side panel): play out a line from the position on the
   board, moving either side, then step back and forth through it or go back
   to the game. The game itself is not changed and carries on (the bot still
   replies, the clock still runs). No engine looks at the line, so it does not

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "io.github.kevinpbaker.chess",
+  "name": "Chess",
+  "version": "1.0.0",
+  "author": "kevinpbaker",
+  "license": "GPL-3.0-or-later",
+  "description": "A small themed chess board you can pin over your work and play against bots rated 200 to 2500",
+  "kinds": ["bar-widget", "service"],
+  "entryPoints": { "barWidget": "BarWidget.qml", "service": "Service.qml" },
+  "barWidget": {
+    "displayName": "Chess",
+    "description": "Opens a pinnable chess board to play bots rated 200 to 2500",
+    "category": "Games",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}

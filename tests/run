@@ -1,0 +1,8 @@
+#!/bin/sh
+# Unit tests, then (unless --unit) the live tests against the running shell.
+set -e
+cd "$(dirname "$0")/.."
+node tests/chess.test.mjs
+node tests/i18n.test.mjs
+[ "$1" = "--unit" ] && exit 0
+node tests/live.test.mjs "$@"

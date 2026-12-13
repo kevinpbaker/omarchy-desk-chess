@@ -538,6 +538,27 @@ export { MATE }
 
 // Picks a move for the side to move at a rating. Returns a UCI string or "".
 // `random` is injectable for tests.
+// Every legal move's score for the side to move, from a search to `depth`
+// within `timeMs` (the deepest finished pass): { uci: centipawns }.
+export function scoreMoves(state, depth, timeMs) {
+  const moves = legalMoves(state)
+  const ctx = { nodes: 0, deadline: Date.now() + timeMs, quiet: 4 }
+  let scored = moves.map(m => ({ m, s: 0 }))
+  let rootOrder = ordered(state, moves)
+  for (let d = 1; d <= depth; d++) {
+    try {
+      scored = scoreRoot(ctx, state, rootOrder, d)
+      rootOrder = scored.slice().sort((a, b) => b.s - a.s).map(x => x.m)
+    } catch (e) {
+      if (e instanceof Timeout) break
+      throw e
+    }
+  }
+  const out = {}
+  for (const x of scored) out[moveToUci(x.m)] = Math.abs(x.s) > MATE / 2 ? Math.sign(x.s) * 30000 : x.s
+  return out
+}
+
 export function bestMove(state, elo, random, maxMs) {
   const rand = random || Math.random
   const moves = legalMoves(state)

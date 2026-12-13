@@ -4,6 +4,7 @@
 //   best     - full-strength best move and score (hints, draw offers)
 //   analyse  - score and best move of every position in a game (review)
 import * as Chess from "./Chess.mjs"
+import * as Human from "./Human.mjs"
 
 function whiteScore(state, score) { return state.turn === "w" ? score : -score }
 
@@ -21,7 +22,10 @@ WorkerScript.onMessage = function(msg) {
     }
     WorkerScript.sendMessage({ id: msg.id, type: "analyse", evals: evals, best: best })
   } else {
-    const move = Chess.bestMove(game.state, msg.elo, undefined, msg.maxMs || 0)
+    // Below 1200 the bot picks like a person would from scored moves.
+    const move = msg.elo < Human.HUMAN_BELOW
+      ? Human.choose(game.state, Chess.scoreMoves(game.state, 3, msg.maxMs > 0 ? Math.min(600, msg.maxMs) : 600), msg.elo, Math.random, msg.moves)
+      : Chess.bestMove(game.state, msg.elo, undefined, msg.maxMs || 0)
     WorkerScript.sendMessage({ id: msg.id, type: "move", move: move })
   }
 }

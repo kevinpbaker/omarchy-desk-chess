@@ -6,6 +6,7 @@ import qs.Commons
 import qs.Commons as Commons
 import "Chess.mjs" as Chess
 import "Interaction.mjs" as Interaction
+import "Human.mjs" as Human
 import "Learning.mjs" as Learning
 import "Openings.mjs" as Openings
 import "History.mjs" as History
@@ -913,12 +914,6 @@ Item {
     requestId++
     thinking = true
     if (useStockfish) {
-      // Low ratings throw in a deliberate random move now and then.
-      if (Math.random() < Chess.stockfishProfile(elo).blunder) {
-        var id = requestId
-        Qt.callLater(function() { root.botReplied(id, Chess.randomMove(root.game)) })
-        return
-      }
       askStockfish(requestId)
     } else {
       worker.sendMessage({ type: "move", id: requestId, moves: moves, elo: elo, maxMs: botBudget() })
@@ -1014,9 +1009,15 @@ Item {
   property int fishRequest: -1
   property bool fishAnswered: false
 
+  // Below 1200 Stockfish scores every move and the bot picks like a person
+  // would (Human.mjs); above, it plays at its own limited strength.
+  property bool fishHuman: false
+  property var fishInfo: null
   function askStockfish(id) {
     fishRequest = id
     fishAnswered = false
+    fishHuman = elo < Human.HUMAN_BELOW
+    fishInfo = Human.newInfo()
     if (fish.running) fish.running = false
     fish.running = true
     fishTimeout.restart()
@@ -1026,14 +1027,18 @@ Item {
     id: fish
     command: [root.stockfishPath]
     stdinEnabled: true
-    onStarted: fish.write(Chess.stockfishCommands(root.moves, root.elo, root.botBudget()))
+    onStarted: fish.write(root.fishHuman ? Human.stockfishCommands(root.moves, root.elo)
+      : Chess.stockfishCommands(root.moves, root.elo, root.botBudget()))
     stdout: SplitParser {
       onRead: function(line) {
-        if (root.fishAnswered || line.indexOf("bestmove ") !== 0) return
+        if (root.fishAnswered) return
+        if (root.fishHuman && line.indexOf("info ") === 0) { Human.readInfo(line, root.fishInfo); return }
+        if (line.indexOf("bestmove ") !== 0) return
         root.fishAnswered = true
         fishTimeout.stop()
         var uci = line.split(" ")[1] || ""
         fish.write("quit\n")
+        if (root.fishHuman && Chess.isUci(uci)) uci = Human.choose(root.game, root.fishInfo.scores, root.elo, Math.random, root.moves) || uci
         root.botReplied(root.fishRequest, Chess.isUci(uci) ? uci : "")
       }
     }

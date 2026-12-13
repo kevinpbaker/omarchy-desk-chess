@@ -2,6 +2,7 @@
 import assert from "node:assert/strict"
 import * as C from "../Chess.mjs"
 import * as I from "../Interaction.mjs"
+import * as Hu from "../Human.mjs"
 import * as L from "../Learning.mjs"
 import { openingName } from "../Openings.mjs"
 import * as H from "../History.mjs"
@@ -288,5 +289,46 @@ assert.deepEqual(I.annotate(ann, -1, 4), ann)
 assert.deepEqual(I.arrowPath(52, 36), [[4, 6], [4, 4]])
 assert.deepEqual(I.arrowPath(62, 45), [[6, 7], [6, 5], [5, 5]], "knight arrows bend, long leg first")
 assert.deepEqual(I.arrowPath(62, 52), [[6, 7], [4, 7], [4, 6]])
+
+
+// Human-like low bots.
+{
+  // Stockfish lines are read into scores for the side to move.
+  const acc = Hu.newInfo()
+  Hu.readInfo("info depth 5 seldepth 7 multipv 1 score cp 35 nodes 900 pv e2e4 e7e5", acc)
+  Hu.readInfo("info depth 6 seldepth 8 multipv 1 score cp 28 nodes 1900 pv e2e4 e7e5", acc)
+  Hu.readInfo("info depth 6 seldepth 8 multipv 2 score mate -3 nodes 1900 pv f2f3 e7e5", acc)
+  Hu.readInfo("info string NNUE evaluation", acc)
+  assert.equal(acc.scores.e2e4, 28, "the deepest score is kept")
+  assert.ok(acc.scores.f2f3 < -29000, "being mated scores very low")
+
+  // Reproducible random numbers.
+  const seeded = seed => () => (seed = (seed * 16807) % 2147483647) / 2147483647
+  const start = C.initialState()
+  const flat = {}
+  for (const m of C.legalMoves(start)) flat[C.moveToUci(m)] = 0
+  // From the start, with every move scored equal, natural moves dominate.
+  const counts = {}
+  const rnd = seeded(7)
+  for (let i = 0; i < 2000; i++) { const u = Hu.choose(start, flat, 400, rnd); counts[u] = (counts[u] || 0) + 1 }
+  const edge = (counts.a2a3 || 0) + (counts.a2a4 || 0) + (counts.h2h3 || 0) + (counts.h2h4 || 0)
+  const centre = (counts.e2e4 || 0) + (counts.d2d4 || 0) + (counts.e2e3 || 0) + (counts.d2d3 || 0)
+  assert.ok(centre > edge * 4, "centre pawns far more often than edge pawns " + centre + "/" + edge)
+
+  // A hanging queen: stronger bots take it almost always, weak ones often.
+  const hang = C.replay(["e2e4", "d7d5", "d1h5", "c8g4", "h5d5"]).state // black to move; Qxd5 available
+  const takes = elo => {
+    const r = seeded(11 + elo)
+    const sc = {}
+    for (const m of C.legalMoves(hang)) sc[C.moveToUci(m)] = C.moveToUci(m) === "d8d5" ? 800 : -100
+    let n = 0
+    for (let i = 0; i < 500; i++) if (Hu.choose(hang, sc, elo, r) === "d8d5") n++
+    return n / 500
+  }
+  assert.ok(takes(1100) > 0.85, "a 1100 takes a free queen " + takes(1100))
+  assert.ok(takes(200) > 0.4 && takes(200) < takes(1100), "a 200 often does, less reliably " + takes(200))
+  assert.ok(Hu.profile(200).temp > Hu.profile(1100).temp && Hu.profile(200).blind > Hu.profile(1100).blind)
+  assert.equal(Hu.choose(C.replay(["f2f3", "e7e5", "g2g4", "d8h4"]).state, {}, 500), "", "no move when mated")
+}
 
 console.log("ok")

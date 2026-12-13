@@ -42,9 +42,13 @@ Nothing beyond Omarchy for play against the built-in bot. Optional:
 - Bot rating: 200 to 2500 in steps of 100 (the - and + buttons, or scroll on
   the rating). Without Stockfish, the built-in engine plays every rating and
   tops out near 1500. With Stockfish it plays every rating: from 1400 up held
-  to the rating by its calibrated `UCI_Elo` limiter, below that weakened with
-  a low Skill Level, a shallow search and deliberate random moves (these lower
-  ratings are approximate).
+  to the rating by its calibrated `UCI_Elo` limiter. Below 1400 the bots try to play like
+  people at that level (`Human.mjs`): the engine scores every move, and the
+  bot picks among them with a tolerance for worse moves that grows as the
+  rating drops, favouring moves that look natural (captures, checks,
+  development, central pawns, castling, saving an attacked piece) over
+  aimless ones, and sometimes not seeing what you threaten at all, which is
+  how beginners hang pieces. These lower ratings are approximate.
 - Install Stockfish button: opens a floating terminal running
   `omarchy-pkg-aur-add stockfish` (AUR, asks for your password there). The
   plugin picks Stockfish up as soon as it is installed.

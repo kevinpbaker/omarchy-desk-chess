@@ -123,5 +123,22 @@
   "explore.start": "Prófa leiki: leiktu afbrigði fyrir báðar hliðar",
   "explore.leave": "Aftur í skákina",
   "explore.line": "Prófað: %1",
-  "explore.empty": "Leiktu fyrir hvora hlið sem er til að prófa afbrigði. Skákinni þinni er ekki breytt."
+  "explore.empty": "Leiktu fyrir hvora hlið sem er til að prófa afbrigði. Skákinni þinni er ekki breytt.",
+  "help.open": "Svona notarðu borðið",
+  "help.title": "Svona notarðu borðið",
+  "help.moving.title": "Að færa menn",
+  "help.moving.body": "Smelltu á mann og síðan á reitinn sem hann fer á, eða dragðu hann þangað. Punktar sýna reitina sem hann nær til, hringir mennina sem hann getur drepið. Peð á síðustu reitaröð spyr hvað það eigi að verða.",
+  "help.premoves.title": "Forleikir",
+  "help.premoves.body": "Á meðan tölvan hugsar geturðu haldið áfram að leika: allt að 10 leikir fara í biðröð og einn er leikinn við hverju svari. Hægrismellur, eða smellur á auðan reit, hreinsar þá.",
+  "help.arrows.title": "Örvar og hringir",
+  "help.arrows.body": "Dragðu með hægri músarhnappi frá einum reit til annars fyrir ör, hægrismelltu á reit fyrir hring. Teiknaðu sama aftur til að fjarlægja það; vinstrismellur hreinsar allt.",
+  "help.try.title": "Prófa leiki",
+  "help.try.body": "Greiningarhnappurinn í hliðarspjaldinu leikur afbrigði frá stöðunni sem er sýnd, fyrir hvora hlið sem er. Skákin þín breytist ekki og heldur áfram.",
+  "help.review.title": "Greining og fyrri skákir",
+  "help.review.body": "Eftir skák gefur „Greina skákina“ hverjum leik einkunn og sýnir matsstiku og graf. Smelltu á leik eða grafið til að hoppa þangað, eða smelltu á borðið og notaðu ← og → (Home og End fyrir upphaf og endi). Loknar skákir eru geymdar undir sögu-hnappinum.",
+  "help.clock.title": "Tölva og klukka",
+  "help.clock.body": "− og + við hlið stiga tölvunnar, eða að skruna á þeim, breyta styrk hennar. Klukkuhnappurinn neðst stillir tímamörkin: smelltu eða skrunaðu á honum. Með vísbendingum eða leikjum teknum til baka telst skákin ekki til stiga.",
+  "help.window.title": "Glugginn",
+  "help.window.body": "Dragðu hausinn til að færa borðið og haldfangið í neðra vinstra horninu til að breyta stærðinni. Nælan heldur því á öllum vinnusvæðum. Á meðan þú teflir tekur það aldrei lyklaborðið.",
+  "help.close": "Smelltu hvar sem er til að loka."
 }

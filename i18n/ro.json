@@ -128,5 +128,22 @@
   "explore.start": "Încearcă mutări: joacă o variantă pentru ambele părți",
   "explore.leave": "Înapoi la partidă",
   "explore.line": "Încercare: %1",
-  "explore.empty": "Mută oricare parte pentru a încerca o variantă. Partida ta nu se schimbă."
+  "explore.empty": "Mută oricare parte pentru a încerca o variantă. Partida ta nu se schimbă.",
+  "help.open": "Cum folosești tabla",
+  "help.title": "Cum folosești tabla",
+  "help.moving.title": "Mutarea pieselor",
+  "help.moving.body": "Dă clic pe o piesă, apoi pe pătratul unde merge, sau trage-o acolo. Punctele marchează pătratele în care poate ajunge, inelele piesele pe care le poate captura. Un pion pe ultimul rând te întreabă în ce să se transforme.",
+  "help.premoves.title": "Premutări",
+  "help.premoves.body": "Cât timp botul se gândește, continuă să muți: până la 10 mutări intră la coadă și se joacă una la fiecare răspuns. Un clic dreapta, sau un clic pe un pătrat gol, le șterge.",
+  "help.arrows.title": "Săgeți și cercuri",
+  "help.arrows.body": "Trage cu clic dreapta de la un pătrat la altul pentru o săgeată, dă clic dreapta pe un pătrat pentru un cerc. Desenează-l din nou ca să-l elimini; un clic stânga le șterge pe toate.",
+  "help.try.title": "Încearcă mutări",
+  "help.try.body": "Butonul de variantă din panoul lateral joacă o variantă din poziția afișată, mutând pentru oricare parte. Partida ta nu se schimbă și continuă.",
+  "help.review.title": "Analiză și partide anterioare",
+  "help.review.body": "După o partidă, „Analizează partida” notează fiecare mutare și afișează bara și graficul de evaluare. Dă clic pe o mutare sau pe grafic ca să sari acolo, ori dă clic pe tablă și folosește ← și → (Home și End pentru început și sfârșit). Partidele terminate se păstrează la butonul de istoric.",
+  "help.clock.title": "Bot și ceas",
+  "help.clock.body": "− și + de lângă ratingul botului, sau derularea pe el, îi schimbă puterea. Butonul de cronometru din subsol setează controlul de timp: dă clic sau derulează pe el. Cu indicii sau mutări luate înapoi, partida nu contează pentru rating.",
+  "help.window.title": "Fereastra",
+  "help.window.body": "Trage de antet ca să muți tabla și de mânerul din colțul din stânga jos ca s-o redimensionezi. Pioneza o păstrează pe toate spațiile de lucru. Cât timp joci, nu îți ia niciodată tastatura.",
+  "help.close": "Dă clic oriunde pentru a închide."
 }

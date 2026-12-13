@@ -123,5 +123,22 @@
   "explore.start": "Jaribu hatua: cheza mfululizo kwa pande zote mbili",
   "explore.leave": "Rudi kwenye mchezo",
   "explore.line": "Kujaribu: %1",
-  "explore.empty": "Sogeza upande wowote ili kujaribu mfululizo. Mchezo wako haubadiliki."
+  "explore.empty": "Sogeza upande wowote ili kujaribu mfululizo. Mchezo wako haubadiliki.",
+  "help.open": "Jinsi ya kutumia ubao",
+  "help.title": "Jinsi ya kutumia ubao",
+  "help.moving.title": "Kusogeza vipande",
+  "help.moving.body": "Bofya kipande, kisha mraba kinakoenda, au kiburute hadi hapo. Vitone vinaonyesha miraba kinayoweza kufikia, na pete vipande kinavyoweza kukamata. Askari kwenye safu ya mwisho huuliza ageuke kuwa nini.",
+  "help.premoves.title": "Hatua za mapema",
+  "help.premoves.body": "Kompyuta inapofikiri, endelea kusogeza: hadi hatua 10 hupangwa foleni na moja huchezwa kwa kila jibu. Kubofya kulia, au kubofya mraba mtupu, huzifuta.",
+  "help.arrows.title": "Mishale na duara",
+  "help.arrows.body": "Buruta kwa kitufe cha kulia kutoka mraba mmoja hadi mwingine upate mshale, bofya kulia mraba upate duara. Chora tena ili kuiondoa; kubofya kushoto hufuta zote.",
+  "help.try.title": "Kujaribu hatua",
+  "help.try.body": "Kitufe cha tawi kwenye paneli ya pembeni hucheza mfululizo kutoka kwenye nafasi inayoonyeshwa, kwa upande wowote. Mchezo wako haubadiliki na unaendelea.",
+  "help.review.title": "Uchambuzi na michezo iliyopita",
+  "help.review.body": "Baada ya mchezo, “Chambua mchezo” hupima kila hatua na kuonyesha upau na grafu ya tathmini. Bofya hatua au grafu kwenda hapo, au bofya ubao na utumie ← na → (Home na End kwa mwanzo na mwisho). Michezo iliyokwisha huhifadhiwa chini ya kitufe cha historia.",
+  "help.clock.title": "Kompyuta na saa",
+  "help.clock.body": "− na + kando ya kiwango cha kompyuta, au kusogeza juu yake, hubadilisha nguvu yake. Kitufe cha kipima muda chini hupanga udhibiti wa muda: bofya au sogeza juu yake. Ukitumia vidokezo au kurudisha hatua, mchezo hauhesabiwi kwenye kiwango.",
+  "help.window.title": "Dirisha",
+  "help.window.body": "Buruta kichwa ili kusogeza ubao, na mshiko kwenye kona ya chini kushoto ili kubadilisha ukubwa wake. Pini huuweka kwenye kila eneo la kazi. Unapocheza, hauchukui kibodi yako kamwe.",
+  "help.close": "Bofya popote ili kufunga."
 }

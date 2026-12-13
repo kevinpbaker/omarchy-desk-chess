@@ -128,5 +128,22 @@
   "explore.start": "Prova jugades: juga una línia per als dos bàndols",
   "explore.leave": "Torna a la partida",
   "explore.line": "Provant: %1",
-  "explore.empty": "Mou qualsevol bàndol per provar una línia. La teva partida no canvia."
+  "explore.empty": "Mou qualsevol bàndol per provar una línia. La teva partida no canvia.",
+  "help.open": "Com fer servir el tauler",
+  "help.title": "Com fer servir el tauler",
+  "help.moving.title": "Moure peces",
+  "help.moving.body": "Fes clic en una peça i després a la casella on va, o arrossega-la fins allà. Els punts marquen les caselles on pot arribar, els anells les peces que pot capturar. Un peó a l’última fila et pregunta en què s’ha de convertir.",
+  "help.premoves.title": "Premoviments",
+  "help.premoves.body": "Mentre el bot pensa, continua movent: fins a 10 jugades es posen a la cua i se’n juga una per resposta. Un clic dret, o un clic en una casella buida, les esborra.",
+  "help.arrows.title": "Fletxes i cercles",
+  "help.arrows.body": "Arrossega amb el botó dret d’una casella a una altra per fer una fletxa, o fes clic dret en una casella per fer un cercle. Torna’l a dibuixar per treure’l; un clic esquerre els esborra tots.",
+  "help.try.title": "Provar jugades",
+  "help.try.body": "El botó de variant del plafó lateral juga una línia des de la posició mostrada, movent qualsevol dels bàndols. La teva partida no canvia i continua.",
+  "help.review.title": "Anàlisi i partides anteriors",
+  "help.review.body": "Després d’una partida, «Analitza la partida» puntua cada jugada i mostra la barra i el gràfic d’avaluació. Fes clic en una jugada o al gràfic per anar-hi, o fes clic al tauler i fes servir ← i → (Home i End per a l’inici i el final). Les partides acabades es guarden al botó d’historial.",
+  "help.clock.title": "Bot i rellotge",
+  "help.clock.body": "− i + al costat de la puntuació del bot, o desplaçar-te a sobre, canvien la seva força. El botó del rellotge al peu fixa el control de temps: fes-hi clic o desplaça’t. Amb pistes o jugades desfetes, la partida no compta per a la puntuació.",
+  "help.window.title": "La finestra",
+  "help.window.body": "Arrossega la capçalera per moure el tauler, i la nansa de la cantonada inferior esquerra per canviar-ne la mida. La xinxeta el manté a tots els espais de treball. Mentre jugues, mai no et pren el teclat.",
+  "help.close": "Fes clic a qualsevol lloc per tancar."
 }

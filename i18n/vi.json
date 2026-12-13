@@ -118,5 +118,22 @@
   "explore.start": "Thử nước đi: đi một biến cho cả hai bên",
   "explore.leave": "Quay lại ván đấu",
   "explore.line": "Đang thử: %1",
-  "explore.empty": "Đi cho bên nào cũng được để thử một biến. Ván đấu của bạn không thay đổi."
+  "explore.empty": "Đi cho bên nào cũng được để thử một biến. Ván đấu của bạn không thay đổi.",
+  "help.open": "Cách dùng bàn cờ",
+  "help.title": "Cách dùng bàn cờ",
+  "help.moving.title": "Đi quân",
+  "help.moving.body": "Nhấp vào một quân rồi nhấp vào ô nó sẽ đến, hoặc kéo nó tới đó. Dấu chấm đánh dấu các ô nó đi được, vòng tròn viền đánh dấu các quân nó ăn được. Tốt đến hàng cuối sẽ hỏi bạn muốn phong thành quân gì.",
+  "help.premoves.title": "Nước đi trước",
+  "help.premoves.body": "Trong lúc máy suy nghĩ, cứ tiếp tục đi: tối đa 10 nước được xếp hàng và mỗi lần máy đáp lại sẽ đi một nước. Nhấp chuột phải, hoặc nhấp vào ô trống, sẽ xóa chúng.",
+  "help.arrows.title": "Mũi tên và hình tròn",
+  "help.arrows.body": "Kéo chuột phải từ ô này sang ô khác để vẽ mũi tên, nhấp chuột phải vào một ô để vẽ hình tròn. Vẽ lại lần nữa để xóa; nhấp chuột trái sẽ xóa hết.",
+  "help.try.title": "Thử nước đi",
+  "help.try.body": "Nút rẽ nhánh ở bảng bên đi một biến từ thế cờ đang hiển thị, cho bên nào cũng được. Ván của bạn không thay đổi và vẫn tiếp tục.",
+  "help.review.title": "Phân tích và ván đã chơi",
+  "help.review.body": "Sau ván, “Phân tích ván” chấm điểm từng nước và hiện thanh cùng biểu đồ đánh giá. Nhấp vào một nước hoặc biểu đồ để nhảy tới đó, hoặc nhấp vào bàn cờ và dùng ← và → (Home và End để về đầu và cuối). Các ván đã xong được lưu ở nút lịch sử.",
+  "help.clock.title": "Máy và đồng hồ",
+  "help.clock.body": "− và + cạnh hệ số của máy, hoặc cuộn chuột trên đó, sẽ đổi sức mạnh của máy. Nút hẹn giờ ở chân trang đặt thể thức thời gian: nhấp hoặc cuộn trên nó. Dùng gợi ý hoặc đi lại thì ván không được tính hệ số.",
+  "help.window.title": "Cửa sổ",
+  "help.window.body": "Kéo thanh tiêu đề để di chuyển bàn cờ, và kéo tay nắm ở góc dưới bên trái để đổi kích thước. Ghim giữ bàn cờ trên mọi không gian làm việc. Khi bạn đang chơi, nó không bao giờ chiếm bàn phím.",
+  "help.close": "Nhấp vào bất kỳ đâu để đóng."
 }

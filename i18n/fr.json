@@ -128,5 +128,22 @@
   "explore.start": "Essayer des coups : jouez une variante pour les deux camps",
   "explore.leave": "Retour à la partie",
   "explore.line": "Essai : %1",
-  "explore.empty": "Jouez pour l’un ou l’autre camp pour essayer une variante. Votre partie n’est pas modifiée."
+  "explore.empty": "Jouez pour l’un ou l’autre camp pour essayer une variante. Votre partie n’est pas modifiée.",
+  "help.open": "Comment utiliser l’échiquier",
+  "help.title": "Comment utiliser l’échiquier",
+  "help.moving.title": "Déplacer les pièces",
+  "help.moving.body": "Cliquez sur une pièce, puis sur sa case d’arrivée, ou faites-la glisser. Les points marquent les cases qu’elle peut atteindre, les anneaux les pièces qu’elle peut prendre. Un pion sur la dernière rangée demande en quoi se promouvoir.",
+  "help.premoves.title": "Prémouvements",
+  "help.premoves.body": "Pendant que le bot réfléchit, continuez à jouer : jusqu’à 10 coups se mettent en file et sont joués un par réponse. Un clic droit, ou un clic sur une case vide, les efface.",
+  "help.arrows.title": "Flèches et cercles",
+  "help.arrows.body": "Glissez avec le bouton droit d’une case à une autre pour une flèche, faites un clic droit sur une case pour un cercle. Tracez-en un à nouveau pour le retirer ; un clic gauche les efface tous.",
+  "help.try.title": "Essayer des coups",
+  "help.try.body": "Le bouton de variante du panneau latéral joue une ligne depuis la position affichée, pour l’un ou l’autre camp. Votre partie n’est pas modifiée et continue.",
+  "help.review.title": "Analyse et parties précédentes",
+  "help.review.body": "Après une partie, « Analyser la partie » note chaque coup et affiche la barre et le graphique d’évaluation. Cliquez sur un coup ou sur le graphique pour y aller, ou cliquez sur l’échiquier et utilisez ← et → (Home et End pour le début et la fin). Les parties terminées sont conservées sous le bouton d’historique.",
+  "help.clock.title": "Bot et pendule",
+  "help.clock.body": "− et + à côté du classement du bot, ou la molette dessus, changent sa force. Le bouton de minuterie en bas règle la cadence : cliquez ou faites défiler. Les indices et les reprises de coup rendent une partie non classée.",
+  "help.window.title": "La fenêtre",
+  "help.window.body": "Faites glisser l’en-tête pour déplacer l’échiquier, et la poignée du coin inférieur gauche pour le redimensionner. L’épingle le garde sur tous les espaces de travail. Pendant que vous jouez, il ne prend jamais le clavier.",
+  "help.close": "Cliquez n’importe où pour fermer."
 }

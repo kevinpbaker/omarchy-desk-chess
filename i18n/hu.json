@@ -123,5 +123,22 @@
   "explore.start": "Lépések kipróbálása: játssz le egy változatot mindkét féllel",
   "explore.leave": "Vissza a játszmához",
   "explore.line": "Kipróbálás: %1",
-  "explore.empty": "Lépj bármelyik féllel egy változat kipróbálásához. A játszmád nem változik."
+  "explore.empty": "Lépj bármelyik féllel egy változat kipróbálásához. A játszmád nem változik.",
+  "help.open": "A tábla használata",
+  "help.title": "A tábla használata",
+  "help.moving.title": "Bábuk mozgatása",
+  "help.moving.body": "Kattints egy bábura, majd arra a mezőre, ahová lép, vagy húzd oda. A pöttyök jelzik, hová léphet, a gyűrűk, mely bábukat ütheti. Az utolsó sorba ért gyalog megkérdezi, mivé változzon.",
+  "help.premoves.title": "Előlépések",
+  "help.premoves.body": "Amíg a gép gondolkodik, lépj tovább: legfeljebb 10 lépés áll sorba, és minden válaszra egy játszódik le. Jobb kattintás vagy egy üres mezőre kattintás törli őket.",
+  "help.arrows.title": "Nyilak és körök",
+  "help.arrows.body": "Jobb gombbal húzz egyik mezőről a másikra egy nyílhoz, kattints jobb gombbal egy mezőre egy körhöz. Rajzold újra, hogy eltávolítsd; egy bal kattintás mindet törli.",
+  "help.try.title": "Lépések kipróbálása",
+  "help.try.body": "Az oldalpanel elágazás gombja változatot játszik le a látható állásból, bármelyik féllel lépve. A játszmád nem változik, és folytatódik.",
+  "help.review.title": "Elemzés és korábbi játszmák",
+  "help.review.body": "Játszma után a „Játszma elemzése” minden lépést értékel, és megmutatja az értékelősávot és a grafikont. Kattints egy lépésre vagy a grafikonra, hogy odaugorj, vagy kattints a táblára, és használd a ← és → billentyűt (Home és End az elejéhez és a végéhez). A befejezett játszmák az előzmények gomb alatt maradnak meg.",
+  "help.clock.title": "Gép és óra",
+  "help.clock.body": "A gép értékszáma melletti − és +, vagy a görgetés rajta, módosítja az erejét. A lábléc időzítő gombja állítja az időbeosztást: kattints rá vagy görgess rajta. Tipp vagy lépésvisszavonás után a játszma nem számít bele az értékszámba.",
+  "help.window.title": "Az ablak",
+  "help.window.body": "A fejlécet húzva mozgathatod a táblát, a bal alsó sarokban lévő fogantyúval átméretezheted. A rajzszög minden munkaterületen megtartja. Játék közben sosem veszi el a billentyűzetedet.",
+  "help.close": "Kattints bárhová a bezáráshoz."
 }

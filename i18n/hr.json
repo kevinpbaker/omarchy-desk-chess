@@ -128,5 +128,22 @@
   "explore.start": "Isprobajte poteze: odigrajte varijantu za obje strane",
   "explore.leave": "Natrag na partiju",
   "explore.line": "Isprobavanje: %1",
-  "explore.empty": "Igrajte za bilo koju stranu da isprobate varijantu. Vaša partija se ne mijenja."
+  "explore.empty": "Igrajte za bilo koju stranu da isprobate varijantu. Vaša partija se ne mijenja.",
+  "help.open": "Kako koristiti ploču",
+  "help.title": "Kako koristiti ploču",
+  "help.moving.title": "Pomicanje figura",
+  "help.moving.body": "Kliknite figuru, zatim polje na koje ide, ili je povucite onamo. Točke označavaju polja do kojih može doći, prstenovi figure koje može uzeti. Pješak na posljednjem redu pita u što da se promovira.",
+  "help.premoves.title": "Potezi unaprijed",
+  "help.premoves.body": "Dok bot razmišlja, nastavite igrati: do 10 poteza staje u red i igra se po jedan za svaki odgovor. Desni klik ili klik na prazno polje briše ih.",
+  "help.arrows.title": "Strelice i krugovi",
+  "help.arrows.body": "Povucite desnom tipkom s jednog polja na drugo za strelicu, desnim klikom na polje dobivate krug. Nacrtajte ga ponovno da ga uklonite; lijevi klik briše sve.",
+  "help.try.title": "Isprobavanje poteza",
+  "help.try.body": "Gumb za grananje u bočnoj ploči odigrava varijantu iz prikazane pozicije, potezima bilo koje strane. Vaša partija se ne mijenja i teče dalje.",
+  "help.review.title": "Analiza i prošle partije",
+  "help.review.body": "Nakon partije „Analiziraj partiju” ocjenjuje svaki potez i prikazuje traku i graf procjene. Kliknite potez ili graf da skočite onamo, ili kliknite ploču i koristite ← i → (Home i End za početak i kraj). Završene partije čuvaju se pod gumbom povijesti.",
+  "help.clock.title": "Bot i sat",
+  "help.clock.body": "− i + pokraj rejtinga bota, ili pomicanje kotačića na njemu, mijenjaju njegovu jačinu. Gumb mjerača vremena u podnožju postavlja tempo igre: kliknite ili pomaknite kotačić. Uz pomoć ili vraćene poteze partija se ne računa u rejting.",
+  "help.window.title": "Prozor",
+  "help.window.body": "Povucite zaglavlje da pomaknete ploču, a hvataljku u donjem lijevom kutu da promijenite veličinu. Pribadača je drži na svakom radnom prostoru. Dok igrate, nikad vam ne uzima tipkovnicu.",
+  "help.close": "Kliknite bilo gdje za zatvaranje."
 }

@@ -128,5 +128,22 @@
   "explore.start": "Testar lances: jogue uma linha pelos dois lados",
   "explore.leave": "Voltar à partida",
   "explore.line": "Testando: %1",
-  "explore.empty": "Mova qualquer lado para testar uma linha. Sua partida não muda."
+  "explore.empty": "Mova qualquer lado para testar uma linha. Sua partida não muda.",
+  "help.open": "Como usar o tabuleiro",
+  "help.title": "Como usar o tabuleiro",
+  "help.moving.title": "Mover peças",
+  "help.moving.body": "Clique em uma peça e depois na casa de destino, ou arraste-a até lá. Pontos marcam as casas que ela alcança, anéis as peças que ela pode capturar. Um peão na última fileira pergunta em que se promover.",
+  "help.premoves.title": "Pré-lances",
+  "help.premoves.body": "Enquanto o bot pensa, continue jogando: até 10 lances entram na fila e são jogados um por resposta. Um clique direito, ou um clique numa casa vazia, limpa todos.",
+  "help.arrows.title": "Setas e círculos",
+  "help.arrows.body": "Arraste com o botão direito de uma casa para outra para fazer uma seta, ou clique com o botão direito numa casa para fazer um círculo. Desenhe de novo para remover; um clique esquerdo limpa tudo.",
+  "help.try.title": "Testar lances",
+  "help.try.body": "O botão de variante no painel lateral joga uma linha a partir da posição mostrada, movendo qualquer um dos lados. Sua partida não muda e continua.",
+  "help.review.title": "Análise e partidas anteriores",
+  "help.review.body": "Depois de uma partida, “Analisar partida” avalia cada lance e mostra a barra e o gráfico de avaliação. Clique em um lance ou no gráfico para ir até lá, ou clique no tabuleiro e use ← e → (Home e End para o início e o fim). As partidas terminadas ficam no botão de histórico.",
+  "help.clock.title": "Bot e relógio",
+  "help.clock.body": "− e + ao lado do rating do bot, ou rolar sobre ele, mudam sua força. O botão do relógio no rodapé define o controle de tempo: clique ou role. Com dicas ou lances desfeitos, a partida não conta para o rating.",
+  "help.window.title": "A janela",
+  "help.window.body": "Arraste o cabeçalho para mover o tabuleiro e a alça no canto inferior esquerdo para redimensioná-lo. O alfinete o mantém em todas as áreas de trabalho. Enquanto você joga, ele nunca toma o seu teclado.",
+  "help.close": "Clique em qualquer lugar para fechar."
 }

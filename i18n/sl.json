@@ -133,5 +133,22 @@
   "explore.start": "Preizkusite poteze: odigrajte varianto za obe strani",
   "explore.leave": "Nazaj na partijo",
   "explore.line": "Preizkušanje: %1",
-  "explore.empty": "Vlecite za katero koli stran, da preizkusite varianto. Vaša partija se ne spremeni."
+  "explore.empty": "Vlecite za katero koli stran, da preizkusite varianto. Vaša partija se ne spremeni.",
+  "help.open": "Kako uporabljati šahovnico",
+  "help.title": "Kako uporabljati šahovnico",
+  "help.moving.title": "Premikanje figur",
+  "help.moving.body": "Kliknite figuro in nato polje, kamor gre, ali jo povlecite tja. Pike označujejo polja, ki jih doseže, obročki figure, ki jih lahko vzame. Kmet na zadnji vrsti vpraša, v kaj naj se spremeni.",
+  "help.premoves.title": "Vnaprejšnje poteze",
+  "help.premoves.body": "Medtem ko bot razmišlja, kar nadaljujte: do 10 potez se postavi v vrsto in ob vsakem odgovoru se odigra ena. Desni klik ali klik na prazno polje jih počisti.",
+  "help.arrows.title": "Puščice in krogi",
+  "help.arrows.body": "Povlecite z desnim gumbom z enega polja na drugo za puščico, desno kliknite polje za krog. Narišite ga znova, da ga odstranite; levi klik počisti vse.",
+  "help.try.title": "Preizkušanje potez",
+  "help.try.body": "Gumb za razvejitev v stranski plošči odigra varianto iz prikazane pozicije, s potezami za katerokoli stran. Vaša partija se ne spremeni in teče naprej.",
+  "help.review.title": "Analiza in pretekle partije",
+  "help.review.body": "Po partiji »Analiziraj partijo« oceni vsako potezo ter prikaže vrstico in graf ocene. Kliknite potezo ali graf, da skočite tja, ali kliknite šahovnico in uporabite ← in → (Home in End za začetek in konec). Končane partije so shranjene pod gumbom zgodovine.",
+  "help.clock.title": "Bot in ura",
+  "help.clock.body": "− in + ob ratingu bota ali drsenje po njem spremenijo njegovo moč. Gumb časovnika v nogi nastavi časovno kontrolo: kliknite ali podrsajte po njem. Z namigi ali vrnjenimi potezami se partija ne šteje v rating.",
+  "help.window.title": "Okno",
+  "help.window.body": "Povlecite glavo, da premaknete šahovnico, in ročico v spodnjem levem kotu, da spremenite velikost. Žebljiček jo ohranja na vseh delovnih površinah. Med igro vam nikoli ne vzame tipkovnice.",
+  "help.close": "Kliknite kjerkoli, da zaprete."
 }

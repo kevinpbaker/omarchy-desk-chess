@@ -128,5 +128,22 @@
   "explore.start": "Probar jugadas: juega una línea con ambos bandos",
   "explore.leave": "Volver a la partida",
   "explore.line": "Probando: %1",
-  "explore.empty": "Mueve cualquier bando para probar una línea. Tu partida no cambia."
+  "explore.empty": "Mueve cualquier bando para probar una línea. Tu partida no cambia.",
+  "help.open": "Cómo usar el tablero",
+  "help.title": "Cómo usar el tablero",
+  "help.moving.title": "Mover piezas",
+  "help.moving.body": "Haz clic en una pieza y luego en la casilla de destino, o arrástrala ahí. Los puntos marcan las casillas a las que puede llegar, los anillos las piezas que puede capturar. Un peón en la última fila te pregunta en qué convertirse.",
+  "help.premoves.title": "Premovimientos",
+  "help.premoves.body": "Mientras el bot piensa, sigue moviendo: hasta 10 jugadas quedan en cola y se juega una por respuesta. Un clic derecho, o un clic en una casilla vacía, las borra.",
+  "help.arrows.title": "Flechas y círculos",
+  "help.arrows.body": "Arrastra con el botón derecho de una casilla a otra para una flecha, o haz clic derecho en una casilla para un círculo. Dibújalo de nuevo para quitarlo; un clic izquierdo los borra todos.",
+  "help.try.title": "Probar jugadas",
+  "help.try.body": "El botón de variantes del panel lateral juega una línea desde la posición mostrada, moviendo cualquiera de los bandos. Tu partida no cambia y sigue.",
+  "help.review.title": "Análisis y partidas anteriores",
+  "help.review.body": "Después de una partida, “Analizar partida” califica cada jugada y muestra la barra y la gráfica de evaluación. Haz clic en una jugada o en la gráfica para ir ahí, o haz clic en el tablero y usa ← y → (Home y End para el inicio y el final). Las partidas terminadas se guardan en el botón de historial.",
+  "help.clock.title": "Bot y reloj",
+  "help.clock.body": "− y + junto a la puntuación del bot, o desplazarte sobre ella, cambian su fuerza. El botón del reloj en la parte inferior fija el control de tiempo: haz clic o desplázate sobre él. Con pistas o jugadas deshechas, la partida no cuenta para la puntuación.",
+  "help.window.title": "La ventana",
+  "help.window.body": "Arrastra el encabezado para mover el tablero y el asa de la esquina inferior izquierda para cambiar su tamaño. El pin lo mantiene en todos los espacios de trabajo. Mientras juegas, nunca te quita el teclado.",
+  "help.close": "Haz clic en cualquier lugar para cerrar."
 }

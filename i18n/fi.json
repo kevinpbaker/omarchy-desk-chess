@@ -123,5 +123,22 @@
   "explore.start": "Kokeile siirtoja: pelaa muunnelma molemmille puolille",
   "explore.leave": "Takaisin peliin",
   "explore.line": "Kokeillaan: %1",
-  "explore.empty": "Siirrä kumpaa tahansa puolta kokeillaksesi muunnelmaa. Pelisi ei muutu."
+  "explore.empty": "Siirrä kumpaa tahansa puolta kokeillaksesi muunnelmaa. Pelisi ei muutu.",
+  "help.open": "Laudan käyttö",
+  "help.title": "Laudan käyttö",
+  "help.moving.title": "Nappuloiden siirtäminen",
+  "help.moving.body": "Napsauta nappulaa ja sitten ruutua, johon se menee, tai vedä se sinne. Pisteet merkitsevät ruudut, joihin se ylettää, renkaat nappulat, jotka se voi lyödä. Viimeiselle riville päässyt sotilas kysyy, miksi se korotetaan.",
+  "help.premoves.title": "Ennakkosiirrot",
+  "help.premoves.body": "Kun botti miettii, voit jatkaa siirtämistä: jopa 10 siirtoa menee jonoon, ja niistä pelataan yksi jokaista vastausta kohden. Oikea napsautus tai napsautus tyhjään ruutuun poistaa ne.",
+  "help.arrows.title": "Nuolet ja ympyrät",
+  "help.arrows.body": "Vedä hiiren oikealla painikkeella ruudusta toiseen, niin saat nuolen, ja napsauta ruutua oikealla, niin saat ympyrän. Piirrä sama uudelleen poistaaksesi sen; vasen napsautus poistaa kaikki.",
+  "help.try.title": "Siirtojen kokeilu",
+  "help.try.body": "Sivupaneelin haarautumispainike pelaa muunnelman näytetystä asemasta kummankin puolen siirroin. Pelisi ei muutu ja jatkuu.",
+  "help.review.title": "Analyysi ja aiemmat pelit",
+  "help.review.body": "Pelin jälkeen ”Analysoi peli” arvioi jokaisen siirron ja näyttää arviopalkin ja kaavion. Napsauta siirtoa tai kaaviota hypätäksesi sinne, tai napsauta lautaa ja käytä näppäimiä ← ja → (Home ja End alkuun ja loppuun). Päättyneet pelit säilyvät historiapainikkeen alla.",
+  "help.clock.title": "Botti ja kello",
+  "help.clock.body": "Botin vahvuusluvun vieressä olevat − ja + tai sen päällä vierittäminen muuttavat botin vahvuutta. Alapalkin ajastinpainike asettaa aikarajoituksen: napsauta tai vieritä sitä. Vihjeet ja perutut siirrot jättävät pelin vahvuusluvun ulkopuolelle.",
+  "help.window.title": "Ikkuna",
+  "help.window.body": "Vedä otsikkopalkista siirtääksesi lautaa ja vasemman alakulman kahvasta muuttaaksesi kokoa. Nasta pitää sen kaikilla työtiloilla. Pelatessasi se ei koskaan vie näppäimistöäsi.",
+  "help.close": "Sulje napsauttamalla mihin tahansa."
 }

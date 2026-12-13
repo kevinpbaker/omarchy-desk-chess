@@ -123,5 +123,22 @@
   "explore.start": "Zetten uitproberen: speel een variant voor beide kanten",
   "explore.leave": "Terug naar de partij",
   "explore.line": "Uitproberen: %1",
-  "explore.empty": "Zet met een van beide kanten om een variant te proberen. Je partij verandert niet."
+  "explore.empty": "Zet met een van beide kanten om een variant te proberen. Je partij verandert niet.",
+  "help.open": "Zo gebruik je het bord",
+  "help.title": "Zo gebruik je het bord",
+  "help.moving.title": "Stukken zetten",
+  "help.moving.body": "Klik op een stuk en dan op het veld waar het heen gaat, of sleep het erheen. Stippen tonen de velden die het kan bereiken, ringen de stukken die het kan slaan. Een pion op de laatste rij vraagt waarin hij promoveert.",
+  "help.premoves.title": "Voorzetten",
+  "help.premoves.body": "Terwijl de bot nadenkt, kun je doorspelen: tot 10 zetten komen in een wachtrij en er wordt er één per antwoord gespeeld. Een rechtsklik, of een klik op een leeg veld, wist ze.",
+  "help.arrows.title": "Pijlen en cirkels",
+  "help.arrows.body": "Sleep met de rechtermuisknop van het ene veld naar het andere voor een pijl, rechtsklik op een veld voor een cirkel. Teken er een opnieuw om hem te verwijderen; een linksklik wist ze allemaal.",
+  "help.try.title": "Zetten uitproberen",
+  "help.try.body": "De vertakkingsknop in het zijpaneel speelt een variant vanaf de getoonde stelling, met zetten voor beide kanten. Je partij verandert niet en gaat gewoon door.",
+  "help.review.title": "Analyse en eerdere partijen",
+  "help.review.body": "Na een partij beoordeelt ‘Partij analyseren’ elke zet en toont de evaluatiebalk en -grafiek. Klik op een zet of de grafiek om erheen te springen, of klik op het bord en gebruik ← en → (Home en End voor begin en einde). Afgelopen partijen staan onder de geschiedenisknop.",
+  "help.clock.title": "Bot en klok",
+  "help.clock.body": "− en + naast de rating van de bot, of erop scrollen, veranderen zijn sterkte. De klokknop onderaan stelt de bedenktijd in: klik of scrol erop. Met hints of teruggenomen zetten telt een partij niet mee voor je rating.",
+  "help.window.title": "Het venster",
+  "help.window.body": "Sleep de kopbalk om het bord te verplaatsen, en de greep in de hoek linksonder om het formaat te wijzigen. De punaise houdt het op elke werkruimte. Terwijl je speelt, neemt het nooit je toetsenbord over.",
+  "help.close": "Klik ergens om te sluiten."
 }

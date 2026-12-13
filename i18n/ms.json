@@ -118,5 +118,22 @@
   "explore.start": "Cuba langkah: mainkan variasi untuk kedua-dua pihak",
   "explore.leave": "Kembali ke permainan",
   "explore.line": "Mencuba: %1",
-  "explore.empty": "Gerakkan mana-mana pihak untuk mencuba variasi. Permainan anda tidak berubah."
+  "explore.empty": "Gerakkan mana-mana pihak untuk mencuba variasi. Permainan anda tidak berubah.",
+  "help.open": "Cara menggunakan papan",
+  "help.title": "Cara menggunakan papan",
+  "help.moving.title": "Menggerakkan buah",
+  "help.moving.body": "Klik buah, kemudian petak destinasinya, atau seret ke sana. Titik menandakan petak yang boleh dicapainya, cincin menandakan buah yang boleh ditawannya. Bidak di baris terakhir akan bertanya mahu menjadi apa.",
+  "help.premoves.title": "Pra-langkah",
+  "help.premoves.body": "Semasa bot berfikir, teruskan bergerak: sehingga 10 langkah beratur dan dimainkan satu bagi setiap balasan. Klik kanan, atau klik pada petak kosong, mengosongkannya.",
+  "help.arrows.title": "Anak panah dan bulatan",
+  "help.arrows.body": "Seret dengan klik kanan dari satu petak ke petak lain untuk anak panah, klik kanan pada petak untuk bulatan. Lukis semula untuk membuangnya; klik kiri mengosongkan semuanya.",
+  "help.try.title": "Mencuba langkah",
+  "help.try.body": "Butang cabang di panel sisi memainkan variasi daripada kedudukan yang ditunjukkan, untuk mana-mana pihak. Permainan anda tidak berubah dan diteruskan.",
+  "help.review.title": "Semakan dan permainan lepas",
+  "help.review.body": "Selepas permainan, “Semak permainan” menilai setiap langkah dan menunjukkan bar serta graf penilaian. Klik langkah atau graf untuk melompat ke situ, atau klik papan dan gunakan ← dan → (Home dan End untuk permulaan dan penghujung). Permainan yang tamat disimpan di bawah butang sejarah.",
+  "help.clock.title": "Bot dan jam",
+  "help.clock.body": "− dan + di sebelah rating bot, atau menatal di atasnya, menukar kekuatannya. Butang pemasa di bahagian bawah menetapkan kawalan masa: klik atau tatal. Dengan petunjuk atau langkah yang diambil balik, permainan tidak dikira dalam rating.",
+  "help.window.title": "Tetingkap",
+  "help.window.body": "Seret pengepala untuk mengalihkan papan, dan pemegang di sudut kiri bawah untuk mengubah saiznya. Pin mengekalkannya di setiap ruang kerja. Semasa anda bermain, ia tidak pernah mengambil papan kekunci anda.",
+  "help.close": "Klik di mana-mana untuk menutup."
 }

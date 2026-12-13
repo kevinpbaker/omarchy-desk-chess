@@ -123,5 +123,22 @@
   "explore.start": "Prøv trekk: spill en variant for begge sider",
   "explore.leave": "Tilbake til partiet",
   "explore.line": "Prøver: %1",
-  "explore.empty": "Flytt for en av sidene for å prøve en variant. Partiet ditt endres ikke."
+  "explore.empty": "Flytt for en av sidene for å prøve en variant. Partiet ditt endres ikke.",
+  "help.open": "Slik bruker du brettet",
+  "help.title": "Slik bruker du brettet",
+  "help.moving.title": "Flytte brikker",
+  "help.moving.body": "Klikk på en brikke og så på ruten den skal til, eller dra den dit. Prikker viser rutene den kan nå, ringer brikkene den kan slå. En bonde på siste rad spør hva den skal bli.",
+  "help.premoves.title": "Forhåndstrekk",
+  "help.premoves.body": "Mens boten tenker, kan du fortsette å trekke: opptil 10 trekk settes i kø og spilles ett per svar. Et høyreklikk, eller et klikk på en tom rute, fjerner dem.",
+  "help.arrows.title": "Piler og sirkler",
+  "help.arrows.body": "Høyredra fra én rute til en annen for en pil, høyreklikk på en rute for en sirkel. Tegn den på nytt for å fjerne den; et venstreklikk fjerner alle.",
+  "help.try.title": "Prøv trekk",
+  "help.try.body": "Forgreningsknappen i sidepanelet spiller en variant fra stillingen som vises, med trekk for begge sider. Partiet ditt endres ikke og fortsetter.",
+  "help.review.title": "Analyse og tidligere partier",
+  "help.review.body": "Etter et parti vurderer «Analyser partiet» hvert trekk og viser evalueringslinjen og grafen. Klikk på et trekk eller i grafen for å hoppe dit, eller klikk på brettet og bruk ← og → (Home og End for start og slutt). Ferdige partier lagres under historikkknappen.",
+  "help.clock.title": "Bot og klokke",
+  "help.clock.body": "− og + ved siden av botens rating, eller å rulle på den, endrer styrken. Klokkeknappen nederst stiller inn tidskontrollen: klikk eller rull på den. Med hint eller tilbaketatte trekk teller ikke partiet på ratingen.",
+  "help.window.title": "Vinduet",
+  "help.window.body": "Dra i toppfeltet for å flytte brettet, og i håndtaket nede til venstre for å endre størrelsen. Nålen holder det på alle arbeidsområder. Mens du spiller, tar det aldri tastaturet ditt.",
+  "help.close": "Klikk hvor som helst for å lukke."
 }

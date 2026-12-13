@@ -213,6 +213,13 @@ const tests = [
     s = snap()
     check(s.mode === "game" && s.result === "checkmate", "back to the finished game", s)
   }],
+  ["the help overlay opens, and closes with the board", async () => {
+    ipc("help")
+    check(snap().helpOpen, "help opened", snap())
+    shot("help")
+    ipc("close"); ipc("open")
+    check(!snap().helpOpen, "closing the board closes help", snap())
+  }],
   ["the side panel folds and unfolds", async () => {
     const before = snap().panelOpen
     ipc("panel")

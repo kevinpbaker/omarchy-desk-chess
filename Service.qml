@@ -169,6 +169,9 @@ Item {
 
   // --- Window --------------------------------------------------------------
   property bool open: false
+  // The how-to overlay on the board. Not saved; closes with the board.
+  property bool helpOpen: false
+  onShownChanged: if (!shown) helpOpen = false
   property bool pinned: false
   property int openWorkspaceId: -1
   property string screenName: ""
@@ -1182,7 +1185,7 @@ Item {
       exploreMoves: explore ? Interaction.exploreMoves(explore) : [],
       exploreText: exploreText,
       hint: hintMove, hintPending: hintPending, drawPending: drawPending, casual: casual, counted: counted,
-      notice: notice, status: statusText, open: open, shown: shown, pinned: pinned, panelOpen: panelOpen,
+      notice: notice, status: statusText, open: open, shown: shown, helpOpen: helpOpen, pinned: pinned, panelOpen: panelOpen,
       historyOpen: historyOpen, soundOn: soundOn, viewPly: viewPly, opening: opening,
       reviewing: reviewing, reviewed: !!review,
       accuracy: review ? review.accuracy : null,
@@ -1387,6 +1390,7 @@ Item {
     // Trying moves: start from the position shown, or go back to the game.
     function tryMoves(): void { root.startExplore() }
     function leaveTry(): void { root.leaveExplore() }
+    function help(): void { root.helpOpen = !root.helpOpen }
     function step(delta: int): void { root.viewStep(delta) }
   }
 

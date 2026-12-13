@@ -123,5 +123,22 @@
   "explore.start": "Subukan ang mga tira: laruin ang isang linya para sa dalawang panig",
   "explore.leave": "Bumalik sa laro",
   "explore.line": "Sinusubukan: %1",
-  "explore.empty": "Tumira para sa alinmang panig para sumubok ng linya. Hindi nagbabago ang laro mo."
+  "explore.empty": "Tumira para sa alinmang panig para sumubok ng linya. Hindi nagbabago ang laro mo.",
+  "help.open": "Paano gamitin ang board",
+  "help.title": "Paano gamitin ang board",
+  "help.moving.title": "Pagtira ng piyesa",
+  "help.moving.body": "I-click ang isang piyesa, tapos ang square na pupuntahan nito, o i-drag ito roon. Ang mga tuldok ang mga square na kaya nitong abutin, ang mga singsing ang mga piyesang kaya nitong kainin. Magtatanong ang pawn sa huling hanay kung ano ang gusto nitong maging.",
+  "help.premoves.title": "Mga premove",
+  "help.premoves.body": "Habang nag-iisip ang bot, tuloy lang sa pagtira: hanggang 10 tira ang pumipila at isa ang nilalaro sa bawat sagot. Ang right click, o click sa bakanteng square, ang nagbubura sa mga ito.",
+  "help.arrows.title": "Mga arrow at bilog",
+  "help.arrows.body": "Mag-right-drag mula sa isang square papunta sa iba para sa arrow, i-right click ang isang square para sa bilog. Iguhit ulit para alisin; ang left click ang nagbubura sa lahat.",
+  "help.try.title": "Pagsubok ng mga tira",
+  "help.try.body": "Ang branch button sa side panel ay naglalaro ng linya mula sa ipinapakitang posisyon, para sa alinmang panig. Hindi nagbabago ang laro mo at tuloy pa rin.",
+  "help.review.title": "Pagsusuri at mga nakaraang laro",
+  "help.review.body": "Pagkatapos ng laro, ang “Suriin ang laro” ay nagmamarka sa bawat tira at ipinapakita ang evaluation bar at graph. I-click ang isang tira o ang graph para pumunta roon, o i-click ang board at gamitin ang ← at → (Home at End para sa simula at dulo). Nakatago ang mga tapos na laro sa history button.",
+  "help.clock.title": "Bot at orasan",
+  "help.clock.body": "Ang − at + sa tabi ng rating ng bot, o pag-scroll dito, ang nagpapalit ng lakas nito. Ang timer button sa footer ang nagtatakda ng time control: i-click o i-scroll ito. Kapag may hint o bawi, hindi bibilangin sa rating ang laro.",
+  "help.window.title": "Ang window",
+  "help.window.body": "I-drag ang header para ilipat ang board, at ang hawakan sa kaliwang ibabang sulok para palitan ang laki nito. Pinapanatili ito ng pin sa bawat workspace. Habang naglalaro ka, hindi nito kinukuha ang keyboard mo.",
+  "help.close": "Mag-click kahit saan para isara."
 }

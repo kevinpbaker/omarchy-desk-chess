@@ -123,5 +123,22 @@
   "explore.start": "Proovi käike: mängi variant läbi mõlema poole eest",
   "explore.leave": "Tagasi mängu",
   "explore.line": "Proovimine: %1",
-  "explore.empty": "Käi kumbagi poolt, et varianti proovida. Sinu mäng ei muutu."
+  "explore.empty": "Käi kumbagi poolt, et varianti proovida. Sinu mäng ei muutu.",
+  "help.open": "Kuidas lauda kasutada",
+  "help.title": "Kuidas lauda kasutada",
+  "help.moving.title": "Nuppude käimine",
+  "help.moving.body": "Klõpsa nuppu ja siis ruutu, kuhu see läheb, või lohista see sinna. Täpid näitavad ruute, kuhu see jõuab, rõngad nuppe, mida see saab lüüa. Viimasele reale jõudnud ettur küsib, milleks muutuda.",
+  "help.premoves.title": "Eelkäigud",
+  "help.premoves.body": "Kui robot mõtleb, käi edasi: kuni 10 käiku läheb järjekorda ja igale vastusele mängitakse üks. Paremklõps või klõps tühjale ruudule tühistab need.",
+  "help.arrows.title": "Nooled ja ringid",
+  "help.arrows.body": "Lohista parema nupuga ühelt ruudult teisele noole jaoks, paremklõpsa ruutu ringi jaoks. Joonista sama uuesti, et see eemaldada; vasakklõps eemaldab kõik.",
+  "help.try.title": "Käikude proovimine",
+  "help.try.body": "Külgpaneeli hargnemisnupp mängib näidatud seisust variandi läbi, käies mõlema poole eest. Sinu mäng ei muutu ja jätkub.",
+  "help.review.title": "Analüüs ja varasemad mängud",
+  "help.review.body": "Pärast mängu hindab „Analüüsi mängu“ iga käiku ning näitab hinnanguriba ja graafikut. Klõpsa käigul või graafikul, et sinna hüpata, või klõpsa laual ja kasuta klahve ← ja → (Home ja End algusesse ja lõppu). Lõppenud mängud on ajaloo nupu all.",
+  "help.clock.title": "Robot ja kell",
+  "help.clock.body": "Roboti reitingu kõrval olevad − ja + või sellel kerimine muudavad tema tugevust. Jaluse taimerinupp määrab ajakontrolli: klõpsa või keri seda. Vihjete ja tagasivõetud käikudega mäng reitingusse ei lähe.",
+  "help.window.title": "Aken",
+  "help.window.body": "Lohista päist, et lauda liigutada, ja vasaku alanurga sangast, et suurust muuta. Nööpnõel hoiab seda igal tööalal. Mängimise ajal ei võta see kunagi su klaviatuuri.",
+  "help.close": "Sulgemiseks klõpsa ükskõik kuhu."
 }

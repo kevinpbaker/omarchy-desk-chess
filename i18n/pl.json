@@ -133,5 +133,22 @@
   "explore.start": "Wypróbuj ruchy: zagraj wariant za obie strony",
   "explore.leave": "Wróć do partii",
   "explore.line": "Próba: %1",
-  "explore.empty": "Rusz dowolną stroną, aby wypróbować wariant. Twoja partia się nie zmienia."
+  "explore.empty": "Rusz dowolną stroną, aby wypróbować wariant. Twoja partia się nie zmienia.",
+  "help.open": "Jak korzystać z szachownicy",
+  "help.title": "Jak korzystać z szachownicy",
+  "help.moving.title": "Przesuwanie bierek",
+  "help.moving.body": "Kliknij bierkę, a potem pole docelowe, albo przeciągnij ją tam. Kropki oznaczają pola, na które może dojść, pierścienie bierki, które może zbić. Pionek na ostatniej linii pyta, w co ma się zamienić.",
+  "help.premoves.title": "Premove",
+  "help.premoves.body": "Gdy bot myśli, graj dalej: do 10 ruchów trafia do kolejki i są grane po jednym na każdą odpowiedź. Prawy klik albo klik na puste pole je czyści.",
+  "help.arrows.title": "Strzałki i kółka",
+  "help.arrows.body": "Przeciągnij prawym przyciskiem z jednego pola na drugie, by narysować strzałkę, kliknij pole prawym przyciskiem, by narysować kółko. Narysuj je ponownie, by je usunąć; lewy klik czyści wszystkie.",
+  "help.try.title": "Wypróbowywanie ruchów",
+  "help.try.body": "Przycisk odgałęzienia w panelu bocznym rozgrywa wariant od pokazanej pozycji, ruchami dowolnej strony. Twoja partia się nie zmienia i toczy się dalej.",
+  "help.review.title": "Analiza i poprzednie partie",
+  "help.review.body": "Po partii „Analizuj partię” ocenia każdy ruch i pokazuje pasek oraz wykres oceny. Kliknij ruch lub wykres, by tam przejść, albo kliknij szachownicę i używaj ← i → (Home i End – początek i koniec). Zakończone partie są zapisywane pod przyciskiem historii.",
+  "help.clock.title": "Bot i zegar",
+  "help.clock.body": "− i + obok rankingu bota, albo przewijanie na nim, zmieniają jego siłę. Przycisk zegara w stopce ustawia tempo gry: kliknij lub przewiń. Po podpowiedzi lub cofnięciu ruchu partia nie liczy się do rankingu.",
+  "help.window.title": "Okno",
+  "help.window.body": "Przeciągnij nagłówek, by przesunąć szachownicę, a uchwyt w lewym dolnym rogu, by zmienić jej rozmiar. Pinezka trzyma ją na każdym obszarze roboczym. Podczas gry nigdy nie przejmuje klawiatury.",
+  "help.close": "Kliknij w dowolnym miejscu, aby zamknąć."
 }

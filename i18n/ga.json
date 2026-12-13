@@ -138,5 +138,22 @@
   "explore.start": "Triail bearta: imir líne don dá thaobh",
   "explore.leave": "Ar ais chuig an gcluiche",
   "explore.line": "Á thriail: %1",
-  "explore.empty": "Bog ceachtar taobh chun líne a thriail. Ní athraítear do chluiche."
+  "explore.empty": "Bog ceachtar taobh chun líne a thriail. Ní athraítear do chluiche.",
+  "help.open": "Conas an clár a úsáid",
+  "help.title": "Conas an clár a úsáid",
+  "help.moving.title": "Píosaí a bhogadh",
+  "help.moving.body": "Cliceáil ar phíosa, ansin ar an gcearnóg a dtéann sé chuici, nó tarraing ann é. Marcálann poncanna na cearnóga is féidir leis a bhaint amach, agus fáinní na píosaí is féidir leis a ghabháil. Fiafraíonn ceithearnach ar an ró deireanach cad ba cheart dó a bheith.",
+  "help.premoves.title": "Réamhbhearta",
+  "help.premoves.body": "Fad atá an bota ag smaoineamh, lean ort ag bogadh: cuirtear suas le 10 mbeart i scuaine agus imrítear ceann amháin le gach freagra. Glanann clic deas, nó clic ar chearnóg fholamh, iad.",
+  "help.arrows.title": "Saigheada agus ciorcail",
+  "help.arrows.body": "Tarraing leis an gcnaipe deas ó chearnóg amháin go cearnóg eile le haghaidh saighde, cliceáil ar dheis ar chearnóg le haghaidh ciorcail. Tarraing arís é chun é a bhaint; glanann clic clé iad go léir.",
+  "help.try.title": "Bearta a thriail",
+  "help.try.body": "Imríonn an cnaipe brainse sa phainéal taoibh líne ón suíomh a thaispeántar, ag bogadh ceachtar taobh. Ní athraítear do chluiche agus leanann sé ar aghaidh.",
+  "help.review.title": "Athbhreithniú agus cluichí roimhe seo",
+  "help.review.body": "Tar éis cluiche, scórálann “Athbhreithnigh an cluiche” gach beart agus taispeánann sé an barra measúnaithe agus an graf. Cliceáil ar bheart nó ar an ngraf chun léim ann, nó cliceáil ar an gclár agus úsáid ← agus → (Home agus End don tús agus don deireadh). Coinnítear cluichí críochnaithe faoin gcnaipe staire.",
+  "help.clock.title": "Bota agus clog",
+  "help.clock.body": "Athraíonn − agus + in aice le rátáil an bhota, nó scrollú air, a neart. Socraíonn an cnaipe amadóra sa bhuntásc an rialú ama: cliceáil nó scrollaigh air. Le leideanna nó bearta tarraingthe siar, ní áirítear an cluiche sa rátáil.",
+  "help.window.title": "An fhuinneog",
+  "help.window.body": "Tarraing an ceanntásc chun an clár a bhogadh, agus an greim sa chúinne íochtair ar chlé chun a mhéid a athrú. Coinníonn an biorán é ar gach spás oibre. Fad atá tú ag imirt, ní thógann sé do mhéarchlár riamh.",
+  "help.close": "Cliceáil áit ar bith chun dúnadh."
 }

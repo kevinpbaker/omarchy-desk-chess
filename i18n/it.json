@@ -128,5 +128,22 @@
   "explore.start": "Prova mosse: gioca una linea per entrambi i lati",
   "explore.leave": "Torna alla partita",
   "explore.line": "Prova: %1",
-  "explore.empty": "Muovi per uno dei due lati per provare una linea. La tua partita non cambia."
+  "explore.empty": "Muovi per uno dei due lati per provare una linea. La tua partita non cambia.",
+  "help.open": "Come usare la scacchiera",
+  "help.title": "Come usare la scacchiera",
+  "help.moving.title": "Muovere i pezzi",
+  "help.moving.body": "Fai clic su un pezzo e poi sulla casa di arrivo, oppure trascinalo lì. I punti segnano le case che può raggiungere, gli anelli i pezzi che può catturare. Un pedone sull’ultima traversa chiede in cosa promuovere.",
+  "help.premoves.title": "Premosse",
+  "help.premoves.body": "Mentre il bot pensa, continua a muovere: fino a 10 mosse si mettono in coda e ne viene giocata una per ogni risposta. Un clic destro, o un clic su una casa vuota, le annulla.",
+  "help.arrows.title": "Frecce e cerchi",
+  "help.arrows.body": "Trascina col tasto destro da una casa all’altra per una freccia, fai clic destro su una casa per un cerchio. Disegnalo di nuovo per toglierlo; un clic sinistro li cancella tutti.",
+  "help.try.title": "Provare mosse",
+  "help.try.body": "Il pulsante delle varianti nel pannello laterale gioca una linea dalla posizione mostrata, muovendo entrambi i lati. La tua partita non cambia e prosegue.",
+  "help.review.title": "Analisi e partite precedenti",
+  "help.review.body": "Dopo una partita, “Analizza la partita” valuta ogni mossa e mostra la barra e il grafico di valutazione. Fai clic su una mossa o sul grafico per andarci, oppure fai clic sulla scacchiera e usa ← e → (Home e End per l’inizio e la fine). Le partite finite restano sotto il pulsante della cronologia.",
+  "help.clock.title": "Bot e orologio",
+  "help.clock.body": "− e + accanto al punteggio del bot, o lo scorrimento su di esso, ne cambiano la forza. Il pulsante del timer in basso imposta la cadenza: fai clic o scorri. Con suggerimenti o mosse ritirate la partita non conta per il punteggio.",
+  "help.window.title": "La finestra",
+  "help.window.body": "Trascina l’intestazione per spostare la scacchiera e la maniglia nell’angolo in basso a sinistra per ridimensionarla. La puntina la tiene su tutti gli spazi di lavoro. Mentre giochi non ti prende mai la tastiera.",
+  "help.close": "Fai clic ovunque per chiudere."
 }

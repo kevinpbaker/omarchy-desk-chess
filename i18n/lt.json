@@ -128,5 +128,22 @@
   "explore.start": "Bandyti ėjimus: sužaiskite variantą už abi puses",
   "explore.leave": "Grįžti į partiją",
   "explore.line": "Bandoma: %1",
-  "explore.empty": "Eikite už bet kurią pusę, kad išbandytumėte variantą. Jūsų partija nesikeičia."
+  "explore.empty": "Eikite už bet kurią pusę, kad išbandytumėte variantą. Jūsų partija nesikeičia.",
+  "help.open": "Kaip naudotis lenta",
+  "help.title": "Kaip naudotis lenta",
+  "help.moving.title": "Figūrų ėjimai",
+  "help.moving.body": "Spustelėkite figūrą, tada langelį, į kurį ji eina, arba nuvilkite ją ten. Taškai žymi langelius, kuriuos ji pasiekia, žiedai – figūras, kurias ji gali kirsti. Pėstininkas paskutinėje eilėje paklausia, kuo jam virsti.",
+  "help.premoves.title": "Išankstiniai ėjimai",
+  "help.premoves.body": "Kol botas galvoja, eikite toliau: iki 10 ėjimų sustoja į eilę, ir į kiekvieną atsakymą sužaidžiamas vienas. Dešinysis spustelėjimas arba spustelėjimas tuščiame langelyje juos išvalo.",
+  "help.arrows.title": "Rodyklės ir apskritimai",
+  "help.arrows.body": "Vilkite dešiniuoju mygtuku iš vieno langelio į kitą – gausite rodyklę, spustelėkite langelį dešiniuoju – apskritimą. Nubrėžkite tą patį dar kartą, kad pašalintumėte; kairysis spustelėjimas išvalo viską.",
+  "help.try.title": "Ėjimų bandymas",
+  "help.try.body": "Šakojimo mygtukas šoniniame skydelyje sužaidžia variantą nuo rodomos pozicijos, einant už bet kurią pusę. Jūsų partija nepasikeičia ir tęsiasi.",
+  "help.review.title": "Analizė ir ankstesnės partijos",
+  "help.review.body": "Po partijos „Analizuoti partiją“ įvertina kiekvieną ėjimą ir parodo įvertinimo juostą bei grafiką. Spustelėkite ėjimą ar grafiką, kad ten peršoktumėte, arba spustelėkite lentą ir naudokite ← ir → (Home ir End – pradžiai ir pabaigai). Baigtos partijos laikomos po istorijos mygtuku.",
+  "help.clock.title": "Botas ir laikrodis",
+  "help.clock.body": "− ir + šalia boto reitingo arba slinkimas ant jo keičia jo stiprumą. Laikmačio mygtukas poraštėje nustato laiko kontrolę: spustelėkite arba slinkite ant jo. Su užuominomis ar atšauktais ėjimais partija neįskaičiuojama į reitingą.",
+  "help.window.title": "Langas",
+  "help.window.body": "Vilkite antraštę, kad perkeltumėte lentą, o rankenėlę apatiniame kairiajame kampe – kad pakeistumėte dydį. Smeigtukas laiko ją kiekvienoje darbo srityje. Kol žaidžiate, ji niekada neužima jūsų klaviatūros.",
+  "help.close": "Spustelėkite bet kur, kad uždarytumėte."
 }

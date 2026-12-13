@@ -123,5 +123,22 @@
   "explore.start": "Hamle dene: iki taraf için bir varyant oynayın",
   "explore.leave": "Oyuna dön",
   "explore.line": "Deneniyor: %1",
-  "explore.empty": "Bir varyant denemek için herhangi bir tarafı oynayın. Oyununuz değişmez."
+  "explore.empty": "Bir varyant denemek için herhangi bir tarafı oynayın. Oyununuz değişmez.",
+  "help.open": "Tahta nasıl kullanılır",
+  "help.title": "Tahta nasıl kullanılır",
+  "help.moving.title": "Taşları oynatmak",
+  "help.moving.body": "Bir taşa, sonra gideceği kareye tıklayın ya da onu oraya sürükleyin. Noktalar ulaşabileceği kareleri, halkalar alabileceği taşları gösterir. Son sıraya varan piyon neye terfi edeceğini sorar.",
+  "help.premoves.title": "Ön hamleler",
+  "help.premoves.body": "Bot düşünürken oynamaya devam edin: 10 hamleye kadar sıraya girer ve her yanıtta biri oynanır. Sağ tık ya da boş bir kareye tıklamak onları temizler.",
+  "help.arrows.title": "Oklar ve daireler",
+  "help.arrows.body": "Ok için bir kareden diğerine sağ tuşla sürükleyin, daire için bir kareye sağ tıklayın. Kaldırmak için aynısını yeniden çizin; sol tık hepsini temizler.",
+  "help.try.title": "Hamle denemek",
+  "help.try.body": "Yan paneldeki dallanma düğmesi, gösterilen konumdan iki taraf için de hamle yaparak bir varyant oynatır. Oyununuz değişmez ve sürer.",
+  "help.review.title": "İnceleme ve geçmiş oyunlar",
+  "help.review.body": "Oyundan sonra “Oyunu incele” her hamleyi puanlar, değerlendirme çubuğunu ve grafiğini gösterir. Oraya gitmek için bir hamleye ya da grafiğe tıklayın veya tahtaya tıklayıp ← ve → kullanın (başa ve sona Home ve End). Biten oyunlar geçmiş düğmesinin altında saklanır.",
+  "help.clock.title": "Bot ve saat",
+  "help.clock.body": "Botun puanının yanındaki − ve + ya da üzerinde kaydırmak gücünü değiştirir. Alt bilgideki zamanlayıcı düğmesi zaman kontrolünü ayarlar: tıklayın ya da kaydırın. İpucu veya geri alınan hamleyle oyun puana sayılmaz.",
+  "help.window.title": "Pencere",
+  "help.window.body": "Tahtayı taşımak için başlığı, boyutlandırmak için sol alt köşedeki tutamacı sürükleyin. Raptiye onu her çalışma alanında tutar. Siz oynarken klavyenizi asla almaz.",
+  "help.close": "Kapatmak için herhangi bir yere tıklayın."
 }

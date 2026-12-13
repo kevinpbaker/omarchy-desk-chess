@@ -299,6 +299,103 @@ PanelWindow {
       }
     }
 
+    // How to use the board, over everything below the header. The header
+    // stays usable; a click anywhere on the overlay closes it.
+    Rectangle {
+      id: helpOverlay
+      visible: s.helpOpen
+      z: 30
+      x: column.x
+      y: column.y + headerBar.height + column.spacing
+      width: window.contentWidth
+      height: column.height - headerBar.height - column.spacing
+      color: Util.alpha(window.bg, 0.97)
+      radius: Style.cornerRadius
+
+      MouseArea {
+        anchors.fill: parent
+        acceptedButtons: Qt.LeftButton | Qt.RightButton
+        onClicked: s.helpOpen = false
+        onWheel: function(wheel) { wheel.accepted = false }
+      }
+
+      Flickable {
+        id: helpFlick
+        anchors.fill: parent
+        anchors.margins: Style.spacing.md
+        contentHeight: helpColumn.implicitHeight
+        clip: true
+        boundsBehavior: Flickable.StopAtBounds
+        interactive: contentHeight > height
+
+        // A click on the text closes too; a drag still scrolls.
+        MouseArea {
+          width: helpFlick.width
+          height: Math.max(helpFlick.height, helpFlick.contentHeight)
+          acceptedButtons: Qt.LeftButton | Qt.RightButton
+          onClicked: s.helpOpen = false
+        }
+
+        Column {
+          id: helpColumn
+          width: helpFlick.width - (helpFlick.interactive ? Style.space(10) : 0)
+          spacing: Style.spacing.md
+
+          PlainText {
+            text: strings.t("help.title")
+            font.bold: true
+            font.pixelSize: Style.font.title
+            color: window.accent
+          }
+          Flow {
+            width: parent.width
+            spacing: Style.spacing.lg
+            Repeater {
+              model: ["moving", "premoves", "arrows", "try", "review", "clock", "window"]
+              delegate: Column {
+                // Two columns when there is room for them.
+                width: helpColumn.width >= Style.space(560) ? (helpColumn.width - Style.spacing.lg) / 2 : helpColumn.width
+                spacing: Style.spacing.xs
+                PlainText {
+                  width: parent.width
+                  wrapMode: Text.WordWrap
+                  text: strings.t("help." + modelData + ".title")
+                  font.bold: true
+                  font.pixelSize: Style.font.subtitle
+                }
+                PlainText {
+                  width: parent.width
+                  wrapMode: Text.WordWrap
+                  text: strings.t("help." + modelData + ".body")
+                  font.pixelSize: Style.font.body
+                  lineHeight: 1.2
+                }
+              }
+            }
+          }
+          PlainText {
+            width: parent.width
+            wrapMode: Text.WordWrap
+            text: strings.t("help.close")
+            font.pixelSize: Style.font.bodySmall
+            opacity: 0.7
+          }
+        }
+      }
+
+      // Where you are in the text, when it is longer than the board.
+      Rectangle {
+        visible: helpFlick.interactive
+        anchors.right: parent.right
+        anchors.rightMargin: Style.space(3)
+        y: helpFlick.y + helpFlick.visibleArea.yPosition * helpFlick.height
+        width: Math.max(3, Style.space(4))
+        height: Math.max(Style.space(20), helpFlick.visibleArea.heightRatio * helpFlick.height)
+        radius: width / 2
+        color: Util.alpha(window.fg, 0.4)
+      }
+    }
+
     Column {
       id: column
       x: card.contentLeftInset
@@ -308,6 +405,7 @@ PanelWindow {
       // Header: drag handle, rating, and the window buttons.
       // (The resize grip sits in the card's bottom-left corner.)
       Item {
+        id: headerBar
         width: window.contentWidth
         height: Math.max(header.implicitHeight, windowButtons.implicitHeight)
 
@@ -385,6 +483,12 @@ PanelWindow {
           anchors.verticalCenter: parent.verticalCenter
           spacing: Style.spacing.xs
 
+          IconButton {
+            text: "󰘥"
+            selected: s.helpOpen
+            tooltipText: strings.t("help.open")
+            onClicked: s.helpOpen = !s.helpOpen
+          }
           IconButton {
             text: "󰛾"
             selected: s.panelOpen

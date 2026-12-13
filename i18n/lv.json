@@ -128,5 +128,22 @@
   "explore.start": "Izmēģināt gājienus: izspēlējiet variantu abām pusēm",
   "explore.leave": "Atpakaļ uz spēli",
   "explore.line": "Izmēģina: %1",
-  "explore.empty": "Pārvietojiet jebkuru pusi, lai izmēģinātu variantu. Jūsu spēle nemainās."
+  "explore.empty": "Pārvietojiet jebkuru pusi, lai izmēģinātu variantu. Jūsu spēle nemainās.",
+  "help.open": "Kā lietot galdiņu",
+  "help.title": "Kā lietot galdiņu",
+  "help.moving.title": "Figūru pārvietošana",
+  "help.moving.body": "Noklikšķiniet uz figūras un pēc tam uz lauciņa, uz kuru tā iet, vai velciet to turp. Punkti iezīmē lauciņus, kurus tā sasniedz, gredzeni – figūras, kuras tā var nosist. Bandinieks pēdējā rindā jautā, par ko tam pārvērsties.",
+  "help.premoves.title": "Iepriekšgājieni",
+  "help.premoves.body": "Kamēr bots domā, turpiniet iet: līdz 10 gājieniem nostājas rindā, un uz katru atbildi tiek izspēlēts viens. Labais klikšķis vai klikšķis uz tukša lauciņa tos notīra.",
+  "help.arrows.title": "Bultas un apļi",
+  "help.arrows.body": "Velciet ar labo pogu no viena lauciņa uz citu, lai iegūtu bultu, un ar labo pogu noklikšķiniet uz lauciņa, lai iegūtu apli. Uzzīmējiet to vēlreiz, lai noņemtu; kreisais klikšķis notīra visus.",
+  "help.try.title": "Gājienu izmēģināšana",
+  "help.try.body": "Zarošanas poga sānu panelī izspēlē variantu no parādītās pozīcijas, ejot par jebkuru pusi. Jūsu spēle nemainās un turpinās.",
+  "help.review.title": "Analīze un iepriekšējās spēles",
+  "help.review.body": "Pēc spēles „Analizēt spēli” novērtē katru gājienu un parāda novērtējuma joslu un grafiku. Noklikšķiniet uz gājiena vai grafika, lai tur pārlēktu, vai noklikšķiniet uz galdiņa un izmantojiet ← un → (Home un End – sākumam un beigām). Pabeigtās spēles glabājas zem vēstures pogas.",
+  "help.clock.title": "Bots un pulkstenis",
+  "help.clock.body": "− un + blakus bota reitingam vai ritināšana uz tā maina bota spēku. Taimera poga kājenē iestata laika kontroli: noklikšķiniet vai ritiniet uz tās. Ar padomiem vai atsauktiem gājieniem spēle netiek ieskaitīta reitingā.",
+  "help.window.title": "Logs",
+  "help.window.body": "Velciet galveni, lai pārvietotu galdiņu, un rokturi apakšējā kreisajā stūrī, lai mainītu izmēru. Spraudīte to tur katrā darbvietā. Kamēr spēlējat, tas nekad neaizņem jūsu tastatūru.",
+  "help.close": "Noklikšķiniet jebkur, lai aizvērtu."
 }

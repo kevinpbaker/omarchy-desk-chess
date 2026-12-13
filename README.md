@@ -30,8 +30,9 @@ Nothing beyond Omarchy for play against the built-in bot. Optional:
 
 ## Using it
 
-
 - Bar button: left click shows or hides the board, right click pins it.
+- The question-mark button in the board's header opens a short guide to the
+  controls; a click anywhere on it closes it.
 - Unpinned, the board stays on the workspace it was opened on. Pinned, it
   follows you to every workspace and is restored after a shell restart.
 - Drag the header to move it. While you play it never takes the keyboard.

@@ -123,5 +123,22 @@
   "explore.start": "Prova drag: spela en variant för båda sidor",
   "explore.leave": "Tillbaka till partiet",
   "explore.line": "Provar: %1",
-  "explore.empty": "Flytta för valfri sida för att prova en variant. Ditt parti ändras inte."
+  "explore.empty": "Flytta för valfri sida för att prova en variant. Ditt parti ändras inte.",
+  "help.open": "Så använder du brädet",
+  "help.title": "Så använder du brädet",
+  "help.moving.title": "Flytta pjäser",
+  "help.moving.body": "Klicka på en pjäs och sedan på rutan den ska till, eller dra dit den. Prickar visar rutorna den når, ringar pjäserna den kan slå. En bonde på sista raden frågar vad den ska bli.",
+  "help.premoves.title": "Förhandsdrag",
+  "help.premoves.body": "Medan boten tänker kan du fortsätta dra: upp till 10 drag ställs i kö och spelas ett per svar. Ett högerklick, eller ett klick på en tom ruta, rensar dem.",
+  "help.arrows.title": "Pilar och cirklar",
+  "help.arrows.body": "Högerdra från en ruta till en annan för en pil, högerklicka på en ruta för en cirkel. Rita samma igen för att ta bort den; ett vänsterklick rensar alla.",
+  "help.try.title": "Prova drag",
+  "help.try.body": "Förgreningsknappen i sidopanelen spelar en variant från den visade ställningen, med drag för båda sidor. Ditt parti ändras inte och fortsätter.",
+  "help.review.title": "Analys och tidigare partier",
+  "help.review.body": "Efter ett parti betygsätter ”Analysera partiet” varje drag och visar värderingsstapeln och grafen. Klicka på ett drag eller i grafen för att hoppa dit, eller klicka på brädet och använd ← och → (Home och End för början och slut). Avslutade partier sparas under historikknappen.",
+  "help.clock.title": "Bot och klocka",
+  "help.clock.body": "− och + bredvid botens rating, eller att scrolla på den, ändrar dess styrka. Klockknappen i sidfoten ställer in tidskontrollen: klicka eller scrolla på den. Med ledtrådar eller tillbakatagna drag räknas partiet inte till ratingen.",
+  "help.window.title": "Fönstret",
+  "help.window.body": "Dra i rubrikraden för att flytta brädet och i greppet i nedre vänstra hörnet för att ändra storlek. Nålen håller det på alla arbetsytor. Medan du spelar tar det aldrig ditt tangentbord.",
+  "help.close": "Klicka var som helst för att stänga."
 }

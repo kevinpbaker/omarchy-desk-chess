@@ -123,5 +123,22 @@
   "explore.start": "Try moves: play out a line for both sides",
   "explore.leave": "Back to the game",
   "explore.line": "Trying: %1",
-  "explore.empty": "Move either side to try a line. Your game is not changed."
+  "explore.empty": "Move either side to try a line. Your game is not changed.",
+  "help.open": "How to use the board",
+  "help.title": "How to use the board",
+  "help.moving.title": "Moving pieces",
+  "help.moving.body": "Click a piece, then the square it goes to, or drag it there. Dots mark the squares it can reach, rings the pieces it can take. A pawn on the last rank asks what to become.",
+  "help.premoves.title": "Premoves",
+  "help.premoves.body": "While the bot thinks, keep moving: up to 10 moves queue up and play one per reply. A right click, or a click on an empty square, clears them.",
+  "help.arrows.title": "Arrows and circles",
+  "help.arrows.body": "Right-drag from one square to another for an arrow, right-click a square for a circle. Draw one again to remove it; a left click clears them all.",
+  "help.try.title": "Trying moves",
+  "help.try.body": "The branch button in the side panel plays out a line from the position shown, moving either side. Your game is not changed and carries on.",
+  "help.review.title": "Review and past games",
+  "help.review.body": "After a game, Review scores every move and shows the evaluation bar and graph. Click a move or the graph to jump there, or click the board and use ← and → (Home and End for the start and end). Finished games are kept under the history button.",
+  "help.clock.title": "Bot and clock",
+  "help.clock.body": "− and + beside the bot's rating, or scrolling on it, change its strength. The timer button in the footer sets the time control: click or scroll it. Hints and take-backs make a game unrated.",
+  "help.window.title": "The window",
+  "help.window.body": "Drag the header to move the board, and the grip in the bottom-left corner to resize it. The pin keeps it on every workspace. While you play it never takes your keyboard.",
+  "help.close": "Click anywhere to close."
 }

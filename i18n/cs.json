@@ -128,5 +128,22 @@
   "explore.start": "Zkusit tahy: zahrajte variantu za obě strany",
   "explore.leave": "Zpět do hry",
   "explore.line": "Zkoušíte: %1",
-  "explore.empty": "Táhněte za kteroukoli stranu a vyzkoušejte variantu. Vaše hra se nezmění."
+  "explore.empty": "Táhněte za kteroukoli stranu a vyzkoušejte variantu. Vaše hra se nezmění.",
+  "help.open": "Jak používat šachovnici",
+  "help.title": "Jak používat šachovnici",
+  "help.moving.title": "Tahy figurami",
+  "help.moving.body": "Klikněte na figuru a pak na pole, kam táhne, nebo ji tam přetáhněte. Tečky označují pole, kam může, kroužky figury, které může vzít. Pěšec na poslední řadě se zeptá, v co se má proměnit.",
+  "help.premoves.title": "Předtahy",
+  "help.premoves.body": "Zatímco bot přemýšlí, táhněte dál: až 10 tahů se zařadí do fronty a na každou odpověď se zahraje jeden. Pravé kliknutí nebo kliknutí na prázdné pole je zruší.",
+  "help.arrows.title": "Šipky a kruhy",
+  "help.arrows.body": "Táhněte pravým tlačítkem z jednoho pole na druhé pro šipku, klikněte pravým na pole pro kruh. Nakreslete ji znovu a zmizí; levé kliknutí smaže vše.",
+  "help.try.title": "Zkoušení tahů",
+  "help.try.body": "Tlačítko větvení v postranním panelu zahraje variantu ze zobrazené pozice, za kteroukoli stranu. Vaše hra se nezmění a pokračuje.",
+  "help.review.title": "Rozbor a minulé hry",
+  "help.review.body": "Po hře „Rozebrat hru“ ohodnotí každý tah a ukáže lištu hodnocení a graf. Kliknutím na tah nebo do grafu tam přeskočíte, nebo klikněte na šachovnici a použijte ← a → (Home a End pro začátek a konec). Dohrané hry najdete pod tlačítkem historie.",
+  "help.clock.title": "Bot a hodiny",
+  "help.clock.body": "− a + vedle ratingu bota, nebo kolečko nad ním, mění jeho sílu. Tlačítko časovače v zápatí nastavuje tempo: klikněte nebo použijte kolečko. S nápovědou nebo vráceným tahem se hra nezapočítá do ratingu.",
+  "help.window.title": "Okno",
+  "help.window.body": "Tažením záhlaví přesunete šachovnici, úchytem v levém dolním rohu změníte její velikost. Špendlík ji drží na každé ploše. Během hry vám nikdy nebere klávesnici.",
+  "help.close": "Kliknutím kamkoli zavřete."
 }

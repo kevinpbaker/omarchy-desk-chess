@@ -128,5 +128,22 @@
   "explore.start": "Skúsiť ťahy: zahrajte variant za obe strany",
   "explore.leave": "Späť do partie",
   "explore.line": "Skúšate: %1",
-  "explore.empty": "Ťahajte za ktorúkoľvek stranu a vyskúšajte variant. Vaša partia sa nezmení."
+  "explore.empty": "Ťahajte za ktorúkoľvek stranu a vyskúšajte variant. Vaša partia sa nezmení.",
+  "help.open": "Ako používať šachovnicu",
+  "help.title": "Ako používať šachovnicu",
+  "help.moving.title": "Ťahy figúrkami",
+  "help.moving.body": "Kliknite na figúrku a potom na pole, kam ide, alebo ju tam presuňte. Bodky označujú polia, kam sa dostane, krúžky figúrky, ktoré môže vziať. Pešiak na poslednom rade sa opýta, na čo sa má premeniť.",
+  "help.premoves.title": "Predťahy",
+  "help.premoves.body": "Kým bot premýšľa, ťahajte ďalej: až 10 ťahov sa zaradí do frontu a na každú odpoveď sa zahrá jeden. Pravé kliknutie alebo kliknutie na prázdne pole ich zruší.",
+  "help.arrows.title": "Šípky a kruhy",
+  "help.arrows.body": "Ťahajte pravým tlačidlom z jedného poľa na druhé pre šípku, kliknite pravým na pole pre kruh. Nakreslite ju znova a zmizne; ľavé kliknutie zmaže všetko.",
+  "help.try.title": "Skúšanie ťahov",
+  "help.try.body": "Tlačidlo vetvenia v bočnom paneli zahrá variant zo zobrazenej pozície, za ktorúkoľvek stranu. Vaša partia sa nezmení a pokračuje.",
+  "help.review.title": "Rozbor a minulé partie",
+  "help.review.body": "Po partii „Rozobrať partiu“ ohodnotí každý ťah a ukáže lištu hodnotenia a graf. Kliknutím na ťah alebo do grafu tam preskočíte, alebo kliknite na šachovnicu a použite ← a → (Home a End pre začiatok a koniec). Dohrané partie nájdete pod tlačidlom histórie.",
+  "help.clock.title": "Bot a hodiny",
+  "help.clock.body": "− a + vedľa ratingu bota, alebo koliesko nad ním, menia jeho silu. Tlačidlo časovača v päte nastavuje tempo: kliknite alebo použite koliesko. S nápovedou alebo vráteným ťahom sa partia nezapočíta do ratingu.",
+  "help.window.title": "Okno",
+  "help.window.body": "Potiahnutím hlavičky presuniete šachovnicu, úchytom v ľavom dolnom rohu zmeníte jej veľkosť. Špendlík ju drží na každej ploche. Počas hry vám nikdy neberie klávesnicu.",
+  "help.close": "Kliknutím kamkoľvek zatvoríte."
 }

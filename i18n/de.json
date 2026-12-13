@@ -123,5 +123,22 @@
   "explore.start": "Züge ausprobieren: eine Variante für beide Seiten spielen",
   "explore.leave": "Zurück zur Partie",
   "explore.line": "Ausprobieren: %1",
-  "explore.empty": "Ziehe mit einer beliebigen Seite, um eine Variante auszuprobieren. Deine Partie bleibt unverändert."
+  "explore.empty": "Ziehe mit einer beliebigen Seite, um eine Variante auszuprobieren. Deine Partie bleibt unverändert.",
+  "help.open": "So benutzt du das Brett",
+  "help.title": "So benutzt du das Brett",
+  "help.moving.title": "Figuren ziehen",
+  "help.moving.body": "Klicke eine Figur an und dann das Zielfeld, oder ziehe sie dorthin. Punkte markieren die erreichbaren Felder, Ringe die Figuren, die sie schlagen kann. Ein Bauer auf der letzten Reihe fragt, was er werden soll.",
+  "help.premoves.title": "Vorauszüge",
+  "help.premoves.body": "Während der Bot nachdenkt, kannst du weiterziehen: Bis zu 10 Züge stellen sich an und werden einer pro Antwort gespielt. Ein Rechtsklick oder ein Klick auf ein leeres Feld löscht sie.",
+  "help.arrows.title": "Pfeile und Kreise",
+  "help.arrows.body": "Ziehe mit der rechten Maustaste von einem Feld zum anderen für einen Pfeil, rechtsklicke ein Feld für einen Kreis. Zeichne ihn noch einmal, um ihn zu entfernen; ein Linksklick löscht alle.",
+  "help.try.title": "Züge ausprobieren",
+  "help.try.body": "Der Verzweigungsknopf in der Seitenleiste spielt eine Variante ab der gezeigten Stellung, mit Zügen für beide Seiten. Deine Partie bleibt unverändert und läuft weiter.",
+  "help.review.title": "Analyse und frühere Partien",
+  "help.review.body": "Nach einer Partie bewertet „Partie analysieren“ jeden Zug und zeigt Bewertungsbalken und Verlaufsgrafik. Klicke einen Zug oder die Grafik an, um dorthin zu springen, oder klicke aufs Brett und nutze ← und → (Home und End für Anfang und Ende). Beendete Partien findest du unter dem Verlaufsknopf.",
+  "help.clock.title": "Bot und Uhr",
+  "help.clock.body": "− und + neben der Wertung des Bots, oder Scrollen darauf, ändern seine Stärke. Der Uhr-Knopf in der Fußleiste legt die Bedenkzeit fest: klicken oder scrollen. Mit Tipps oder Zugrücknahmen wird eine Partie nicht gewertet.",
+  "help.window.title": "Das Fenster",
+  "help.window.body": "Ziehe an der Kopfzeile, um das Brett zu verschieben, und am Griff unten links, um die Größe zu ändern. Die Nadel hält es auf jedem Arbeitsbereich. Während du spielst, nimmt es dir nie die Tastatur weg.",
+  "help.close": "Klicke irgendwo, um zu schließen."
 }

@@ -123,5 +123,22 @@
   "explore.start": "Yurishlarni sinash: ikkala tomon uchun variant oʻynang",
   "explore.leave": "Oʻyinga qaytish",
   "explore.line": "Sinalmoqda: %1",
-  "explore.empty": "Variantni sinash uchun istalgan tomonni yuring. Oʻyiningiz oʻzgarmaydi."
+  "explore.empty": "Variantni sinash uchun istalgan tomonni yuring. Oʻyiningiz oʻzgarmaydi.",
+  "help.open": "Taxtadan qanday foydalanish",
+  "help.title": "Taxtadan qanday foydalanish",
+  "help.moving.title": "Donalarni yurish",
+  "help.moving.body": "Donani, soʻng u boradigan katakni bosing yoki uni u yerga suring. Nuqtalar u yeta oladigan kataklarni, halqalar u ola oladigan donalarni koʻrsatadi. Oxirgi qatorga yetgan piyoda nimaga aylanishini soʻraydi.",
+  "help.premoves.title": "Oldindan yurishlar",
+  "help.premoves.body": "Bot oʻylayotganda yurishda davom eting: 10 tagacha yurish navbatga turadi va har bir javobga bittadan oʻynaladi. Oʻng tugmani bosish yoki boʻsh katakni bosish ularni tozalaydi.",
+  "help.arrows.title": "Strelkalar va doiralar",
+  "help.arrows.body": "Strelka uchun bir katakdan boshqasiga oʻng tugma bilan suring, doira uchun katakni oʻng tugma bilan bosing. Olib tashlash uchun uni qayta chizing; chap tugmani bosish hammasini tozalaydi.",
+  "help.try.title": "Yurishlarni sinash",
+  "help.try.body": "Yon paneldagi tarmoqlanish tugmasi koʻrsatilgan pozitsiyadan istalgan tomon uchun yurib, variant oʻynaydi. Oʻyiningiz oʻzgarmaydi va davom etadi.",
+  "help.review.title": "Tahlil va oʻtgan oʻyinlar",
+  "help.review.body": "Oʻyindan soʻng “Oʻyinni tahlil qilish” har bir yurishni baholaydi va baho chizigʻi hamda grafigini koʻrsatadi. U yerga oʻtish uchun yurish yoki grafikni bosing yoki taxtani bosib, ← va → dan foydalaning (boshi va oxiri uchun Home va End). Tugagan oʻyinlar tarix tugmasi ostida saqlanadi.",
+  "help.clock.title": "Bot va soat",
+  "help.clock.body": "Bot reytingi yonidagi − va + yoki uning ustida aylantirish botning kuchini oʻzgartiradi. Pastki paneldagi taymer tugmasi vaqt nazoratini belgilaydi: bosing yoki aylantiring. Maslahat yoki qaytarilgan yurish boʻlsa, oʻyin reytingga hisoblanmaydi.",
+  "help.window.title": "Oyna",
+  "help.window.body": "Taxtani koʻchirish uchun sarlavhani, oʻlchamini oʻzgartirish uchun pastki chap burchakdagi tutqichni suring. Toʻgʻnagʻich uni har bir ish maydonida ushlab turadi. Siz oʻynayotganingizda u hech qachon klaviaturangizni egallamaydi.",
+  "help.close": "Yopish uchun istalgan joyni bosing."
 }

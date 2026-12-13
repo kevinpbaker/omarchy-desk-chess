@@ -118,5 +118,22 @@
   "explore.start": "Coba langkah: mainkan variasi untuk kedua pihak",
   "explore.leave": "Kembali ke permainan",
   "explore.line": "Mencoba: %1",
-  "explore.empty": "Gerakkan pihak mana pun untuk mencoba variasi. Permainan Anda tidak berubah."
+  "explore.empty": "Gerakkan pihak mana pun untuk mencoba variasi. Permainan Anda tidak berubah.",
+  "help.open": "Cara memakai papan",
+  "help.title": "Cara memakai papan",
+  "help.moving.title": "Menggerakkan bidak",
+  "help.moving.body": "Klik bidak, lalu petak tujuannya, atau seret ke sana. Titik menandai petak yang bisa dicapainya, cincin menandai bidak yang bisa dimakannya. Pion di baris terakhir akan menanyakan mau menjadi apa.",
+  "help.premoves.title": "Premove",
+  "help.premoves.body": "Saat bot berpikir, terus melangkah: hingga 10 langkah masuk antrean dan dimainkan satu per balasan. Klik kanan, atau klik di petak kosong, menghapusnya.",
+  "help.arrows.title": "Panah dan lingkaran",
+  "help.arrows.body": "Seret dengan klik kanan dari satu petak ke petak lain untuk membuat panah, klik kanan sebuah petak untuk lingkaran. Gambar lagi untuk menghapusnya; klik kiri menghapus semuanya.",
+  "help.try.title": "Mencoba langkah",
+  "help.try.body": "Tombol cabang di panel samping memainkan variasi dari posisi yang ditampilkan, untuk pihak mana pun. Permainan Anda tidak berubah dan tetap berlanjut.",
+  "help.review.title": "Tinjauan dan permainan sebelumnya",
+  "help.review.body": "Setelah permainan, “Tinjau permainan” menilai setiap langkah dan menampilkan bilah serta grafik evaluasi. Klik langkah atau grafik untuk melompat ke sana, atau klik papan dan gunakan ← dan → (Home dan End untuk awal dan akhir). Permainan yang selesai disimpan di tombol riwayat.",
+  "help.clock.title": "Bot dan jam",
+  "help.clock.body": "− dan + di samping rating bot, atau menggulir di atasnya, mengubah kekuatannya. Tombol timer di bagian bawah mengatur kontrol waktu: klik atau gulir. Dengan petunjuk atau langkah yang dibatalkan, permainan tidak dihitung untuk rating.",
+  "help.window.title": "Jendela",
+  "help.window.body": "Seret kepala jendela untuk memindahkan papan, dan pegangan di sudut kiri bawah untuk mengubah ukurannya. Pin membuatnya tetap ada di setiap ruang kerja. Saat Anda bermain, papan tidak pernah mengambil keyboard Anda.",
+  "help.close": "Klik di mana saja untuk menutup."
 }

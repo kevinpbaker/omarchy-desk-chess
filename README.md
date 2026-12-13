@@ -153,7 +153,7 @@ squares and pieces, or orange when none stands out enough.
 Piece artwork: the "cburnett" set by Colin M.L. Burnett, as shipped by lichess
 (lichess-org/lila), licensed GPLv2+, BSD or CC BY-SA 3.0; used here under the
 GPL. It is embedded, recoloured at load time, in `Pieces.mjs`. The move sounds
-were generated for this plugin. Daily puzzles come from lichess.org's public
+were synthesised for this plugin by `sounds/make-sounds.py`. Daily puzzles come from lichess.org's public
 API. Translations beyond English were machine-assisted and have not yet been
 reviewed by native speakers; corrections are welcome.
 

@@ -140,5 +140,8 @@
   "help.clock.body": "Botin vahvuusluvun vieressä olevat − ja + tai sen päällä vierittäminen muuttavat botin vahvuutta. Alapalkin ajastinpainike asettaa aikarajoituksen: napsauta tai vieritä sitä. Vihjeet ja perutut siirrot jättävät pelin vahvuusluvun ulkopuolelle.",
   "help.window.title": "Ikkuna",
   "help.window.body": "Vedä otsikkopalkista siirtääksesi lautaa ja vasemman alakulman kahvasta muuttaaksesi kokoa. Nasta pitää sen kaikilla työtiloilla. Pelatessasi se ei koskaan vie näppäimistöäsi.",
-  "help.close": "Sulje napsauttamalla mihin tahansa."
+  "help.close": "Sulje napsauttamalla mihin tahansa.",
+  "review.bestShow": "Näytä paras siirto jokaisessa asemassa",
+  "review.bestHide": "Piilota paras siirto",
+  "review.best": "Paras: %1 (%2)"
 }

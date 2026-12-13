@@ -150,5 +150,8 @@
   "help.clock.body": "− in + ob ratingu bota ali drsenje po njem spremenijo njegovo moč. Gumb časovnika v nogi nastavi časovno kontrolo: kliknite ali podrsajte po njem. Z namigi ali vrnjenimi potezami se partija ne šteje v rating.",
   "help.window.title": "Okno",
   "help.window.body": "Povlecite glavo, da premaknete šahovnico, in ročico v spodnjem levem kotu, da spremenite velikost. Žebljiček jo ohranja na vseh delovnih površinah. Med igro vam nikoli ne vzame tipkovnice.",
-  "help.close": "Kliknite kjerkoli, da zaprete."
+  "help.close": "Kliknite kjerkoli, da zaprete.",
+  "review.bestShow": "Pokaži najboljšo potezo v vsakem položaju",
+  "review.bestHide": "Skrij najboljšo potezo",
+  "review.best": "Najboljša: %1 (%2)"
 }

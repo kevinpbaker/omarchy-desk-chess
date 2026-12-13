@@ -140,5 +140,8 @@
   "help.clock.body": "− en + naast de rating van de bot, of erop scrollen, veranderen zijn sterkte. De klokknop onderaan stelt de bedenktijd in: klik of scrol erop. Met hints of teruggenomen zetten telt een partij niet mee voor je rating.",
   "help.window.title": "Het venster",
   "help.window.body": "Sleep de kopbalk om het bord te verplaatsen, en de greep in de hoek linksonder om het formaat te wijzigen. De punaise houdt het op elke werkruimte. Terwijl je speelt, neemt het nooit je toetsenbord over.",
-  "help.close": "Klik ergens om te sluiten."
+  "help.close": "Klik ergens om te sluiten.",
+  "review.bestShow": "Toon de beste zet in elke stelling",
+  "review.bestHide": "Verberg de beste zet",
+  "review.best": "Beste: %1 (%2)"
 }

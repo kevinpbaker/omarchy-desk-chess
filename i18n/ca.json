@@ -145,5 +145,8 @@
   "help.clock.body": "− i + al costat de la puntuació del bot, o desplaçar-te a sobre, canvien la seva força. El botó del rellotge al peu fixa el control de temps: fes-hi clic o desplaça’t. Amb pistes o jugades desfetes, la partida no compta per a la puntuació.",
   "help.window.title": "La finestra",
   "help.window.body": "Arrossega la capçalera per moure el tauler, i la nansa de la cantonada inferior esquerra per canviar-ne la mida. La xinxeta el manté a tots els espais de treball. Mentre jugues, mai no et pren el teclat.",
-  "help.close": "Fes clic a qualsevol lloc per tancar."
+  "help.close": "Fes clic a qualsevol lloc per tancar.",
+  "review.bestShow": "Mostra la millor jugada de cada posició",
+  "review.bestHide": "Amaga la millor jugada",
+  "review.best": "Millor: %1 (%2)"
 }

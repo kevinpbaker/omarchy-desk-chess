@@ -145,5 +145,8 @@
   "help.clock.body": "− și + de lângă ratingul botului, sau derularea pe el, îi schimbă puterea. Butonul de cronometru din subsol setează controlul de timp: dă clic sau derulează pe el. Cu indicii sau mutări luate înapoi, partida nu contează pentru rating.",
   "help.window.title": "Fereastra",
   "help.window.body": "Trage de antet ca să muți tabla și de mânerul din colțul din stânga jos ca s-o redimensionezi. Pioneza o păstrează pe toate spațiile de lucru. Cât timp joci, nu îți ia niciodată tastatura.",
-  "help.close": "Dă clic oriunde pentru a închide."
+  "help.close": "Dă clic oriunde pentru a închide.",
+  "review.bestShow": "Arată cea mai bună mutare în fiecare poziție",
+  "review.bestHide": "Ascunde cea mai bună mutare",
+  "review.best": "Cea mai bună: %1 (%2)"
 }

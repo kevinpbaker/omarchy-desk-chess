@@ -140,5 +140,8 @@
   "help.clock.body": "Bot reytingi yonidagi − va + yoki uning ustida aylantirish botning kuchini oʻzgartiradi. Pastki paneldagi taymer tugmasi vaqt nazoratini belgilaydi: bosing yoki aylantiring. Maslahat yoki qaytarilgan yurish boʻlsa, oʻyin reytingga hisoblanmaydi.",
   "help.window.title": "Oyna",
   "help.window.body": "Taxtani koʻchirish uchun sarlavhani, oʻlchamini oʻzgartirish uchun pastki chap burchakdagi tutqichni suring. Toʻgʻnagʻich uni har bir ish maydonida ushlab turadi. Siz oʻynayotganingizda u hech qachon klaviaturangizni egallamaydi.",
-  "help.close": "Yopish uchun istalgan joyni bosing."
+  "help.close": "Yopish uchun istalgan joyni bosing.",
+  "review.bestShow": "Har bir holatda eng yaxshi yurishni ko‘rsatish",
+  "review.bestHide": "Eng yaxshi yurishni yashirish",
+  "review.best": "Eng yaxshisi: %1 (%2)"
 }

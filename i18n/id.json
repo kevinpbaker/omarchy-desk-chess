@@ -135,5 +135,8 @@
   "help.clock.body": "− dan + di samping rating bot, atau menggulir di atasnya, mengubah kekuatannya. Tombol timer di bagian bawah mengatur kontrol waktu: klik atau gulir. Dengan petunjuk atau langkah yang dibatalkan, permainan tidak dihitung untuk rating.",
   "help.window.title": "Jendela",
   "help.window.body": "Seret kepala jendela untuk memindahkan papan, dan pegangan di sudut kiri bawah untuk mengubah ukurannya. Pin membuatnya tetap ada di setiap ruang kerja. Saat Anda bermain, papan tidak pernah mengambil keyboard Anda.",
-  "help.close": "Klik di mana saja untuk menutup."
+  "help.close": "Klik di mana saja untuk menutup.",
+  "review.bestShow": "Tampilkan langkah terbaik di setiap posisi",
+  "review.bestHide": "Sembunyikan langkah terbaik",
+  "review.best": "Terbaik: %1 (%2)"
 }

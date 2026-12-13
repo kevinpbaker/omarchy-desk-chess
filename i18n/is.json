@@ -140,5 +140,8 @@
   "help.clock.body": "− og + við hlið stiga tölvunnar, eða að skruna á þeim, breyta styrk hennar. Klukkuhnappurinn neðst stillir tímamörkin: smelltu eða skrunaðu á honum. Með vísbendingum eða leikjum teknum til baka telst skákin ekki til stiga.",
   "help.window.title": "Glugginn",
   "help.window.body": "Dragðu hausinn til að færa borðið og haldfangið í neðra vinstra horninu til að breyta stærðinni. Nælan heldur því á öllum vinnusvæðum. Á meðan þú teflir tekur það aldrei lyklaborðið.",
-  "help.close": "Smelltu hvar sem er til að loka."
+  "help.close": "Smelltu hvar sem er til að loka.",
+  "review.bestShow": "Sýna besta leikinn í hverri stöðu",
+  "review.bestHide": "Fela besta leikinn",
+  "review.best": "Bestur: %1 (%2)"
 }

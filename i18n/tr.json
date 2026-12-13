@@ -140,5 +140,8 @@
   "help.clock.body": "Botun puanının yanındaki − ve + ya da üzerinde kaydırmak gücünü değiştirir. Alt bilgideki zamanlayıcı düğmesi zaman kontrolünü ayarlar: tıklayın ya da kaydırın. İpucu veya geri alınan hamleyle oyun puana sayılmaz.",
   "help.window.title": "Pencere",
   "help.window.body": "Tahtayı taşımak için başlığı, boyutlandırmak için sol alt köşedeki tutamacı sürükleyin. Raptiye onu her çalışma alanında tutar. Siz oynarken klavyenizi asla almaz.",
-  "help.close": "Kapatmak için herhangi bir yere tıklayın."
+  "help.close": "Kapatmak için herhangi bir yere tıklayın.",
+  "review.bestShow": "Her konumda en iyi hamleyi göster",
+  "review.bestHide": "En iyi hamleyi gizle",
+  "review.best": "En iyi: %1 (%2)"
 }

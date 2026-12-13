@@ -186,6 +186,15 @@ Item {
 
   // --- Feedback ------------------------------------------------------------
   property bool soundOn: false
+  // During a review, an arrow for the engine's best move in the position
+  // shown. Saved.
+  property bool showBest: false
+  readonly property string bestShown: review && showBest && !explore && mode !== "puzzle"
+    ? String(review.best[shownPly] || "") : ""
+  function toggleBest() {
+    showBest = !showBest
+    save()
+  }
   // The side panel (moves, review, puzzle) can be folded away.
   property bool panelOpen: true
   readonly property int panelGap: Style.spacing.lg
@@ -313,7 +322,8 @@ Item {
   }
 
   function undo() {
-    if (mode !== "game" || !moves.length) return
+    // Not once the game is over: the result stands.
+    if (mode !== "game" || !moves.length || result !== "playing") return
     cancelBot()
     premoves = []
     explore = null
@@ -1186,7 +1196,7 @@ Item {
       exploreText: exploreText,
       hint: hintMove, hintPending: hintPending, drawPending: drawPending, casual: casual, counted: counted,
       notice: notice, status: statusText, open: open, shown: shown, helpOpen: helpOpen, pinned: pinned, panelOpen: panelOpen,
-      historyOpen: historyOpen, soundOn: soundOn, viewPly: viewPly, opening: opening,
+      historyOpen: historyOpen, soundOn: soundOn, showBest: showBest, bestShown: bestShown, viewPly: viewPly, opening: opening,
       reviewing: reviewing, reviewed: !!review,
       accuracy: review ? review.accuracy : null,
       rating: myRating, ratedGames: ratedGames, lastRatingChange: lastRatingChange,
@@ -1297,6 +1307,7 @@ Item {
       offsetY: offsetY,
       squareSize: squareSize,
       sound: soundOn,
+      showBest: showBest,
       panel: panelOpen,
       lichess: lichessAllowed,
       rating: myRating,
@@ -1321,6 +1332,7 @@ Item {
       if (typeof data.screen === "string" && data.screen.length < 64) screenName = data.screen
       if (data.open === true && pinned) open = true
       soundOn = data.sound === true
+      showBest = data.showBest === true
       panelOpen = data.panel !== false
       lichessAllowed = data.lichess === true
       myRating = Math.min(3000, num(data.rating, 0))
@@ -1391,6 +1403,7 @@ Item {
     function tryMoves(): void { root.startExplore() }
     function leaveTry(): void { root.leaveExplore() }
     function help(): void { root.helpOpen = !root.helpOpen }
+    function best(): void { root.toggleBest() }
     function step(delta: int): void { root.viewStep(delta) }
   }
 

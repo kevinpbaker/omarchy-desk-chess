@@ -140,5 +140,8 @@
   "help.clock.body": "− na + kando ya kiwango cha kompyuta, au kusogeza juu yake, hubadilisha nguvu yake. Kitufe cha kipima muda chini hupanga udhibiti wa muda: bofya au sogeza juu yake. Ukitumia vidokezo au kurudisha hatua, mchezo hauhesabiwi kwenye kiwango.",
   "help.window.title": "Dirisha",
   "help.window.body": "Buruta kichwa ili kusogeza ubao, na mshiko kwenye kona ya chini kushoto ili kubadilisha ukubwa wake. Pini huuweka kwenye kila eneo la kazi. Unapocheza, hauchukui kibodi yako kamwe.",
-  "help.close": "Bofya popote ili kufunga."
+  "help.close": "Bofya popote ili kufunga.",
+  "review.bestShow": "Onyesha hatua bora katika kila nafasi",
+  "review.bestHide": "Ficha hatua bora",
+  "review.best": "Bora: %1 (%2)"
 }

@@ -145,5 +145,8 @@
   "help.clock.body": "− un + blakus bota reitingam vai ritināšana uz tā maina bota spēku. Taimera poga kājenē iestata laika kontroli: noklikšķiniet vai ritiniet uz tās. Ar padomiem vai atsauktiem gājieniem spēle netiek ieskaitīta reitingā.",
   "help.window.title": "Logs",
   "help.window.body": "Velciet galveni, lai pārvietotu galdiņu, un rokturi apakšējā kreisajā stūrī, lai mainītu izmēru. Spraudīte to tur katrā darbvietā. Kamēr spēlējat, tas nekad neaizņem jūsu tastatūru.",
-  "help.close": "Noklikšķiniet jebkur, lai aizvērtu."
+  "help.close": "Noklikšķiniet jebkur, lai aizvērtu.",
+  "review.bestShow": "Rādīt labāko gājienu katrā pozīcijā",
+  "review.bestHide": "Paslēpt labāko gājienu",
+  "review.best": "Labākais: %1 (%2)"
 }

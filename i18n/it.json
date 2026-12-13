@@ -145,5 +145,8 @@
   "help.clock.body": "− e + accanto al punteggio del bot, o lo scorrimento su di esso, ne cambiano la forza. Il pulsante del timer in basso imposta la cadenza: fai clic o scorri. Con suggerimenti o mosse ritirate la partita non conta per il punteggio.",
   "help.window.title": "La finestra",
   "help.window.body": "Trascina l’intestazione per spostare la scacchiera e la maniglia nell’angolo in basso a sinistra per ridimensionarla. La puntina la tiene su tutti gli spazi di lavoro. Mentre giochi non ti prende mai la tastiera.",
-  "help.close": "Fai clic ovunque per chiudere."
+  "help.close": "Fai clic ovunque per chiudere.",
+  "review.bestShow": "Mostra la mossa migliore in ogni posizione",
+  "review.bestHide": "Nascondi la mossa migliore",
+  "review.best": "Migliore: %1 (%2)"
 }

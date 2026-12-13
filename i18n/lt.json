@@ -145,5 +145,8 @@
   "help.clock.body": "− ir + šalia boto reitingo arba slinkimas ant jo keičia jo stiprumą. Laikmačio mygtukas poraštėje nustato laiko kontrolę: spustelėkite arba slinkite ant jo. Su užuominomis ar atšauktais ėjimais partija neįskaičiuojama į reitingą.",
   "help.window.title": "Langas",
   "help.window.body": "Vilkite antraštę, kad perkeltumėte lentą, o rankenėlę apatiniame kairiajame kampe – kad pakeistumėte dydį. Smeigtukas laiko ją kiekvienoje darbo srityje. Kol žaidžiate, ji niekada neužima jūsų klaviatūros.",
-  "help.close": "Spustelėkite bet kur, kad uždarytumėte."
+  "help.close": "Spustelėkite bet kur, kad uždarytumėte.",
+  "review.bestShow": "Rodyti geriausią ėjimą kiekvienoje pozicijoje",
+  "review.bestHide": "Slėpti geriausią ėjimą",
+  "review.best": "Geriausias: %1 (%2)"
 }

@@ -140,5 +140,8 @@
   "help.clock.body": "Ang − at + sa tabi ng rating ng bot, o pag-scroll dito, ang nagpapalit ng lakas nito. Ang timer button sa footer ang nagtatakda ng time control: i-click o i-scroll ito. Kapag may hint o bawi, hindi bibilangin sa rating ang laro.",
   "help.window.title": "Ang window",
   "help.window.body": "I-drag ang header para ilipat ang board, at ang hawakan sa kaliwang ibabang sulok para palitan ang laki nito. Pinapanatili ito ng pin sa bawat workspace. Habang naglalaro ka, hindi nito kinukuha ang keyboard mo.",
-  "help.close": "Mag-click kahit saan para isara."
+  "help.close": "Mag-click kahit saan para isara.",
+  "review.bestShow": "Ipakita ang pinakamahusay na tira sa bawat posisyon",
+  "review.bestHide": "Itago ang pinakamahusay na tira",
+  "review.best": "Pinakamahusay: %1 (%2)"
 }

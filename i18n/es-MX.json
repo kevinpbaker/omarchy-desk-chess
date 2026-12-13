@@ -145,5 +145,8 @@
   "help.clock.body": "− y + junto a la puntuación del bot, o desplazarte sobre ella, cambian su fuerza. El botón del reloj en la parte inferior fija el control de tiempo: haz clic o desplázate sobre él. Con pistas o jugadas deshechas, la partida no cuenta para la puntuación.",
   "help.window.title": "La ventana",
   "help.window.body": "Arrastra el encabezado para mover el tablero y el asa de la esquina inferior izquierda para cambiar su tamaño. El pin lo mantiene en todos los espacios de trabajo. Mientras juegas, nunca te quita el teclado.",
-  "help.close": "Haz clic en cualquier lugar para cerrar."
+  "help.close": "Haz clic en cualquier lugar para cerrar.",
+  "review.bestShow": "Mostrar la mejor jugada en cada posición",
+  "review.bestHide": "Ocultar la mejor jugada",
+  "review.best": "Mejor: %1 (%2)"
 }

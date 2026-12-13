@@ -150,5 +150,8 @@
   "help.clock.body": "− i + obok rankingu bota, albo przewijanie na nim, zmieniają jego siłę. Przycisk zegara w stopce ustawia tempo gry: kliknij lub przewiń. Po podpowiedzi lub cofnięciu ruchu partia nie liczy się do rankingu.",
   "help.window.title": "Okno",
   "help.window.body": "Przeciągnij nagłówek, by przesunąć szachownicę, a uchwyt w lewym dolnym rogu, by zmienić jej rozmiar. Pinezka trzyma ją na każdym obszarze roboczym. Podczas gry nigdy nie przejmuje klawiatury.",
-  "help.close": "Kliknij w dowolnym miejscu, aby zamknąć."
+  "help.close": "Kliknij w dowolnym miejscu, aby zamknąć.",
+  "review.bestShow": "Pokaż najlepszy ruch w każdej pozycji",
+  "review.bestHide": "Ukryj najlepszy ruch",
+  "review.best": "Najlepszy: %1 (%2)"
 }

@@ -188,12 +188,21 @@ const tests = [
     check(s.status && s.lastRatingChange > 0, "rating went up", s)
     check(s.ratedGames === before.ratedGames + 1, "one more rated game", s)
     check(s.pastLatest.outcome === "win" && s.pastLatest.rated, "a rated win", s)
+    ipc("undo"); ipc("resign")
+    const after = snap()
+    check(after.result === "checkmate" && after.moves.length === s.moves.length, "no take-back or resign after the game", after)
   }],
   ["review scores the game and saves it with the history", async () => {
     ipc("review")
     const s = await until(s => s.reviewed, 60000, "the review")
     check(s.accuracy && s.accuracy.you > 0, "accuracy", s)
     check(s.pastLatest.reviewed, "the review is saved with the game", s)
+    ipc("view", 2); ipc("best")
+    let b = snap()
+    check(b.showBest && C.isUci(b.bestShown), "the best move in the position shown", b)
+    shot("best")
+    ipc("best")
+    check(snap().bestShown === "", "hidden again", snap())
     shot("review")
   }],
   ["PGN goes to the clipboard", async () => {

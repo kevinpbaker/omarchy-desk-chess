@@ -140,5 +140,8 @@
   "help.clock.body": "− og + ved siden af bottens rating, eller at rulle på den, ændrer dens styrke. Urknappen i bunden indstiller tidskontrollen: klik eller rul på den. Med tip eller tilbagetagne træk tæller partiet ikke med i ratingen.",
   "help.window.title": "Vinduet",
   "help.window.body": "Træk i titellinjen for at flytte brættet og i håndtaget i nederste venstre hjørne for at ændre størrelsen. Nålen holder det på alle arbejdsområder. Mens du spiller, tager det aldrig dit tastatur.",
-  "help.close": "Klik hvor som helst for at lukke."
+  "help.close": "Klik hvor som helst for at lukke.",
+  "review.bestShow": "Vis det bedste træk i hver stilling",
+  "review.bestHide": "Skjul det bedste træk",
+  "review.best": "Bedst: %1 (%2)"
 }

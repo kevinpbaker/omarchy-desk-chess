@@ -63,7 +63,8 @@ Nothing beyond Omarchy for play against the built-in bot. Optional:
 - Footer: hint (makes the game casual), take back (casual too), offer a draw
   (the bot accepts only when it is clearly worse), resign, new game as the
   other colour, new game. Abandoning a game in progress and resigning ask for
-  a second click.
+  a second click. Once a game is over, hint, take back, draw and resign are
+  greyed out.
 - Draws: stalemate, threefold repetition, fifty-move rule, insufficient
   material, or agreed.
 - Review: after a game, each of your moves is scored by how much it lowered
@@ -71,8 +72,9 @@ Nothing beyond Omarchy for play against the built-in bot. Optional:
   better move shown on the board. The bot's moves are marked too. Review adds
   an evaluation bar beside the board for the move you are looking at, a
   graph of the whole game (click or drag it to jump), and accuracy for both
-  sides (lichess's formula). Stockfish when installed, otherwise the
-  built-in engine (rougher).
+  sides (lichess's formula). The bullseye button beside the step buttons
+  draws an arrow for the engine's best move in whatever position is shown.
+  Stockfish when installed, otherwise the built-in engine (rougher).
 - Your rating: estimated from rated games (no hints or take-backs, at least
   five moves), with a suggested bot to play next.
 - Daily puzzle: fetched from lichess.org only after you allow it once on the

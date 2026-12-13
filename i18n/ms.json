@@ -135,5 +135,8 @@
   "help.clock.body": "− dan + di sebelah rating bot, atau menatal di atasnya, menukar kekuatannya. Butang pemasa di bahagian bawah menetapkan kawalan masa: klik atau tatal. Dengan petunjuk atau langkah yang diambil balik, permainan tidak dikira dalam rating.",
   "help.window.title": "Tetingkap",
   "help.window.body": "Seret pengepala untuk mengalihkan papan, dan pemegang di sudut kiri bawah untuk mengubah saiznya. Pin mengekalkannya di setiap ruang kerja. Semasa anda bermain, ia tidak pernah mengambil papan kekunci anda.",
-  "help.close": "Klik di mana-mana untuk menutup."
+  "help.close": "Klik di mana-mana untuk menutup.",
+  "review.bestShow": "Tunjukkan langkah terbaik dalam setiap kedudukan",
+  "review.bestHide": "Sembunyikan langkah terbaik",
+  "review.best": "Terbaik: %1 (%2)"
 }

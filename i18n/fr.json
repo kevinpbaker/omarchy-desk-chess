@@ -145,5 +145,8 @@
   "help.clock.body": "− et + à côté du classement du bot, ou la molette dessus, changent sa force. Le bouton de minuterie en bas règle la cadence : cliquez ou faites défiler. Les indices et les reprises de coup rendent une partie non classée.",
   "help.window.title": "La fenêtre",
   "help.window.body": "Faites glisser l’en-tête pour déplacer l’échiquier, et la poignée du coin inférieur gauche pour le redimensionner. L’épingle le garde sur tous les espaces de travail. Pendant que vous jouez, il ne prend jamais le clavier.",
-  "help.close": "Cliquez n’importe où pour fermer."
+  "help.close": "Cliquez n’importe où pour fermer.",
+  "review.bestShow": "Afficher le meilleur coup dans chaque position",
+  "review.bestHide": "Masquer le meilleur coup",
+  "review.best": "Meilleur : %1 (%2)"
 }

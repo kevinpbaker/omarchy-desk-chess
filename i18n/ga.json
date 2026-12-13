@@ -155,5 +155,8 @@
   "help.clock.body": "Athraíonn − agus + in aice le rátáil an bhota, nó scrollú air, a neart. Socraíonn an cnaipe amadóra sa bhuntásc an rialú ama: cliceáil nó scrollaigh air. Le leideanna nó bearta tarraingthe siar, ní áirítear an cluiche sa rátáil.",
   "help.window.title": "An fhuinneog",
   "help.window.body": "Tarraing an ceanntásc chun an clár a bhogadh, agus an greim sa chúinne íochtair ar chlé chun a mhéid a athrú. Coinníonn an biorán é ar gach spás oibre. Fad atá tú ag imirt, ní thógann sé do mhéarchlár riamh.",
-  "help.close": "Cliceáil áit ar bith chun dúnadh."
+  "help.close": "Cliceáil áit ar bith chun dúnadh.",
+  "review.bestShow": "Taispeáin an beart is fearr i ngach suíomh",
+  "review.bestHide": "Folaigh an beart is fearr",
+  "review.best": "Is fearr: %1 (%2)"
 }

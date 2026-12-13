@@ -140,5 +140,8 @@
   "help.clock.body": "− och + bredvid botens rating, eller att scrolla på den, ändrar dess styrka. Klockknappen i sidfoten ställer in tidskontrollen: klicka eller scrolla på den. Med ledtrådar eller tillbakatagna drag räknas partiet inte till ratingen.",
   "help.window.title": "Fönstret",
   "help.window.body": "Dra i rubrikraden för att flytta brädet och i greppet i nedre vänstra hörnet för att ändra storlek. Nålen håller det på alla arbetsytor. Medan du spelar tar det aldrig ditt tangentbord.",
-  "help.close": "Klicka var som helst för att stänga."
+  "help.close": "Klicka var som helst för att stänga.",
+  "review.bestShow": "Visa det bästa draget i varje ställning",
+  "review.bestHide": "Dölj det bästa draget",
+  "review.best": "Bäst: %1 (%2)"
 }

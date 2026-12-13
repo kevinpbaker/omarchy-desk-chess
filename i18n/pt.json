@@ -145,5 +145,8 @@
   "help.clock.body": "− e + ao lado do rating do bot, ou deslizar sobre ele, alteram a sua força. O botão do relógio no rodapé define o controlo de tempo: clique ou deslize. Com dicas ou lances anulados, a partida não conta para o rating.",
   "help.window.title": "A janela",
   "help.window.body": "Arraste o cabeçalho para mover o tabuleiro e a pega no canto inferior esquerdo para o redimensionar. O pionés mantém-no em todas as áreas de trabalho. Enquanto joga, nunca lhe tira o teclado.",
-  "help.close": "Clique em qualquer sítio para fechar."
+  "help.close": "Clique em qualquer sítio para fechar.",
+  "review.bestShow": "Mostrar o melhor lance em cada posição",
+  "review.bestHide": "Ocultar o melhor lance",
+  "review.best": "Melhor: %1 (%2)"
 }

@@ -145,5 +145,8 @@
   "help.clock.body": "− i + pokraj rejtinga bota, ili pomicanje kotačića na njemu, mijenjaju njegovu jačinu. Gumb mjerača vremena u podnožju postavlja tempo igre: kliknite ili pomaknite kotačić. Uz pomoć ili vraćene poteze partija se ne računa u rejting.",
   "help.window.title": "Prozor",
   "help.window.body": "Povucite zaglavlje da pomaknete ploču, a hvataljku u donjem lijevom kutu da promijenite veličinu. Pribadača je drži na svakom radnom prostoru. Dok igrate, nikad vam ne uzima tipkovnicu.",
-  "help.close": "Kliknite bilo gdje za zatvaranje."
+  "help.close": "Kliknite bilo gdje za zatvaranje.",
+  "review.bestShow": "Prikaži najbolji potez u svakoj poziciji",
+  "review.bestHide": "Sakrij najbolji potez",
+  "review.best": "Najbolji: %1 (%2)"
 }

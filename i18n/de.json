@@ -140,5 +140,8 @@
   "help.clock.body": "− und + neben der Wertung des Bots, oder Scrollen darauf, ändern seine Stärke. Der Uhr-Knopf in der Fußleiste legt die Bedenkzeit fest: klicken oder scrollen. Mit Tipps oder Zugrücknahmen wird eine Partie nicht gewertet.",
   "help.window.title": "Das Fenster",
   "help.window.body": "Ziehe an der Kopfzeile, um das Brett zu verschieben, und am Griff unten links, um die Größe zu ändern. Die Nadel hält es auf jedem Arbeitsbereich. Während du spielst, nimmt es dir nie die Tastatur weg.",
-  "help.close": "Klicke irgendwo, um zu schließen."
+  "help.close": "Klicke irgendwo, um zu schließen.",
+  "review.bestShow": "Besten Zug in jeder Stellung zeigen",
+  "review.bestHide": "Besten Zug ausblenden",
+  "review.best": "Bester Zug: %1 (%2)"
 }

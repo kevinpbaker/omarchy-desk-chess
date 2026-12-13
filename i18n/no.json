@@ -140,5 +140,8 @@
   "help.clock.body": "− og + ved siden av botens rating, eller å rulle på den, endrer styrken. Klokkeknappen nederst stiller inn tidskontrollen: klikk eller rull på den. Med hint eller tilbaketatte trekk teller ikke partiet på ratingen.",
   "help.window.title": "Vinduet",
   "help.window.body": "Dra i toppfeltet for å flytte brettet, og i håndtaket nede til venstre for å endre størrelsen. Nålen holder det på alle arbeidsområder. Mens du spiller, tar det aldri tastaturet ditt.",
-  "help.close": "Klikk hvor som helst for å lukke."
+  "help.close": "Klikk hvor som helst for å lukke.",
+  "review.bestShow": "Vis det beste trekket i hver stilling",
+  "review.bestHide": "Skjul det beste trekket",
+  "review.best": "Best: %1 (%2)"
 }

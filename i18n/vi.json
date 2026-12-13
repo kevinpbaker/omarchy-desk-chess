@@ -135,5 +135,8 @@
   "help.clock.body": "− và + cạnh hệ số của máy, hoặc cuộn chuột trên đó, sẽ đổi sức mạnh của máy. Nút hẹn giờ ở chân trang đặt thể thức thời gian: nhấp hoặc cuộn trên nó. Dùng gợi ý hoặc đi lại thì ván không được tính hệ số.",
   "help.window.title": "Cửa sổ",
   "help.window.body": "Kéo thanh tiêu đề để di chuyển bàn cờ, và kéo tay nắm ở góc dưới bên trái để đổi kích thước. Ghim giữ bàn cờ trên mọi không gian làm việc. Khi bạn đang chơi, nó không bao giờ chiếm bàn phím.",
-  "help.close": "Nhấp vào bất kỳ đâu để đóng."
+  "help.close": "Nhấp vào bất kỳ đâu để đóng.",
+  "review.bestShow": "Hiện nước đi tốt nhất ở mỗi thế cờ",
+  "review.bestHide": "Ẩn nước đi tốt nhất",
+  "review.best": "Tốt nhất: %1 (%2)"
 }

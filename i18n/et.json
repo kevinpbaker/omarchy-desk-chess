@@ -140,5 +140,8 @@
   "help.clock.body": "Roboti reitingu kõrval olevad − ja + või sellel kerimine muudavad tema tugevust. Jaluse taimerinupp määrab ajakontrolli: klõpsa või keri seda. Vihjete ja tagasivõetud käikudega mäng reitingusse ei lähe.",
   "help.window.title": "Aken",
   "help.window.body": "Lohista päist, et lauda liigutada, ja vasaku alanurga sangast, et suurust muuta. Nööpnõel hoiab seda igal tööalal. Mängimise ajal ei võta see kunagi su klaviatuuri.",
-  "help.close": "Sulgemiseks klõpsa ükskõik kuhu."
+  "help.close": "Sulgemiseks klõpsa ükskõik kuhu.",
+  "review.bestShow": "Näita igas seisus parimat käiku",
+  "review.bestHide": "Peida parim käik",
+  "review.best": "Parim: %1 (%2)"
 }

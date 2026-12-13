@@ -140,5 +140,8 @@
   "help.clock.body": "− and + beside the bot's rating, or scrolling on it, change its strength. The timer button in the footer sets the time control: click or scroll it. Hints and take-backs make a game unrated.",
   "help.window.title": "The window",
   "help.window.body": "Drag the header to move the board, and the grip in the bottom-left corner to resize it. The pin keeps it on every workspace. While you play it never takes your keyboard.",
-  "help.close": "Click anywhere to close."
+  "help.close": "Click anywhere to close.",
+  "review.bestShow": "Show the best move in each position",
+  "review.bestHide": "Hide the best move",
+  "review.best": "Best: %1 (%2)"
 }

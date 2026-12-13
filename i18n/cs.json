@@ -145,5 +145,8 @@
   "help.clock.body": "− a + vedle ratingu bota, nebo kolečko nad ním, mění jeho sílu. Tlačítko časovače v zápatí nastavuje tempo: klikněte nebo použijte kolečko. S nápovědou nebo vráceným tahem se hra nezapočítá do ratingu.",
   "help.window.title": "Okno",
   "help.window.body": "Tažením záhlaví přesunete šachovnici, úchytem v levém dolním rohu změníte její velikost. Špendlík ji drží na každé ploše. Během hry vám nikdy nebere klávesnici.",
-  "help.close": "Kliknutím kamkoli zavřete."
+  "help.close": "Kliknutím kamkoli zavřete.",
+  "review.bestShow": "Ukázat nejlepší tah v každé pozici",
+  "review.bestHide": "Skrýt nejlepší tah",
+  "review.best": "Nejlepší: %1 (%2)"
 }

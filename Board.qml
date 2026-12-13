@@ -156,10 +156,12 @@ PanelWindow {
     font.pixelSize: Style.font.body
   }
 
+  // Omarchy's Button looks the same when disabled, so fade it.
   component IconButton: Button {
     fontSize: Style.font.icon
     horizontalPadding: Style.spacing.sm
     verticalPadding: Style.spacing.xs
+    opacity: enabled ? 1 : 0.4
   }
 
   component SmallButton: Button {
@@ -167,6 +169,7 @@ PanelWindow {
     fontSize: Style.font.caption
     horizontalPadding: Style.spacing.md
     verticalPadding: Style.spacing.xs
+    opacity: enabled ? 1 : 0.4
   }
 
   // Captured pieces in a tight row, with the material lead.
@@ -820,7 +823,37 @@ PanelWindow {
               ctx.reset()
               var q = window.squareSize
               var list = s.annotations.concat(preview)
-              if (!list.length) return
+              var best = s.bestShown
+              if (!list.length && !best) return
+              // The engine's best move, under your own arrows: thinner, in
+              // the selection colour so it never looks like one of yours.
+              if (best) {
+                var bp = Interaction.arrowPath(Chess.squareIndex(best.substr(0, 2)), Chess.squareIndex(best.substr(2, 2))).map(centre)
+                var bn = bp.length, bt = bp[bn - 1], bv = bp[bn - 2]
+                var bl = Math.sqrt(Math.pow(bt.x - bv.x, 2) + Math.pow(bt.y - bv.y, 2))
+                var bdx = (bt.x - bv.x) / bl, bdy = (bt.y - bv.y) / bl
+                var bh = q * 0.36, bw = q * 0.2
+                var bbx = bt.x - bdx * bh, bby = bt.y - bdy * bh
+                var bsx = bp[1].x - bp[0].x, bsy = bp[1].y - bp[0].y
+                var bsl = Math.sqrt(bsx * bsx + bsy * bsy)
+                ctx.globalAlpha = 0.7
+                ctx.strokeStyle = window.hex(window.pointer)
+                ctx.fillStyle = window.hex(window.pointer)
+                ctx.lineWidth = q * 0.12
+                ctx.lineCap = "butt"
+                ctx.lineJoin = "miter"
+                ctx.beginPath()
+                ctx.moveTo(bp[0].x + bsx / bsl * q * 0.2, bp[0].y + bsy / bsl * q * 0.2)
+                for (var bk = 1; bk < bn - 1; bk++) ctx.lineTo(bp[bk].x, bp[bk].y)
+                ctx.lineTo(bbx, bby)
+                ctx.stroke()
+                ctx.beginPath()
+                ctx.moveTo(bt.x, bt.y)
+                ctx.lineTo(bbx - bdy * bw, bby + bdx * bw)
+                ctx.lineTo(bbx + bdy * bw, bby - bdx * bw)
+                ctx.closePath()
+                ctx.fill()
+              }
               ctx.globalAlpha = 0.8
               ctx.fillStyle = window.hex(window.marker)
               ctx.strokeStyle = window.hex(window.marker)
@@ -866,10 +899,12 @@ PanelWindow {
             Connections {
               target: window
               function onMarkerChanged() { arrowLayer.requestPaint() }
+              function onPointerChanged() { arrowLayer.requestPaint() }
             }
             Connections {
               target: s
               function onAnnotationsChanged() { arrowLayer.requestPaint() }
+              function onBestShownChanged() { arrowLayer.requestPaint() }
               function onPlayerColorChanged() { arrowLayer.requestPaint() }
             }
           }
@@ -1201,7 +1236,8 @@ PanelWindow {
                 : strings.t("review.clean")) : ""
             }
             // Kept in place (one line, empty when the move shown has no
-            // mark) so the buttons below do not move while stepping.
+            // mark and the best move is hidden) so the buttons below do not
+            // move while stepping.
             PlainText {
               visible: !!s.review
               width: parent.width
@@ -1212,6 +1248,7 @@ PanelWindow {
               text: boardItem.shownMark
                 ? strings.t(boardItem.shownMark.side === "bot" ? "review.botBetter" : "review.better")
                     .arg(s.sanOf(boardItem.shownMark.best, boardItem.shownMark.ply))
+                : s.bestShown ? strings.t("review.best").arg(s.sanOf(s.bestShown, s.shownPly)).arg(s.evalText(s.shownPly))
                 : ""
             }
 
@@ -1241,6 +1278,13 @@ PanelWindow {
               IconButton { text: "󰅁"; tooltipText: strings.t("nav.back"); onClicked: s.viewStep(-1) }
               IconButton { text: "󰅂"; tooltipText: strings.t("nav.forward"); onClicked: s.viewStep(1) }
               IconButton { text: "󰘁"; tooltipText: strings.t("nav.live"); selected: s.exploring ? s.explore.at === s.explore.line.length : s.viewPly < 0; onClicked: s.viewMove(-1) }
+              IconButton {
+                visible: !!s.review && !s.exploring
+                text: "󰣉"
+                selected: s.showBest
+                tooltipText: s.showBest ? strings.t("review.bestHide") : strings.t("review.bestShow")
+                onClicked: s.toggleBest()
+              }
             }
 
             // Your estimated rating, and the bot to try next.
@@ -1465,7 +1509,7 @@ PanelWindow {
           IconButton {
             visible: s.mode === "game"
             text: "󰕌"
-            enabled: s.moves.length > 0
+            enabled: s.moves.length > 0 && !s.gameOver
             tooltipText: strings.t("undo")
             onClicked: s.undo()
           }

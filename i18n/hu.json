@@ -140,5 +140,8 @@
   "help.clock.body": "A gép értékszáma melletti − és +, vagy a görgetés rajta, módosítja az erejét. A lábléc időzítő gombja állítja az időbeosztást: kattints rá vagy görgess rajta. Tipp vagy lépésvisszavonás után a játszma nem számít bele az értékszámba.",
   "help.window.title": "Az ablak",
   "help.window.body": "A fejlécet húzva mozgathatod a táblát, a bal alsó sarokban lévő fogantyúval átméretezheted. A rajzszög minden munkaterületen megtartja. Játék közben sosem veszi el a billentyűzetedet.",
-  "help.close": "Kattints bárhová a bezáráshoz."
+  "help.close": "Kattints bárhová a bezáráshoz.",
+  "review.bestShow": "Mutasd a legjobb lépést minden állásban",
+  "review.bestHide": "Legjobb lépés elrejtése",
+  "review.best": "Legjobb: %1 (%2)"
 }

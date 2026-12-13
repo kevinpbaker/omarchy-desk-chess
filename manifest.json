@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "io.github.kevinpbaker.chess",
-  "name": "Chess",
+  "name": "Desk Chess",
   "version": "1.0.0",
   "author": "kevinpbaker",
   "license": "GPL-3.0-or-later",
@@ -9,7 +9,7 @@
   "kinds": ["bar-widget", "service"],
   "entryPoints": { "barWidget": "BarWidget.qml", "service": "Service.qml" },
   "barWidget": {
-    "displayName": "Chess",
+    "displayName": "Desk Chess",
     "description": "Opens a pinnable chess board to play bots rated 200 to 2500",
     "category": "Games",
     "allowMultiple": false,

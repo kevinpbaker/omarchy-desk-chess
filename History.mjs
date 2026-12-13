@@ -129,7 +129,7 @@ export function pgn(entry, labels) {
   else if (entry.outcome === "win") result = entry.playerColor === "w" ? "1-0" : "0-1"
   else if (entry.outcome === "loss") result = entry.playerColor === "w" ? "0-1" : "1-0"
   const head = [
-    tag("Event", l.event || "Omarchy Chess"), tag("Site", "Omarchy"), tag("Date", date),
+    tag("Event", l.event || "Desk Chess"), tag("Site", "Omarchy"), tag("Date", date),
     tag("White", white), tag("Black", black), tag("Result", result)
   ]
   const words = []

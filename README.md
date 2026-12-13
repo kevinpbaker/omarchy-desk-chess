@@ -1,4 +1,4 @@
-# Chess (io.github.kevinpbaker.chess)
+# Desk Chess (io.github.kevinpbaker.chess)
 
 A small chess board that floats in the top right corner of the screen, for a
 game against a bot while you work. Bots from 200 to 2500, clocks, premoves,
@@ -11,7 +11,7 @@ language.
 ## Install
 
 ```sh
-omarchy plugin add https://github.com/kevinpbaker/omarchy-chess --enable
+omarchy plugin add https://github.com/kevinpbaker/omarchy-desk-chess --enable
 ```
 
 The chess button (󰡘) goes on the right of the bar. Needs Omarchy 4.6 or later.
